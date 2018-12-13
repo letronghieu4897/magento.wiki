@@ -1,7 +1,7 @@
 ![KnockoutJS](http://www.bvoke.com/wp-content/uploads/2015/08/knockoutjs.jpg)
 # 1.Tree
 ```txt
-KnockoutJS In Magento 2_______________________________________________________________________
+KnockoutJS In Magento 2___________________________________________________________
 ├── General Concepts
 |	├── Aliases 
 |	└── Binding values 	
@@ -24,7 +24,7 @@ KnockoutJS In Magento 2_________________________________________________________
 |	├── staticChecked
 |	├── template
 |	└── tooltip
-._____________________________________________________________________________________________
+._____________________________________________________________________________________
 ```
 # 2.General Concepts
 ## Aliases
