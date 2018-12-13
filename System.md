@@ -5,7 +5,6 @@
 - **3**. Indexer
 
 ***
-# System 
 ## **1**. Set mode : 
 ```sh
 
