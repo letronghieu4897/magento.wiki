@@ -1,0 +1,1 @@
+![CentOS](https://theta.vn/sites/theta.vn/files/user/LangPham/Centos-logo.png)
