@@ -95,6 +95,7 @@ or
 loginFunction : function(){}
 </script>
 ```
+***
 ### 2.autoselect :  Boolean
 **WHAT**
 ```php
@@ -146,7 +147,7 @@ define([
 // in a standard KO form 
 <input type="text" data-bind="autoselect: true"/>
 ```
-
+***
 ### 3.bindHtml : String
 **WHAT**
 ```php
@@ -155,6 +156,7 @@ define([
 **HOW TO USE IT**
 ```php
 ```
+***
 ### 4.collapsible : Object
 **WHAT**
 ```php
@@ -164,7 +166,7 @@ It can automatically collapse panel when clicking outside of the associated node
 **HOW TO USE IT**
 ```php
 ```
-
+***
 ### 5.datepicker : String | Object
 **WHAT**
 ```php
@@ -175,7 +177,7 @@ an adapter for the calendar mage/calendar.js
 ```php
 <input type="text" data-bind="datepicker: value"/>
 ```
-
+***
 ### 6.fadeVisible : Boolean
 **WHAT**
 ```php
@@ -187,7 +189,7 @@ The fadeVisible binding performs the gradual change of the element’s visibilit
 <div data-bind="fadeVisible: isVisible">Foo Bar</div>
 <button click="function () { isVisible(!isVisible()); }">Toggle</button>
 ```
-
+***
 ### 7.i18n : string
 **WHAT**
 ```php
@@ -205,7 +207,7 @@ Translate a string according currently enable locale
 //Way 3
 <translate args="'Translate using the tag'"></translate>
 ```
-
+***
 ### 8.keyboard : [name: number]: (e: KeyboardEvent) => void
 **WHAT**
 ```php
@@ -220,7 +222,7 @@ Allowing setting up keypress event of a specific key
     }
 }"/>
 ```
-
+***
 ### 9.magelnit : [path: string]: Object
 **WHAT**
 ```php
@@ -238,7 +240,7 @@ an adapter for the [data-mage-init] attribute that is used to initialize jQuery 
     }
 }"></div>
 ```
-
+***
 ### 10.optgroup : Array<string> | Array<Object>
 **WHAT**
 ```php
@@ -268,7 +270,7 @@ A decorator for the standard Knockout’s options binding which adds the support
     }]"></select>
 
 ```
-
+***
 ### 11.outerClick : Function()
 **WHAT**
 ```php
@@ -282,7 +284,7 @@ Allowing click event that happends outside of the boundaries of the asscociated 
 }">
 </div>
 ```
-
+***
 ### 12.range : Object
 **WHAT**
 
@@ -301,50 +303,92 @@ an adapter for the jQuery UI Slider widget.
         step: 1
 }"></div>
 ```
+***
+### 13.resizable : Object
+**WHAT**
+```php
+ an adapter for the jQuery UI Resizable widget
+```
 
-### 13.resizable
+**HOW TO USE IT**
+```php
+<div data-bind="resizable: {maxHeight: 200}"></div>
+```
+***
+### 14.scope : String
 **WHAT**
 ```php
 ```
 
 **HOW TO USE IT**
 ```php
-```
+<!-- as an attribute -->
+<div ko-scope="'name.of.component'"></div>
 
-### 14.scope
+<!-- in a standard KO form -->
+<div data-bind="scope: 'name.of.component'"></div>
+
+<!-- without an extra container node -->
+<scope args="'name.of.component'"></scope>
+```
+***
+### 15.staticChecked : Boolean | String | Number | Array <String|Number|Number>
 **WHAT**
 ```php
+Use it for a checkbox (<input type='checkbox'>) or a radio button (<input type='radio'>) 
+
+staticChecked doesn’t change the array of the already selected elements if the value of the associated DOM element changes.
 ```
 
 **HOW TO USE IT**
 ```php
+<input type="checkbox" data-bind="staticChecked: observable"/>
 ```
-
-### 15.staticChecked
+***
+### 16.template : String | Object
 **WHAT**
 ```php
+A customization of the existing Knockout template binding.
+It is used to render a template inside of the associated element
+
 ```
 
 **HOW TO USE IT**
 ```php
+<div data-bind="template: 'path/to/the/template'"></div>
 ```
-
-### 16.template
+***
+### 17.tooltip : Object
 **WHAT**
 ```php
+Magento custom knockout binding for displaying a tooltip.
 ```
 
 **HOW TO USE IT**
 ```php
-```
+//As ATTRIBUTE
+<div tooltip="
+     trigger: '[data-tooltip-trigger=trigger]', 
+     action: 'click', 
+     delay: 300, 
+     track: true,
+     position: 'top' 
+ "> Tooltip data </div>
+ 
+<div data-tooltip-trigger="trigger"/>
 
-### 17.tooltip
-**WHAT**
-```php
-```
-
-**HOW TO USE IT**
-```php
+//As Node
+<div data-bind="
+    tooltip: {
+        trigger: '[data-tooltip-trigger=trigger]',
+        action: 'click', 
+        delay: 300, 
+        track: true,
+        position: 'top' 
+    }  
+"> Tooltip data </div>
+ 
+<div data-tooltip-trigger="trigger"/>
 ```
 
 
