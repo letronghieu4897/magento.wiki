@@ -35,7 +35,7 @@ KnockoutJS In Magento 2_________________________________________________________
 
 ## Custom Magento bindings
 
-### 1.afterRender : 
+### 1.afterRender : (element: Element, viewModel: Object) => void
 **WHAT**
 ```php
 binding notifies its subscriber when an associated element is inserted into the DOM.
@@ -95,7 +95,7 @@ or
 loginFunction : function(){}
 </script>
 ```
-### 2.autoselect
+### 2.autoselect :  Boolean
 **WHAT**
 ```php
 Auto highlights the text when it gets focus
@@ -147,9 +147,206 @@ define([
 <input type="text" data-bind="autoselect: true"/>
 ```
 
-### 3.bindHtml
+### 3.bindHtml : String
 **WHAT**
 ```php
 ```
 
 **HOW TO USE IT**
+```php
+```
+### 4.collapsible : Object
+**WHAT**
+```php
+It can automatically collapse panel when clicking outside of the associated node, toggle optional CSS class when node changes its visibility. 
+```
+
+**HOW TO USE IT**
+```php
+```
+
+### 5.datepicker : String | Object
+**WHAT**
+```php
+an adapter for the calendar mage/calendar.js
+```
+
+**HOW TO USE IT**
+```php
+<input type="text" data-bind="datepicker: value"/>
+```
+
+### 6.fadeVisible : Boolean
+**WHAT**
+```php
+The fadeVisible binding performs the gradual change of the element’s visibility (with an animation effect).
+```
+
+**HOW TO USE IT**
+```php
+<div data-bind="fadeVisible: isVisible">Foo Bar</div>
+<button click="function () { isVisible(!isVisible()); }">Toggle</button>
+```
+
+### 7.i18n : string
+**WHAT**
+```php
+Translate a string according currently enable locale
+```
+
+**HOW TO USE IT**
+```php
+//Way 1
+<div data-bind="i18n: 'Translate as a standard knockout binding'"></div>
+
+//Way 2
+<div translate="'Translate using the attribute'"></div>
+
+//Way 3
+<translate args="'Translate using the tag'"></translate>
+```
+
+### 8.keyboard : [name: number]: (e: KeyboardEvent) => void
+**WHAT**
+```php
+Allowing setting up keypress event of a specific key
+```
+
+**HOW TO USE IT**
+```php
+<input type="text" keyboard="{
+    13: function (e) {
+        console.log('Enter key has been pressed!');
+    }
+}"/>
+```
+
+### 9.magelnit : [path: string]: Object
+**WHAT**
+```php
+an adapter for the [data-mage-init] attribute that is used to initialize jQuery widgets
+```
+
+**HOW TO USE IT**
+```php
+<div mageInit="{
+    'Magento_Ui/js/modal/modal': {
+        autoOpen: true,
+        buttons: false,
+        modalClass: 'modal-system-messages',
+        title: 'Hello world!'
+    }
+}"></div>
+```
+
+### 10.optgroup : Array<string> | Array<Object>
+**WHAT**
+```php
+A decorator for the standard Knockout’s options binding which adds the support of nested options, and renders them as the <optgroup> element.
+```
+
+**HOW TO USE IT**
+```php
+<select data-bind="
+    optionsValue: 'value',
+    optionsText: 'label',
+    optgroup: [{
+        label: 'Swedish Cars',
+        value: [{
+            label: 'Volvo',
+            value: 'volvo'
+        }, {
+            label: 'Saab',
+            value: 'saab'      
+        }]
+    }, {
+        label: 'German Cars',
+        value: [{
+            label: 'Mercedes',
+            value: 'mercedes'
+        }]
+    }]"></select>
+
+```
+
+### 11.outerClick : Function()
+**WHAT**
+```php
+Allowing click event that happends outside of the boundaries of the asscociated element.
+```
+
+**HOW TO USE IT**
+```php
+<div id="target" outerClick="function () {
+    console.log('Clicked outside of the "target" node.');
+}">
+</div>
+```
+
+### 12.range : Object
+**WHAT**
+
+```php
+an adapter for the jQuery UI Slider widget.
+```
+
+**HOW TO USE IT**
+```php
+<div
+    class="data-slider"
+    range="{
+        value: scale,
+        min: 1,
+        max: 200,
+        step: 1
+}"></div>
+```
+
+### 13.resizable
+**WHAT**
+```php
+```
+
+**HOW TO USE IT**
+```php
+```
+
+### 14.scope
+**WHAT**
+```php
+```
+
+**HOW TO USE IT**
+```php
+```
+
+### 15.staticChecked
+**WHAT**
+```php
+```
+
+**HOW TO USE IT**
+```php
+```
+
+### 16.template
+**WHAT**
+```php
+```
+
+**HOW TO USE IT**
+```php
+```
+
+### 17.tooltip
+**WHAT**
+```php
+```
+
+**HOW TO USE IT**
+```php
+```
+
+
+
+
