@@ -3,6 +3,7 @@
 - **1**. Override Order Confirmation Email
 - **2**. Override block, theme.........
 - **3**. Create new tab
+- **4**. Create new CMS page and add Css
 
 *** 
 ## 1.Override Order Confirmation Email
@@ -111,8 +112,22 @@ catalog_product_view.xml
     </body>
 </page>
 ```
-```phtml
+```php
 $block : this variable use as Class in block declare above. [Magento\Catalog\Block\Product\View] 
 
 We can you $block as View. 
 ```
+
+## 4. Create new CMS page and add 
+. ________________________________________________________________________________________
+├── design
+│     └── frontend
+|	     └── [Vendor]
+|		     └── [Extention]
+|			      └── Magento_Sales
+|					 └── templates
+|						 └── email
+|							└── items
+|							      └── order
+|								     └── default.phtml
+. _________________________________________________________________________________________
