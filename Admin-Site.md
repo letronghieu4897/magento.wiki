@@ -1,5 +1,5 @@
 ![Admin](https://cdn.hipwallpaper.com/i/83/71/cnbFNM.jpg)
-# III. Admin Site
+# Admin Site
 - **1**. Create new menu
 - **2**. Create Grid on admin
 - **3**. Create new field 
