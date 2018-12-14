@@ -4,6 +4,7 @@
  - **2**. Multiple site 
  - **3**. Command support
  - **4**. Patch Security Upgrade Version 
+ - **5**. Multiple PHP version
 ***
 
 ## **1**. Change user 
@@ -73,3 +74,13 @@ $ grep -rn "Word_to_need_find" [Folder]/
         );
     }
  ```
+
+## **5**. Multiple PHP version
+```php
+1. Download composer.phar : https://getcomposer.org/composer.phar
+2. php72 composer.phar install = composer install (In single php version) **[composer = php composer.phar]**
+3. Run php  
+	- php72 setup upgrade (On php 7.2) ; php setup:upgrade (On php 7.0)
+	- php72 setup:di:compile 
+	...
+```
