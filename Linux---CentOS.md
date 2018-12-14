@@ -22,10 +22,9 @@ server {
      include /var/www/scanholm/nginx.conf.sample;
 }
 ```
-* **setup env.php**
+* **setup env.php** : app/code/etc
 ```php
-<?php
-Copy from env.php.local
+Copy from env.php.local 
 ```
  * **setup upgrade**
  * **enable cache**
