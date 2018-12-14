@@ -28,7 +28,10 @@ Copy from env.php.local
 ```
  * **setup upgrade**
  * **enable cache**
- 
+* **setup config.php** : app/code/etc
+```php
+Copy from config.php.sample
+```
  ## **3**. Command support 
  ```bash
  1. Find in folder
