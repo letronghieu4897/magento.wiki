@@ -171,3 +171,26 @@ gulp.task('watch', function(){
 - Copy package.json.sample -> package.json
 - Run sudo npm install
 
+```txt
+4
+```
+- Create content for CMS Page 
+```html
+
+EXAMPLE
+
+<h1 style="color:#4A4A4A;"><strong>DEKK OG FELG GUIDE</strong></h1>
+<p style="width: 484px;">Vi vet det kan vær forrvirende å bestille dekk. Her for du forklaringen som kanskje gjør det litt enkeler. Alle dekk står det et noen tall og bokstav kombinasjoner, som sier noe om type, størrelse og kvaliteten på dekket.</p>
+<h2 style="color:#4A4A4A;"><strong>205<span style="color: #b4b4b4;">/55 R 16 87V</span> | SLITEBANE</strong></h2>
+<p style="width: 484px;">Det første tallet (205) er bredden på dekkets slitebane i millimeter, her 205 mm.</p>
+<h2 style="color:#4A4A4A;"><strong><span style="color: #b4b4b4;">205/</span>55 <span style="color: #b4b4b4;">R 16 87V </span>| PROFIL</strong></h2>
+<p style="width: 484px;">Dekkets profil sier noe om dekkets høyde i forhold til bredde. 55 betyr at dekkets høyde er 55 prosent av bredden.</p>
+<h2 style="color:#4A4A4A;"><strong><span style="color: #b4b4b4;">205/55</span> R <span style="color: #b4b4b4;">16 87V</span> | KONSTRUKSJON</strong></h2>
+<p style="width: 484px;">Indikerer konstruksjonsmåte, i dette tilfellet radialdekk. Kan også være D diagonale (gammel måte).</p>
+<h2 style="color:#4A4A4A;"><strong><span style="color: #b4b4b4;">205/55 R</span> 16 <span style="color: #b4b4b4;"> 87V</span> | FELG</strong></h2>
+<p style="width: 484px;">Felgens størrelse, diameter målt i tommer.</p>
+<h2 style="color:#4A4A4A;"><strong><span style="color: #b4b4b4;">205/55 R 16</span> 87<span style="color: #b4b4b4;">V</span> | BELASTNINGSKLASSE</strong></h2>
+<p style="width: 484px;">Belastningsklasse, egen tabel som, 87 = 545 kg. <br> <br> ESK: 545 kg x 4 hjul = 2&nbsp;180 kg totalvekt på bil.</p>
+<h2 style="color:#4A4A4A;"><strong><span style="color: #b4b4b4;">205/55 R 16 87</span>V<span style="color: #b4b4b4;"></span> | HASTIGHETSKLASSE</strong></h2>
+<p>Belastningsklasse, v = 240 km/h <br><br> Q = 160 km/h, <br><br> R = 170 km/h <br><br> S = 180 km/h <br><br> T = 190 km/h <br><br> H = 210 km/h <br><br> V = 240 km/h <br><br> W = 270 km/h <br><br> Y = 300 km/h</p>
+```
