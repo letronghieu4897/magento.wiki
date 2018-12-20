@@ -1,1 +1,1 @@
-[Dropwizard](http://www.dropwizard.io/1.0.2/docs/) - The web framework used
+[Linux CentOS](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS)
