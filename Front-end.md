@@ -119,15 +119,55 @@ We can you $block as View.
 ```
 
 ## 4. Create new CMS page and add 
+```txt
+1
+```
+- Create forlder follow below tree
+```txt
 . ________________________________________________________________________________________
-├── design
-│     └── frontend
-|	     └── [Vendor]
-|		     └── [Extention]
-|			      └── Magento_Sales
-|					 └── templates
-|						 └── email
-|							└── items
-|							      └── order
-|								     └── default.phtml
-. _________________________________________________________________________________________
+├── app
+│     └── code
+|	     └── design
+|		     └── frontend
+|			      └── [Vendor Theme]
+|					 	└── [Source Theme]
+|								  └── web 
+|									   └── scss
+|											 ├── helper
+|											 ├── layout
+|											 └── mixins
+. __________________________________________________________________________________________
+```
+```txt
+2
+```
+- Create gulpfile.js in root folder
+```javascript
+var gulp = require('gulp');
+var sass = require('gulp-sass');
+var livereload = require('gulp-livereload');
+//var sourcemaps = require('gulp-sourcemaps');
+
+gulp.task('sass-porto_child', function(){
+  return gulp.src('app/design/frontend/Smartwave/porto_child/web/css/custom.scss')
+  	//.pipe(sourcemaps.init())
+    .pipe(sass({outputStyle: 'compressed'})) //expanded, nested, compact, compressed
+  	//.pipe(sourcemaps.write())
+    .pipe(livereload())
+    .pipe(gulp.dest('app/design/frontend/Smartwave/porto_child/web/css/'))
+    .pipe(gulp.dest('pub/static/frontend/Smartwave/porto_child/nb_NO/css/'));
+});
+
+gulp.task('watch', function(){
+    livereload.listen();
+	  gulp.watch('app/design/frontend/Smartwave/porto_child/web/css/scss/**/*', ['sass-porto_child']);   
+});
+```
+- Change name folder in above file
+```txt
+3
+```
+- Create new file package.json
+- Copy package.json.sample -> package.json
+- Run sudo npm install
+
