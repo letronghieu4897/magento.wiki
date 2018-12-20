@@ -1,1 +1,1 @@
-[ref-1]: http://example.org
+[Dropwizard](http://www.dropwizard.io/1.0.2/docs/) - The web framework used
