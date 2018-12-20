@@ -37,7 +37,7 @@
 - [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 	- XAMPP
 
-- https://github.com/letronghieu4897/magento/wiki/MAC
+- [**VII.MAC**](https://github.com/letronghieu4897/magento/wiki/MAC)
 	- XAMPP
 
 - **VIII.TRAIN**
