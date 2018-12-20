@@ -30,4 +30,16 @@
 	- Cron Job
  	- Collection
 		- Create Collection 
-		- 
+		- Using Factory
+	- Get Data
+		- From Admin Field
+
+- [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
+	- XAMPP
+
+- https://github.com/letronghieu4897/magento/wiki/MAC
+	- XAMPP
+
+- **VIII.TRAIN**
+	- [**KnockoutJS**](https://github.com/letronghieu4897/magento/wiki/KnockoutJS)
+	- [**RequireJS**](https://github.com/letronghieu4897/magento/wiki/RequireJS)
