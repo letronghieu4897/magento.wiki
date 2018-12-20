@@ -200,3 +200,56 @@ EXAMPLE
 ```
 * Code css 
 	- Create file scss in folder layout has been already created above. 
+```txt
+6
+```
+- Create file custom.scss in folder scss has been already created above. 
+
+```scss 
+Import file scss into this file.
+//EXAMPLE
+//IMPORT SCSS ONLY, NO CSS HERE
+@import "scss/helper/variables";
+@import "scss/mixins/media";
+@import "scss/mixins/css3-mixins";
+@import "scss/mixins/custom";
+
+@import "scss/layout/common";
+@import "scss/layout/contact";
+@import "scss/layout/cart";
+@import "scss/layout/checkout";
+@import "scss/layout/header";
+@import "scss/layout/footer";
+@import "scss/layout/home";
+@import "scss/layout/category";
+@import "scss/layout/new-product-list";
+@import "scss/layout/product";
+@import "scss/layout/product-list";
+@import "scss/layout/login";
+@import "scss/layout/register";
+@import "scss/layout/blog";
+@import "scss/layout/page";
+@import "scss/layout/my-profile";
+@import "scss/layout/search";
+@import "scss/layout/popup";
+@import "scss/layout/quick-add-to-cart";
+@import "scss/layout/update-cart";
+@import "scss/layout/404";
+
+/*
+	Example for media mixins:
+	@include phone{
+		//content goes here
+	}
+
+	Example for css3 mixins:
+	@include border-radius(2px 3px 4px 5px);
+	
+*/
+
+```
+
+```txt
+7
+```
+- Next, We look at the gulpfile.js created before. 
