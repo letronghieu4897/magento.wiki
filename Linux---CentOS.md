@@ -9,6 +9,8 @@
 
 ## **1**. Change user 
 * **chown -R [username].[groupname] /[path]** : chown -R hieunetpower.hieunetpower /var/www/
+
+* Mode to nginx user : **su -s /bin/bash nginx**
 ## **2**. Multiple site 
 * create file in : **/etc/nginx/sites-enabled/[name].conf**
 ```conf
