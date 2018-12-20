@@ -24,6 +24,7 @@
 - **1**. Override Order Confirmation Email
 - **2**. Override block, theme.........
 - **3**. Create new tab
+- **4**. Create new CMS page and add Css
 
 ### V. Back-end
 - **1**. Install Database or Schema
