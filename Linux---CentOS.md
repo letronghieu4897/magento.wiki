@@ -93,7 +93,7 @@ $ grep -rn "Word_to_need_find" [Folder]/
 ## **6**. Upgrade Magento Version : [Link Download](https://magento.com/tech-resources/download)
 ```php
 1. Clone file **local.xml** similar Upgrade Patch Security.
-2. Update Theme on Admin site to load css.
+2. Go to Admin site saving Theme to load css
 3. Download Magento version that you want to upgrade.
 4. Copy all folder downloaded above Paste into Source. 
 5. Check code.
