@@ -5,6 +5,7 @@
  - **3**. Command support
  - **4**. Patch Security Upgrade Version 
  - **5**. Multiple PHP version
+ - **6**. Upgrade Magento Version
 ***
 
 ## **1**. Change user 
@@ -87,4 +88,14 @@ $ grep -rn "Word_to_need_find" [Folder]/
 	- php72 setup upgrade (On php 7.2) ; php setup:upgrade (On php 7.0)
 	- php72 setup:di:compile 
 	...
+```
+
+## **6**. Upgrade Magento Version : [Link Download](https://magento.com/tech-resources/download)
+```php
+1. Clone file **local.xml** similar Upgrade Patch Security.
+2. Update Theme on Admin site to load css.
+3. Download Magento version that you want to upgrade.
+4. Copy all folder downloaded above Paste into Source. 
+5. Check code.
+6. Test on site.
 ```
