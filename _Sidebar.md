@@ -1,8 +1,9 @@
 - [**I.Linux CentOS**](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS)
-	- Change user
-	- Multiple site
-	- Command support
-	- Patch security upgrade version
+	- **Change user**
+	- **Multiple site**
+	- **Command support**
+	- **Patch security upgrade version**
+	- **Upgrade Magento Version**
 
 - [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 	- Set mode 
