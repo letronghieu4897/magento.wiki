@@ -7,40 +7,40 @@
 	- **6. Upgrade Magento Version**
 
 - [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
-	- Set mode 
-	- Clear cache 
-	- Indexer 
+	- **1. Set mode**
+	- **2. Clear cache** 
+	- **3. Indexer**
 
 - [**III.Admin Site**](https://github.com/letronghieu4897/magento/wiki/Admin-Site) 
-	- Create new menu 
-	- Create Grid on admin 
-	- Create new field
+	- **1. Create new menu**
+	- **2. Create Grid on admin**
+	- **3. Create new field**
 		- Front-end : Show field
 		- Back-end : source data for field
-	- Create Config for Cron Job
+	- **4. Create Config for Cron Job**
 		- Create Cron Group
 		- Load Extention for managing CRON JOB
 
 - [**IV.Front-end**](https://github.com/letronghieu4897/magento/wiki/Front-end) 
-	- Override Order Confirmation Email
-	- Override block, theme.........
- 	- Create new tab 
-	- Create new CMS page and add Css
+	- **1. Override Order Confirmation Email**
+	- **2. Override block, theme.........**
+ 	- **3. Create new tab**
+	- **4. Create new CMS page and add Css**
 
 - [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
-	- Install Database or Schema
-	- Cron Job
- 	- Collection
+	- **1. Install Database or Schema**
+	- **2. Cron Job**
+ 	- **3. Collection**
 		- Create Collection 
 		- Using Factory
-	- Get Data
+	- **4. Get Data**
 		- From Admin Field
 
 - [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
-	- XAMPP
+	- **1. XAMPP**
 
 - [**VII.MAC**](https://github.com/letronghieu4897/magento/wiki/MAC)
-	- XAMPP
+	- **1. XAMPP**
 
 - **VIII.TRAIN**
 	- [**KnockoutJS**](https://github.com/letronghieu4897/magento/wiki/KnockoutJS)
