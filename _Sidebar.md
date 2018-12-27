@@ -28,6 +28,8 @@
 	- **4. Create new CMS page and add Css**
 	- **5. Add static block into sidebar left**
 	- **6. Add static block into a block**
+	- **7. Container and Block**
+	- **8. Banner and Slider**
 
 - [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 	- **1. Install Database or Schema**
