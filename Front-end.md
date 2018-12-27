@@ -5,6 +5,7 @@
 - **3**. Create new tab
 - **4**. Create new CMS page and add css
 - **5**. Add static block into sidebar left
+- **6**. Add static block into a block
 *** 
 ## 1.Override Order Confirmation Email
 ```txt
@@ -263,7 +264,6 @@ Import file scss into this file.
 ```
 
 ```xml
-
 <referenceContainer name="sidebar.additional">
      <block class="Magento\Cms\Block\Block" name="[sidebar_left]">
         <arguments>
@@ -306,4 +306,16 @@ Import file scss into this file.
         </referenceContainer>
     </body>
 </page>
+```
+## 6. Add static block into a block 
+```txt
+1. Select Block you want to add a other block into it.
+
+2. Insert Widget > Choose block you want to insert. 
+```
+
+```xml
+CODE LOOK LIKE THIS : 
+
+{{widget type="Magento\Cms\Block\Widget\Block" template="widget/static_block/default.phtml" block_id="135" type_name="CMS Static Block"}}
 ```
