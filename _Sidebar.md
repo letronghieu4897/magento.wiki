@@ -26,6 +26,7 @@
 	- **2. Override block, theme.........**
  	- **3. Create new tab**
 	- **4. Create new CMS page and add Css**
+	- **5. Add static block into sidebar left**
 
 - [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 	- **1. Install Database or Schema**
