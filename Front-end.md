@@ -3,8 +3,8 @@
 - **1**. Override Order Confirmation Email
 - **2**. Override block, theme.........
 - **3**. Create new tab
-- **4**. Create new CMS page and add Css
-
+- **4**. Create new CMS page and add css
+- **5**. Add static block into sidebar left
 *** 
 ## 1.Override Order Confirmation Email
 ```txt
@@ -253,3 +253,21 @@ Import file scss into this file.
 7
 ```
 - Next, We look at the gulpfile.js created before. 
+
+## 5.Add static block into sidebar left
+```txt
+1. Go to Admin site 
+2. Content > Pages > [Your Page] > Edit > Design > Layout Update XML
+3. Add to Layout Update XML the below code.
+```
+
+```xml
+
+<referenceContainer name="sidebar.additional">
+     <block class="Magento\Cms\Block\Block" name="[sidebar_left]">
+        <arguments>
+            <argument name="block_id" xsi:type="string">[sidebar_left]</argument>
+        </arguments>
+    </block>
+</referenceContainer>
+```
