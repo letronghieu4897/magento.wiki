@@ -255,6 +255,7 @@ Import file scss into this file.
 - Next, We look at the gulpfile.js created before. 
 
 ## 5.Add static block into sidebar left
+**1** For only one page specific.
 ```txt
 1. Go to Admin site 
 2. Content > Pages > [Your Page] > Edit > Design > Layout Update XML
@@ -270,4 +271,39 @@ Import file scss into this file.
         </arguments>
     </block>
 </referenceContainer>
+```
+
+**2** For all page 
+/app/design/frontend/<Vendor>/<theme>/Magento_Cms/layout/cms_page_view.xml
+```txt
+. ________________________________________________________________________________________
+├── app
+|	 └── design
+|		   └── frontend
+|			      └── [Vendor Theme]
+|					 	 └── [Source Theme]
+|								  └── Magento_Cms
+|									   		└── layout
+|											 	   └── cms_page_view.xml
+. __________________________________________________________________________________________
+```
+```xml
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © 2013-2017 Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceContainer name="sidebar.additional">
+            <block class="Magento\Cms\Block\Block" name="mycustomstaticblock">
+                <arguments>
+                    <argument name="block_id" xsi:type="string">static_block_id</argument>
+                </arguments>
+            </block>
+        </referenceContainer>
+    </body>
+</page>
 ```
