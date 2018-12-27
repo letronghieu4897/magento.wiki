@@ -6,6 +6,8 @@
 - **4**. Create new CMS page and add css
 - **5**. Add static block into sidebar left
 - **6**. Add static block into a block
+- **7**. Container and Block
+- **8**. Banner and Slider
 *** 
 ## 1.Override Order Confirmation Email
 ```txt
@@ -318,4 +320,66 @@ Import file scss into this file.
 CODE LOOK LIKE THIS : 
 
 {{widget type="Magento\Cms\Block\Widget\Block" template="widget/static_block/default.phtml" block_id="135" type_name="CMS Static Block"}}
+```
+
+## 7. Container and Block 
+```php
+1. Container : referenceContainer is call this container, this container will contain all child. After call that , The container will echo all child. If you want to add container or block into this. CODE BELOW
+
+2. Block : Only ready that block, not convert child of block. This is difference between Block and Container. You want to Overwrite Block. Write referenceBlock to overwrite.
+```
+```xml
+1. Check where is the container you want to reference. 
+
+2. Often registration.php to see name of Folder
+
+3. Create a Folder with name you found above
+
+4. And then , create path the same with path of container you want to reference. With same name file.
+
+5. Add code below
+```
+
+```xml
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © 2018 Porto. All rights reserved.
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" layout="2columns-left" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceContainer name="page.top">
+            <container name="banner-top-container" htmlTag="div" htmlClass="banner-top" before="-">            
+                <container name="banner-top-container-inside">
+                    <block class="Magento\Cms\Block\Block" name="banner-top">
+                        <arguments>
+                            <argument name="block_id" xsi:type="string">category_banner_top</argument>
+                        </arguments>
+                    </block>
+                </container>
+            </container>
+        </referenceContainer>
+    </body>
+</page>
+```
+**Explain**
+```txt
+<container name="banner-top-container" htmlTag="div" htmlClass="banner-top" before="-">  
+
+1. before="-" 					: Insert container on head.
+2. before="<container-name>" 	: Insert container on top of this container name.
+3. WITH after is opposite.
+```
+```txt
+1. Inspect to check container or block base on command 
+```
+
+## 8. Banner and Slider
+```txt
+1. Load or Copy extension : Banner Slider.
+
+2. Create a banner and add banner to slider.
+
+3. Add banner to page.
 ```
