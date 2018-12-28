@@ -9,6 +9,7 @@
 - **7**. Container and Block
 - **8**. Banner and Slider
 - **9**. Multiple languages
+- **10**. Fix layout of theme 
 *** 
 ## 1.Override Order Confirmation Email
 ```txt
@@ -402,4 +403,28 @@ CODE LOOK LIKE THIS :
 Translate English to Norway languages
 
 "Add to Cart","LEGG I HANDLEKURV"
+```
+
+## 10. Fix layout of theme 
+```php
+Example in Bridgestone
+. ________________________________________________________________________________________
+├── app
+|	 └── design
+|		   └── frontend
+|			      └── Smartwave
+|					 	 ├── porto
+|						 |	   └── pla pla pla
+|						 |				 └── category_filter.phtml
+|						 └── porto-child 
+|							    └── pla pla pla 
+|										  └── category_filter.phtml  
+. __________________________________________________________________________________________
+```
+```php 
+1. Create a path the same with folder of theme. 
+porto : Parent theme.
+porto-child : Theme overwrite.
+
+2. Copy file from porto to porto-child 
 ```
