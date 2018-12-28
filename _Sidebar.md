@@ -30,6 +30,7 @@
 	- **6. Add static block into a block**
 	- **7. Container and Block**
 	- **8. Banner and Slider**
+	- **9. Multiple languages**
 
 - [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 	- **1. Install Database or Schema**
