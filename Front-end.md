@@ -8,6 +8,7 @@
 - **6**. Add static block into a block
 - **7**. Container and Block
 - **8**. Banner and Slider
+- **9**. Multiple languages
 *** 
 ## 1.Override Order Confirmation Email
 ```txt
@@ -382,4 +383,23 @@ CODE LOOK LIKE THIS :
 2. Create a banner and add banner to slider.
 
 3. Add banner to page.
+```
+
+## 9. Multiple languages
+```txt
+. ________________________________________________________________________________________
+├── app
+|	 └── design
+|		   └── frontend
+|			      └── [Vendor Theme]
+|					 	 └── [Source Theme]
+|									└── i18n
+|										 └── nb_NO.csv 
+. __________________________________________________________________________________________
+```
+
+```xml
+Translate English to Norway languages
+
+"Add to Cart","LEGG I HANDLEKURV"
 ```
