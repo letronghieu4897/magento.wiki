@@ -10,6 +10,7 @@
 - **8**. Banner and Slider
 - **9**. Multiple languages
 - **10**. Fix layout of theme 
+- **11**. Get image from Category Image
 *** 
 ## 1.Override Order Confirmation Email
 ```txt
@@ -427,4 +428,84 @@ porto : Parent theme.
 porto-child : Theme overwrite.
 
 2. Copy file from porto to porto-child 
+```
+
+## 11. Get image from Category Image 
+```phtml
+<?php
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$storeManager = $objectManager->get('\Magento\Store\Model\StoreManagerInterface');
+$mediaUrl =$storeManager->getStore()->getBaseUrl(\Magento\Framework\UrlInterface::URL_TYPE_MEDIA);
+$category = $objectManager->get('Magento\Framework\Registry')->registry('current_category'); //Get Current Category
+?>
+<?php if($category): ?>
+<?php 
+$subcats = $category->getChildrenCategories();
+$_helper = $this->helper('Magento\Catalog\Helper\Output');
+    if(count($subcats)>0){
+?>
+<div class="block-category-list">
+    <div class="block-head">
+        <p> <?= __('FINN DEKK') ?> </p>
+    </div>
+    <div class="block-title">
+        <img src="<?= $mediaUrl ?>catalog/tmp/category/<?= strtolower(preg_replace('/[^A-Za-z0-9\-]/', '', str_replace(" ", "_", $category->getName())));?>.png"/>
+        <strong><?php echo $category->getName() ?></strong>
+    </div>
+    <div class="block-content">
+        <ol class="items">
+        <?php
+        foreach($subcats as $subcat){ 
+        ?>
+            <li class="item">
+                <img src="<?= $mediaUrl ?>catalog/tmp/category/<?= strtolower(preg_replace('/[^A-Za-z0-9\-]/', '', str_replace(" ", "_", $subcat->getName())));?>.png"/>
+                <a href="<?php echo $subcat->getUrl() ?>"><?php echo $subcat->getName() ?></a>
+            </li>
+        <?php
+            }
+        ?>
+        </ol>
+    </div>
+    <script type="text/javascript">
+    require([
+        'jquery'
+    ], function ($) {
+        $("#layered-filter-block").before($(".block.block-category-list"));
+    });
+    </script>
+</div>
+<?php
+    }
+?>
+<?php endif; ?>
+```
+
+```phtml
+GET MEDIA URL to combine with path image in category.
+
+$storeManager = $objectManager->get('\Magento\Store\Model\StoreManagerInterface');
+$mediaUrl =$storeManager->getStore()->getBaseUrl(\Magento\Framework\UrlInterface::URL_TYPE_MEDIA);
+
+
+```
+
+```phtml
+$mediaUrl ?>catalog/tmp/category/<?= strtolower(preg_replace('/[^A-Za-z0-9\-]/', '', str_replace(" ", "_", $category->getName())));
+
+1. $mediaUrl : Above 
+
+2. catalog/tmp/category : Folder contain image in admin categories image
+
+3. strtolower : Transfer to lower words 
+
+4. preg_replace : Remove special letters 
+
+5. str_replace : replace any word you need. 
+
+=> Purpose : Replace name of Category to a lower words without space between words. To specific image name. 
+
+YOU WANT TO CHANGE IMAGE IN MENU LEFT SIDEBAR. 
+1. Set the name of image with rule : <nameoficon>. 
+2. Load it in specific category.
+DONE.
 ```
