@@ -36,6 +36,28 @@ gulp.task('watch',function() {
     gulp.watch(sassFiles,gulp.series('styles'));
 });
 ```
+```php 
+NODE
+```
+```javascript
+gulp 3.x.x 
+
+gulp.task('watch', function() {
+  gulp.watch('app/css/*.css', ['styles']);
+  gulp.watch('app/js/*.js', ['scripts']);
+  gulp.watch('app/img/*', ['images']);
+});
+
+
+gulp 4.x.x 
+
+gulp.task('watch', function() {
+  gulp.watch('app/css/*.css', gulp.series('styles'));
+  gulp.watch('app/js/*.js', gulp.series('scripts'));
+  gulp.watch('app/img/*', gulp.series('images'));
+});
+```
+
 ```txt 
 1. Install module sass to combine scss/sass 
 
