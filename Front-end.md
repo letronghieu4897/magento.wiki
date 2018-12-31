@@ -431,6 +431,7 @@ porto-child : Theme overwrite.
 ```
 
 ## 11. Get image from Category Image 
+### *NOTE : WRONG WAY
 ```phtml
 <?php
 $objectManager = \Magento\Framework\App\ObjectManager::getInstance();
@@ -490,6 +491,7 @@ $mediaUrl =$storeManager->getStore()->getBaseUrl(\Magento\Framework\UrlInterface
 ```
 
 ```phtml
+
 $mediaUrl ?>catalog/tmp/category/<?= strtolower(preg_replace('/[^A-Za-z0-9\-]/', '', str_replace(" ", "_", $category->getName())));
 
 1. $mediaUrl : Above 
@@ -508,4 +510,84 @@ YOU WANT TO CHANGE IMAGE IN MENU LEFT SIDEBAR.
 1. Set the name of image with rule : <nameoficon>. 
 2. Load it in specific category.
 DONE.
+```
+
+### RIGHT WAY 
+```phtml
+<?php
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$storeManager = $objectManager->get('\Magento\Store\Model\StoreManagerInterface');
+$mediaUrl =$storeManager->getStore()->getBaseUrl(\Magento\Framework\UrlInterface::URL_TYPE_MEDIA);
+$category = $objectManager->get('Magento\Framework\Registry')->registry('current_category'); //Get Current Category
+?>
+<?php if($category): ?>
+<?php 
+$subcats = $category->getChildrenCategories();
+$_helper = $this->helper('Magento\Catalog\Helper\Output');
+    if(count($subcats)>0){
+?>
+<div class="block-category-list">
+    <div class="block-head">
+        <p> <?= __('FINN DEKK') ?> </p>
+    </div>
+    <div class="block-title">
+        <div class="container-icon-title">
+            <img src="<?= $category->getImageUrl();?>"/>
+        </div>
+        <strong><?php echo $category->getName(); ?></strong>
+    </div>
+    <div class="block-content">
+        <ol class="items">
+        <?php
+        foreach($subcats as $subcat){ 
+            $_category = $objectManager->create('Magento\Catalog\Model\Category')->load($subcat->getId());
+            
+        ?>
+            <li class="item">
+                <div class="container-icon-content">
+                    <img src="<?= $_category->getImageUrl();?>"/>
+                </div>
+                <a href="<?php echo $subcat->getUrl() ?>"><?php echo strtoupper($subcat->getName()) ?></a>
+            </li>
+        <?php
+            }
+        ?>
+        </ol>
+    </div>
+    <script type="text/javascript">
+    require([
+        'jquery'
+    ], function ($) {
+        $("#layered-filter-block").before($(".block.block-category-list"));
+    });
+    </script>
+</div>
+<?php
+    }
+?>
+<?php endif; ?>
+```
+
+```html
+<img src="<?= $category->getImageUrl();?>"/> 
+
+Get image of Category 
+```
+
+```php
+<?php
+        foreach($subcats as $subcat){ 
+           ******** $_category = $objectManager->create('Magento\Catalog\Model\Category')->load($subcat->getId()); ********
+        ?>
+            <li class="item">
+                <div class="container-icon-content">
+                    <img src="<?= $_category->getImageUrl();?>"/>
+                </div>
+                <a href="<?php echo $subcat->getUrl() ?>"><?php echo strtoupper($subcat->getName()) ?></a>
+            </li>
+        <?php
+            }
+        ?>
+
+GET IMAGE OF CHILD CATEGORY.
 ```
