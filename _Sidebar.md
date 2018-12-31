@@ -5,6 +5,7 @@
 	- **4. Patch security upgrade version**
 	- **5. Multiple PHP version**
 	- **6. Upgrade Magento Version**
+	- **7. Setup Server Staging**
 
 - [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 	- **1. Set mode**
