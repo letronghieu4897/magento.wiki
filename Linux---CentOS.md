@@ -196,6 +196,8 @@ SETUP SITE :
 
 7. Create Database and import file sql above.
 
+8. Go to /app/etc/ cp local.xml.<environment> local.xml
+
 ```
 ### 1. /etc/nginx/site-enabled/makestyle.conf 
 ```conf 
@@ -331,5 +333,4 @@ $ scp <your_username>@<removehost.com> : <path/file.sql> <folder container>
 3. $ CREATE DATABASE <name>;
 
 4. $ mysql -u <username> -p <new_database> < <data-dump>.sql
-
 ```
