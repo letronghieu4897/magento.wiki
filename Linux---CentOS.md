@@ -72,6 +72,7 @@ $ grep -rn "Word_to_need_find" [Folder]/
  8. Testing Code : Show diff 
 
  9. Testing Page : Order, Payment, Login, ...
+
  ```
  ```php
  Mage.php 
@@ -121,6 +122,7 @@ $ grep -rn "Word_to_need_find" [Folder]/
 8. Go to : system/Configuration/Payment methods/Klarna 
 	- Eid : 3568
 	- Shared secret : Bg7YmXRmAHkxzd8
+	- Server : Testdrive
  
 9. Test on site.
 ```
