@@ -7,6 +7,7 @@
  - **5**. Multiple PHP version
  - **6**. Upgrade Magento Version
  - **7**. Setup Server Staging
+ - **8**. Upgrade php7 for magento 1
 ***
 
 ## **1**. Change user 
@@ -172,4 +173,162 @@ server {
      set $MAGE_ROOT /var/www/html/bridgestone/public_html;
      include /var/www/html/bridgestone/public_html/nginx.conf;
 }
+```
+
+## 8. Upgrade php7 for magento 1 
+```php
+FLOW NGINX : Example for makestyle [1, 2, 3]
+
+1. /etc/nginx/site-enabled/makestyle.conf 
+
+2. <MAGE_ROOT>/public_html/nginx.sample.conf
+
+3. /etc/php/7.2/fpm/pool.d/www.conf
+
+SETUP SITE : 
+
+4. Connect to server with host, user and password get in LastPast Extention.
+
+5. After connect, We dump Database. 
+
+6. Go to local site get file sql dumped from server.
+
+7. Create Database and import file sql above.
+
+```
+### 1. /etc/nginx/site-enabled/makestyle.conf 
+```conf 
+makestyle.conf 
+
+server {
+
+     listen 80;
+
+     server_name makestyle.no.staging.netpower.cloud;
+
+
+     access_log  /var/www/html/makestyle/logs/access.log;
+     error_log   /var/www/html/makestyle/logs/error.log  error;
+
+     set $MAGE_ROOT /var/www/html/makestyle/public_html;
+     root /var/www/html/makestyle/public_html;
+     include /var/www/html/makestyle/public_html/nginx.conf.sample;
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/lillemaja.no.staging.netpower.cloud/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/lillemaja.no.staging.netpower.cloud/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+```
+
+```conf
+Then,     include /var/www/html/makestyle/public_html/nginx.conf.sample;
+```
+### 2. <MAGE_ROOT>/public_html/nginx.sample.conf
+```conf
+location / {
+        index index.html index.php; ## Allow a static html file to be shown first
+        try_files $uri $uri/ @handler; ## If missing pass the URI to Magento's front handler
+        expires 30d; ## Assume all files are cachable
+    }
+
+    ## These locations would be hidden by .htaccess normally
+    location ^~ /app/                { deny all; }
+    location ^~ /includes/           { deny all; }
+    location ^~ /lib/                { deny all; }
+    location ^~ /media/downloadable/ { deny all; }
+    location ^~ /pkginfo/            { deny all; }
+    location ^~ /report/config.xml   { deny all; }
+    location ^~ /var/                { deny all; }
+
+    location /var/export/ { ## Allow admins only to view export folder
+        auth_basic           "Restricted"; ## Message shown in login window
+        auth_basic_user_file htpasswd; ## See /etc/nginx/htpassword
+        autoindex            on;
+    }
+
+    location  /. { ## Disable .htaccess and other hidden files
+        return 404;
+    }
+
+    location @handler { ## Magento uses a common front handler
+        rewrite / /index.php;
+    }
+
+    location ~ .php/ { ## Forward paths like /js/index.php/x.js to relevant handler
+        rewrite ^(.*.php)/ $1 last;
+    }
+
+    location ~ .php$ { ## Execute PHP scripts
+        if (!-e $request_filename) { rewrite / /index.php last; } ## Catch 404s that try_files miss
+        expires        off; ## Do not cache dynamic content
+
+        fastcgi_pass   127.0.0.1:9002;
+
+        fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
+
+#        fastcgi_param  MAGE_RUN_CODE default; ## Store code is defined in administration > Configuration > Manage Stores
+
+#        fastcgi_param  MAGE_RUN_TYPE store;
+
+        fastcgi_read_timeout 300;
+
+        include        fastcgi_params; ## See /etc/nginx/fastcgi_params
+    }
+
+```
+```txt
+nginx.conf.sample : To config nginx variable environment for Magento
+```
+### 3. /etc/php/7.2/fpm/pool.d/www.conf
+```conf
+...
+...
+; The address on which to accept FastCGI requests.
+; Valid syntaxes are:
+;   'ip.add.re.ss:port'    - to listen on a TCP socket to a specific IPv4 address on
+;                            a specific port;
+;   '[ip:6:addr:ess]:port' - to listen on a TCP socket to a specific IPv6 address on
+;                            a specific port;
+;   'port'                 - to listen on a TCP socket to all addresses
+;                            (IPv6 and IPv4-mapped) on a specific port;
+;   '/path/to/unix/socket' - to listen on a unix socket.
+; Note: This value is mandatory.
+;listen = /run/php/php7.2-fpm.sock
+listen = 127.0.0.1:9002
+...
+...
+```
+```txt
+TO CHECK PORT LISTEN OF PHP 7.2
+```
+
+### 4. Connect to server with host, user and password get in LastPass Extention.
+
+### 5. Dump Database 
+```php
+1. Go to folder private
+
+2. $ History | grep "mysqldump"  	: To check history with command dump database
+
+3. Put Name is name_yyyy_mm_dd.sql  : $ mysqldump -u makestylepro -p makestylepro > makestylepro_2019_01_04.sql [Get information of database in LastPass extension].
+```
+
+### 6. Get file from server to local
+```bash
+$ scp <your_username>@<removehost.com> : <path/file.sql> <folder container>
+```
+
+### 7. Create Database and import file sql above
+```bash
+1. $ mysql -u <username> -p 
+
+2. $ SHOW DATABASES;
+
+3. $ CREATE DATABASE <name>;
+
+4. $ mysql -u <username> -p <new_database> < <data-dump>.sql
+
 ```
