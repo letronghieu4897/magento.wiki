@@ -114,7 +114,15 @@ $ grep -rn "Word_to_need_find" [Folder]/
 
 5. Check code.
 
-6. Test on site.
+6. Change email sender on : system/configuration/Store email addresses
+
+7. Change email in SMTP pro : netpowerdev@gmail.com - webPower2010
+
+8. Go to : system/Configuration/Payment methods/Klarna 
+	- Eid : 3568
+	- Shared secret : Bg7YmXRmAHkxzd8
+ 
+9. Test on site.
 ```
 
 ## **7**. Setup Server Staging
