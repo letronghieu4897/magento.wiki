@@ -176,6 +176,7 @@ server {
 ```
 
 ## 8. Upgrade php7 for magento 1 
+[SCP ](http://www.hypexr.org/linux_scp_help.php)
 ```php
 FLOW NGINX : Example for makestyle [1, 2, 3]
 
