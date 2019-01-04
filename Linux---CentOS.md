@@ -197,6 +197,8 @@ SETUP SITE :
 7. Create Database and import file sql above.
 
 8. Go to /app/etc/ cp local.xml.<environment> local.xml
+
+9. Change url in database. Table core_config_table
 ```
 ### 1. /etc/nginx/site-enabled/makestyle.conf 
 ```conf 
@@ -337,4 +339,24 @@ $ scp <your_username>@<removehost.com> : <path/file.sql> <folder container>
 ### 8. Go to /app/etc/ cp local.xml.<environment> local.xml 
 ```txt
 fix connection information
+host
+username
+password
+database
+base url 
+admin = desktop
+```
+
+### 9. Change url in database. Table core_config_table
+```txt
+WAY 1 : 
+- Use HeidiSQL to change url in core_config_table 
+
+WAY 2 : 
+- Command line 
+	$ mysql -u netpower -p
+	$ use <database name>;
+	$ use <table name>;
+	$ select * from core_config_table where %base_url% limit 5; [NOT EXACTLY]
+	$ update url.
 ```
