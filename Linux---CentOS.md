@@ -359,4 +359,8 @@ WAY 2 :
 	$ use <table name>;
 	$ select * from core_config_table where %base_url% limit 5; [NOT EXACTLY]
 	$ update url.
+
+
+
+- Clear Cache : rm -rf var/cache/*
 ```
