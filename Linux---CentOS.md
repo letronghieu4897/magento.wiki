@@ -124,9 +124,12 @@ $ grep -rn "Word_to_need_find" [Folder]/
 	- Shared secret : Bg7YmXRmAHkxzd8
 	- Server : Testdrive
  
-9. Test on site.
-```
+9. Go to system > configuration > google API : Create google API and add key
 
+10. Test on site.
+
+```
+# [LINK CREATE CAPTCHA](https://www.google.com/recaptcha/admin#list)
 ## **7**. Setup Server Staging
 ```php
 EXAMPLE : Bridgestone
