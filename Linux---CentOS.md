@@ -137,6 +137,7 @@ $ grep -rn "Word_to_need_find" [Folder]/
 ```
 # [LINK CREATE CAPTCHA](https://www.google.com/recaptcha/admin#list)
 # [LINK FIX LOGIN ISSUE](https://www.sitepoint.com/fix-magento-login-issues-cookies-sessions/)
+# [LINK CONFIG SMTP](https://thachpham.com/wordpress/wordpress-tutorials/smtp-gmail-wordpress.html)
 ## **7**. Setup Server Staging
 ```php
 EXAMPLE : Bridgestone
