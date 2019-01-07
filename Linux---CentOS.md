@@ -128,6 +128,8 @@ $ grep -rn "Word_to_need_find" [Folder]/
 
 10. Test on site.
 
+11. If login -> redirect to login page [Duplicate cookie problem]
+
 ```
 # [LINK CREATE CAPTCHA](https://www.google.com/recaptcha/admin#list)
 ## **7**. Setup Server Staging
