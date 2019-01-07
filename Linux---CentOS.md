@@ -134,6 +134,10 @@ $ grep -rn "Word_to_need_find" [Folder]/
 	- System > Configuration -> Cookie -> Cookie Domain : Add subdomain
 	EXAMPLE : makestyle.no.staging.netpower.cloud
 	- Clear cookies and Login -> OK
+
+12. If block doesn't exist on page. 
+	- Check permission : system > permission > block
+	- Check page : CMS > page 
 ```
 # [LINK CREATE CAPTCHA](https://www.google.com/recaptcha/admin#list)
 # [LINK FIX LOGIN ISSUE](https://www.sitepoint.com/fix-magento-login-issues-cookies-sessions/)
