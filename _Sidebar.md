@@ -22,6 +22,7 @@
 	- **4. Create Config for Cron Job**
 		- Create Cron Group
 		- Load Extention for managing CRON JOB
+	- **5. Remove Extension**
 
 - [**IV.Front-end**](https://github.com/letronghieu4897/magento/wiki/Front-end) 
 	- **1. Override Order Confirmation Email**
