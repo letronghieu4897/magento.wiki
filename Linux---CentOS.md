@@ -130,6 +130,7 @@ $ grep -rn "Word_to_need_find" [Folder]/
 
 11. If login -> redirect to login page [Duplicate cookie problem]
 	- System > Configuration -> Cookie -> Cookie Domain : Add subdomain
+	EXAMPLE : makestyle.no.staging.netpower.cloud
 ```
 # [LINK CREATE CAPTCHA](https://www.google.com/recaptcha/admin#list)
 # [LINK FIX LOGIN ISSUE](https://www.sitepoint.com/fix-magento-login-issues-cookies-sessions/)
