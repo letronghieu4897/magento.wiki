@@ -576,5 +576,11 @@ class Cron extends \Magento\Framework\App\Config\Value
 
 ## [5. Remove Extention](https://meetanshi.com/blog/uninstall-and-remove-a-magento-2-extension/)
 ```bash
+$ php bin/magento module:status
 
+$ php bin/magento module:disable <ExtensionProvider_ExtensionName> --clear-static-content
+$ php bin/magento setup:upgrade
+
+$ cd app/code/<ExtensionProvider>/
+$ rm -rf <ExtensionName>
 ```
