@@ -9,6 +9,7 @@
 	- **4.1**. Create Cron Group
 	- **4.2**. Load Extention for managing CRON JOB
 - **5**. Remove Extension
+- **6**. Add Extension
 ***
 ## **1**. Create new Menu 
 * **app/code/[Vendor]/[Extention]/etc/adminhtml/menu.xml**
@@ -574,7 +575,7 @@ class Cron extends \Magento\Framework\App\Config\Value
 }
 ```
 
-## [5. Remove Extention](https://meetanshi.com/blog/uninstall-and-remove-a-magento-2-extension/)
+## [5. Remove Extension](https://meetanshi.com/blog/uninstall-and-remove-a-magento-2-extension/)
 ```bash
 $ php bin/magento module:status
 
@@ -583,4 +584,25 @@ $ php bin/magento setup:upgrade
 
 $ cd app/code/<ExtensionProvider>/
 $ rm -rf <ExtensionName>
+```
+
+## 6. Add Extension
+```txt
+if : folder having structure -> Copy paste.
+else if : folder not having structure
+	- Check file registration.php -> create folder 
+	- EXAMPLE : Magenstore_Bannerslider -> Folder : Magenstore > Bannerslider
+	- Because when file run : Magenstore_Bannerslider -> Magenstore/Bannerslider
+```
+```php
+registration.php
+
+<?php
+
+\Magento\Framework\Component\ComponentRegistrar::register(
+    \Magento\Framework\Component\ComponentRegistrar::MODULE,
+    'Magestore_Bannerslider',
+    __DIR__
+);
+
 ```
