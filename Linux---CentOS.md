@@ -115,7 +115,9 @@ $ grep -rn "Word_to_need_find" [Folder]/
 
 5. Check code.
 
-6. Change email sender on : system/configuration/Store email addresses
+6. Change email sender on : 
+	- system/configuration/Store email addresses 
+	- system/configuration/general/contact
 
 7. Change email in SMTP pro : netpowerdev@gmail.com - webPower2010
 
