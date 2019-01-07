@@ -129,9 +129,10 @@ $ grep -rn "Word_to_need_find" [Folder]/
 10. Test on site.
 
 11. If login -> redirect to login page [Duplicate cookie problem]
-
+	- System > Configuration -> Cookie -> Cookie Domain : Add subdomain
 ```
 # [LINK CREATE CAPTCHA](https://www.google.com/recaptcha/admin#list)
+# [LINK FIX LOGIN ISSUE](https://www.sitepoint.com/fix-magento-login-issues-cookies-sessions/)
 ## **7**. Setup Server Staging
 ```php
 EXAMPLE : Bridgestone
