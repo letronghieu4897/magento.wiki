@@ -8,6 +8,7 @@
 - **4**. Create Config for Cron Job
 	- **4.1**. Create Cron Group
 	- **4.2**. Load Extention for managing CRON JOB
+- **5**. Remove Extension
 ***
 ## **1**. Create new Menu 
 * **app/code/[Vendor]/[Extention]/etc/adminhtml/menu.xml**
@@ -571,4 +572,9 @@ class Cron extends \Magento\Framework\App\Config\Value
         return parent::afterSave();
     }
 }
+```
+
+## [5. Remove Extention](https://meetanshi.com/blog/uninstall-and-remove-a-magento-2-extension/)
+```bash
+
 ```
