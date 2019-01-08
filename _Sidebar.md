@@ -1,13 +1,13 @@
 - [**I.Linux CentOS**](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS)
-	- **1. Change user**
-	- **2. Multiple site**
-	- **3. Command support**
-	- **4. Patch security upgrade version**
-	- **5. Multiple PHP version**
-	- **6. Upgrade Magento Version**
-	- **7. Setup Server Staging**
-	- **8. Upgrade php7 for magento 1**
-	- **9. Deploy on server (Production mode)**
+	- **[1. Change user](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#1-change-user)**
+	- **[2. Multiple site](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#2-multiple-site)**
+	- **[3. Command support](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#3-command-support)**
+	- **[4. Patch security upgrade version](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#4-patch-security-upgrade-version)**
+	- **[5. Multiple PHP version](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#5-multiple-php-version)**
+	- **[6. Upgrade Magento Version](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#6-upgrade-magento-version)**
+	- **[7. Setup Server Staging](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#7-setup-server-staging)**
+	- **[8. Upgrade php7 for magento 1](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#8-upgrade-php7-for-magento-1)**
+	- **[9. Deploy on server](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#9-deploy-on-server)**
 
 - [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 	- **1. Set mode**
