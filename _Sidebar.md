@@ -40,12 +40,12 @@
 	- **[11. Get image from Category Image](https://github.com/letronghieu4897/magento/wiki/Front-end#11get-image-from-category-image)**
 
 - [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
-	- **1. Install Database or Schema**
-	- **2. Cron Job**
- 	- **3. Collection**
+	- **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
+	- **[2. Cron Job](https://github.com/letronghieu4897/magento/wiki/Back-end#2cron-job)**
+ 	- **[3. Collection](https://github.com/letronghieu4897/magento/wiki/Back-end#3collection)**
 		- Create Collection 
 		- Using Factory
-	- **4. Get Data**
+	- **[4. Get Data](https://github.com/letronghieu4897/magento/wiki/Back-end#4get-data)**
 		- From Admin Field
 
 - [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
