@@ -7,6 +7,7 @@
 	- **6. Upgrade Magento Version**
 	- **7. Setup Server Staging**
 	- **8. Upgrade php7 for magento 1**
+	- **9. Deploy on server (Production mode)**
 
 - [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 	- **1. Set mode**
