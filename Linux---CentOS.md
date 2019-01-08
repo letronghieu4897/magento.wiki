@@ -158,6 +158,8 @@ EXAMPLE : Bridgestone
 4. Export database on http://sql.vn-php.netpower.lan to file SQL
 
 5. Use WinSCP to connect to server and copy file SQL to this place 
+[Or we can use (6. Get file from server to local) in section 8.Upgrade php version]
+
 
 6. Import sql 
 	* mysql -u netpower -p 'bridgestone' < 'file_database'.sql
