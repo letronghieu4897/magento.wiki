@@ -10,9 +10,9 @@
 	- **[9. Deploy on server](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#9-deploy-on-server)**
 
 - [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
-	- **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System/_edit#1-set-mode)**
-	- **[2. Clear cache](https://github.com/letronghieu4897/magento/wiki/System/_edit#2-clear-cache)** 
-	- **[3. Indexer](https://github.com/letronghieu4897/magento/wiki/System/_edit#3-indexer)**
+	- **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System#1-set-mode)**
+	- **[2. Clear cache](https://github.com/letronghieu4897/magento/wiki/System#2-clear-cache)** 
+	- **[3. Indexer](https://github.com/letronghieu4897/magento/wiki/System#3-indexer)**
 
 - [**III.Admin Site**](https://github.com/letronghieu4897/magento/wiki/Admin-Site) 
 	- **1. Create new menu**
