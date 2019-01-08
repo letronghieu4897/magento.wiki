@@ -1,18 +1,20 @@
 ![Front-end](https://varianto25.com/assets/img/wallpapers/front-end/social.jpg)
 # Front-end
-- **1**. Override Order Confirmation Email
-- **2**. Override block, theme.........
-- **3**. Create new tab
-- **4**. Create new CMS page and add css
-- **5**. Add static block into sidebar left
-- **6**. Add static block into a block
-- **7**. Container and Block
-- **8**. Banner and Slider
-- **9**. Multiple languages
-- **10**. Fix layout of theme 
-- **11**. Get image from Category Image
+### [Go Footer](#footer)
+- **[1. Override Order Confirmation Email](#1override-order-confirmation-email)**
+- **[2. Override block, theme.........](#2override-block-theme)**
+- **[3. Create new tab](#3create-new-tab)**
+- **[4. Create new CMS page and add css](#4create-new-cms-page-and-add-css)**
+- **[5. Add static block into sidebar left](#5add-static-block-into-sidebar-left)**
+- **[6. Add static block into a block](#6add-static-block-into-a-block)**
+- **[7. Container and Block](#7container-and-block)**
+- **[8. Banner and Slider](#8banner-and-slider)**
+- **[9. Multiple languages](#9multiple-languages)**
+- **[10. Fix layout of theme ](#10fix-layout-of-theme)**
+- **[11. Get image from Category Image](#11get-image-from-category-image)**
 *** 
 ## 1.Override Order Confirmation Email
+### [Go Ahead](#front-end)
 ```txt
 Marketing > Email Template > Add New Template > Choose New Order > Load
 ```
@@ -62,6 +64,7 @@ With name is Magento_Sales : get from registration.php
 Then create path source same path into file default.phtml [Look at Tree]
 ```
 ## 2.Override block, theme.........
+### [Go Ahead](#front-end)
 ```php
 1. Go into file registration.php : -> get name of folder : [Netpower_Ghn]
 2. Go to design > frontend > [Vendor] > [Theme] > Create folder with name get from [1].
@@ -86,6 +89,7 @@ Block
 2. Only reference container contain the block we want to override. 
 ```
 ## 3.Create new tab 
+### [Go Ahead](#front-end)
 ```xml
 <Example> Review Product </Example>
 . ___________________________________________
@@ -124,7 +128,8 @@ $block : this variable use as Class in block declare above. [Magento\Catalog\Blo
 We can you $block as View. 
 ```
 
-## 4. Create new CMS page and add 
+## 4.Create new CMS page and add css
+### [Go Ahead](#front-end)
 ```txt
 1
 ```
@@ -261,6 +266,7 @@ Import file scss into this file.
 - Next, We look at the gulpfile.js created before. 
 
 ## 5.Add static block into sidebar left
+### [Go Ahead](#front-end)
 **1** For only one page specific.
 ```txt
 1. Go to Admin site 
@@ -312,7 +318,8 @@ Import file scss into this file.
     </body>
 </page>
 ```
-## 6. Add static block into a block 
+## 6.Add static block into a block 
+### [Go Ahead](#front-end)
 ```txt
 1. Select Block you want to add a other block into it.
 
@@ -325,7 +332,8 @@ CODE LOOK LIKE THIS :
 {{widget type="Magento\Cms\Block\Widget\Block" template="widget/static_block/default.phtml" block_id="135" type_name="CMS Static Block"}}
 ```
 
-## 7. Container and Block 
+## 7.Container and Block 
+### [Go Ahead](#front-end)
 ```php
 1. Container : referenceContainer is call this container, this container will contain all child. After call that , The container will echo all child. If you want to add container or block into this. CODE BELOW
 
@@ -378,7 +386,8 @@ CODE LOOK LIKE THIS :
 1. Inspect to check container or block base on command 
 ```
 
-## 8. Banner and Slider
+## 8.Banner and Slider
+### [Go Ahead](#front-end)
 ```txt
 1. Load or Copy extension : Banner Slider.
 
@@ -387,7 +396,8 @@ CODE LOOK LIKE THIS :
 3. Add banner to page.
 ```
 
-## 9. Multiple languages
+## 9.Multiple languages
+### [Go Ahead](#front-end)
 ```txt
 . ________________________________________________________________________________________
 ├── app
@@ -406,7 +416,8 @@ Translate English to Norway languages
 "Add to Cart","LEGG I HANDLEKURV"
 ```
 
-## 10. Fix layout of theme 
+## 10.Fix layout of theme 
+### [Go Ahead](#front-end)
 ```php
 Example in Bridgestone
 . ________________________________________________________________________________________
@@ -430,7 +441,8 @@ porto-child : Theme overwrite.
 2. Copy file from porto to porto-child 
 ```
 
-## 11. Get image from Category Image 
+## 11.Get image from Category Image 
+### [Go Ahead](#front-end)
 ### *NOTE : WRONG WAY
 ```phtml
 <?php
@@ -591,3 +603,6 @@ Get image of Category
 
 GET IMAGE OF CHILD CATEGORY.
 ```
+
+# Footer
+### [Go Ahead](#front-end)
