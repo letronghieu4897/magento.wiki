@@ -12,8 +12,9 @@
 ### [5.Remove Extension](#5-remove-extension)
 ### [6.Add Extension](#6-add-extension)
 ***
-### [Go Ahead]()
+
 ## 1. Create new Menu 
+### [Go Ahead](#admin-site)
 * **app/code/[Vendor]/[Extention]/etc/adminhtml/menu.xml**
 ```xml
 <?xml version="1.0"?>
@@ -60,6 +61,7 @@ Select Parent Menu:
 ```
 
 ## 2. Create Grid on Admin 
+### [Go Ahead](#admin-site)
 ```bash
 $ TREE
 . _______________________________________________________________________
@@ -261,6 +263,7 @@ class Order extends \Magento\Backend\Block\Widget\Grid\Container
 * **\app\code\[Vendor]\[Extention]\Model\GhnOrder.php [**V [3]**]**
 
 ## **3** Create new field 
+### [Go Ahead](#admin-site)
 ```bash
 $ NEW FIELD ON ADMIN and set data 
 . _____________________________________________________________________________
@@ -380,6 +383,7 @@ class [name] implements \Magento\Framework\Option\ArrayInterface
 }
 ```
 ## **4**. Create Config for Cron Job
+### [Go Ahead](#admin-site)
 ```php
 Data will be stored in table core_config_data
 ```
@@ -578,6 +582,7 @@ class Cron extends \Magento\Framework\App\Config\Value
 ```
 
 ## [5. Remove Extension](https://meetanshi.com/blog/uninstall-and-remove-a-magento-2-extension/)
+### [Go Ahead](#admin-site)
 ```bash
 $ php bin/magento module:status
 
@@ -589,6 +594,7 @@ $ rm -rf <ExtensionName>
 ```
 
 ## 6. Add Extension
+### [Go Ahead](#admin-site)
 ```txt
 if : folder having structure -> Copy paste.
 else if : folder not having structure
