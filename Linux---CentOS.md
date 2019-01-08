@@ -1,21 +1,24 @@
 ![CentOS](https://theta.vn/sites/theta.vn/files/user/LangPham/Centos-logo.png)
 # Linux Server
- - **1**. Change user
- - **2**. Multiple site 
- - **3**. Command support
- - **4**. Patch Security Upgrade Version 
- - **5**. Multiple PHP version
- - **6**. Upgrade Magento Version
- - **7**. Setup Server Staging
- - **8**. Upgrade php7 for magento 1
- - **9**. Deploy on server (Production mode)
+### [Go Footer](#footer)
+### [1.Change user](#1-change-user)
+### [2.Multiple site](#2-multiple-site)
+### [3.Command support](#3-command-support)
+### [4.Patch Security Upgrade Version](#4-patch-security-upgrade-version)
+### [5.Multiple PHP version](#5-multiple-php-version)
+### [6.Upgrade Magento Version](#6-upgrade-magento-version)
+### [7.Setup Server Staging](#7-setup-server-staging)
+### [8.Upgrade php7 for magento 1](#8-upgrade-php7-for-magento-1)
+### [9.Deploy on server](#9-deploy-on-server)
 ***
 
 ## **1**. Change user 
+### [Go Ahead](#linux-server)
 * **chown -R [username].[groupname] /[path]** : chown -R hieunetpower.hieunetpower /var/www/
 
 * Mode to nginx user : **su -s /bin/bash nginx**
 ## **2**. Multiple site 
+### [Go Ahead](#linux-server)
 * create file in : **/etc/nginx/sites-enabled/[name].conf**
 ```conf
 server {
@@ -38,13 +41,15 @@ Copy from env.php.local
 ```php
 Copy from config.php.sample
 ```
- ## **3**. Command support 
+## **3**. Command support 
+### [Go Ahead](#linux-server)
  ```bash
  1. Find in folder
 $ grep -rn "Word_to_need_find" [Folder]/
  ```
  
- ## **4**. Patch Security Upgrade Version
+## **4**. Patch Security Upgrade Version
+### [Go Ahead](#linux-server)
  ```txt
  . _______________________________________________________________________
 ├── app
@@ -93,6 +98,7 @@ $ grep -rn "Word_to_need_find" [Folder]/
  ```
 
 ## **5**. Multiple PHP version
+### [Go Ahead](#linux-server)
 ```php
 1. Download composer.phar : https://getcomposer.org/composer.phar
 
@@ -104,7 +110,10 @@ $ grep -rn "Word_to_need_find" [Folder]/
 	...
 ```
 
-## **6**. Upgrade Magento Version : [Link Download](https://magento.com/tech-resources/download)
+## **6**. Upgrade Magento Version
+### [Go Ahead](#linux-server)
+
+## [Link Download](https://magento.com/tech-resources/download)
 ```php
 1. Clone file **local.xml** similar Upgrade Patch Security.
 
@@ -143,7 +152,9 @@ $ grep -rn "Word_to_need_find" [Folder]/
 # [LINK CREATE CAPTCHA](https://www.google.com/recaptcha/admin#list)
 # [LINK FIX LOGIN ISSUE](https://www.sitepoint.com/fix-magento-login-issues-cookies-sessions/)
 # [LINK CONFIG SMTP](https://thachpham.com/wordpress/wordpress-tutorials/smtp-gmail-wordpress.html)
+
 ## **7**. Setup Server Staging
+### [Go Ahead](#linux-server)
 ```php
 EXAMPLE : Bridgestone
 
@@ -204,7 +215,9 @@ server {
 ```
 
 ## 8. Upgrade php7 for magento 1 
-[SCP ](http://www.hypexr.org/linux_scp_help.php)
+### [Go Ahead](#linux-server)
+
+[SCP](http://www.hypexr.org/linux_scp_help.php)
 ```php
 FLOW NGINX : Example for makestyle [1, 2, 3]
 
@@ -376,6 +389,7 @@ admin = desktop
 ```
 
 ### 9. Change url in database. Table core_config_table
+### [Go Ahead](#linux-server)
 ```txt
 WAY 1 : 
 - Use HeidiSQL to change url in core_config_table 
@@ -393,7 +407,8 @@ WAY 2 :
 - Clear Cache : rm -rf var/cache/*
 ```
 
-## 9. Deploy on server (Production mode)
+## 9. Deploy on server
+### [Go Ahead](#linux-server)
 ```bash
 $ php bin/magento maintenance:enable --ip= <server-ip>
 $ git pull origin master
@@ -412,3 +427,11 @@ $ php bin/magento maintenance:disable
 
 - And then run : sh deploy.sh
 ```
+
+
+
+
+
+
+# Footer
+### [Go Ahead](#linux-server)
