@@ -2,9 +2,9 @@
 # System
 ### [Go Footer](#footer)
 
-### **[1.Set mode](#1-set-mode)**
-### **[2.Clear cache](#2-clear-cache)**
-### **[3.Indexer](#3-indexer)**
+- **[1.Set mode](#1-set-mode)**
+- **[2.Clear cache](#2-clear-cache)**
+- **[3.Indexer](#3-indexer)**
 
 ***
 
