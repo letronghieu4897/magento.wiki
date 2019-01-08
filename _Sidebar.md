@@ -15,16 +15,16 @@
 	- **[3. Indexer](https://github.com/letronghieu4897/magento/wiki/System#3-indexer)**
 
 - [**III.Admin Site**](https://github.com/letronghieu4897/magento/wiki/Admin-Site) 
-	- **1. Create new menu**
-	- **2. Create Grid on admin**
-	- **3. Create new field**
+	- **[1. Create new menu](https://github.com/letronghieu4897/magento/wiki/Admin-Site#1-create-new-menu)**
+	- **[2. Create Grid on admin](https://github.com/letronghieu4897/magento/wiki/Admin-Site#2-create-grid-on-admin)**
+	- **[3. Create new field](https://github.com/letronghieu4897/magento/wiki/Admin-Site#3-create-new-field)**
 		- Front-end : Show field
 		- Back-end : source data for field
-	- **4. Create Config for Cron Job**
+	- **[4. Create Config for Cron Job](https://github.com/letronghieu4897/magento/wiki/Admin-Site#4-create-config-for-cron-job)**
 		- Create Cron Group
 		- Load Extention for managing CRON JOB
-	- **5. Remove Extension**
-	- **6. Add Extension**
+	- **[5. Remove Extension](https://github.com/letronghieu4897/magento/wiki/Admin-Site#5-remove-extension)**
+	- **[6. Add Extension](https://github.com/letronghieu4897/magento/wiki/Admin-Site#6-add-extension)**
 
 - [**IV.Front-end**](https://github.com/letronghieu4897/magento/wiki/Front-end) 
 	- **1. Override Order Confirmation Email**
