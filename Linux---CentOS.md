@@ -8,6 +8,7 @@
  - **6**. Upgrade Magento Version
  - **7**. Setup Server Staging
  - **8**. Upgrade php7 for magento 1
+ - **9**. Deploy on server (Production mode)
 ***
 
 ## **1**. Change user 
@@ -388,4 +389,24 @@ WAY 2 :
 
 
 - Clear Cache : rm -rf var/cache/*
+```
+
+## 9. Deploy on server (Production mode)
+```bash
+$ php bin/magento maintenance:enable --ip= <server-ip>
+$ git pull origin master
+  
+$ php bin/magento setup:upgrade
+$ php bin/magento setup:di:compile
+$ php bin/magento setup:static-content:deploy nb_NO en_US
+ 
+$ php bin/flushFpm [I haven't use it yet]
+ 
+$ php bin/magento maintenance:disable
+```
+
+```txt
+- We can create deploy.sh and add codes above inside it. 
+
+- And then run : sh deploy.sh
 ```
