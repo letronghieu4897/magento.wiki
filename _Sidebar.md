@@ -27,17 +27,17 @@
 	- **[6. Add Extension](https://github.com/letronghieu4897/magento/wiki/Admin-Site#6-add-extension)**
 
 - [**IV.Front-end**](https://github.com/letronghieu4897/magento/wiki/Front-end) 
-	- **1. Override Order Confirmation Email**
-	- **2. Override block, theme.........**
- 	- **3. Create new tab**
-	- **4. Create new CMS page and add Css**
-	- **5. Add static block into sidebar left**
-	- **6. Add static block into a block**
-	- **7. Container and Block**
-	- **8. Banner and Slider**
-	- **9. Multiple languages**
-	- **10. Fix layout of theme**
-	- **11. Get image from Category Image**
+    - **[1. Override Order Confirmation Email](https://github.com/letronghieu4897/magento/wiki/Front-end#1override-order-confirmation-email)**
+	- **[2. Override block, theme.........](https://github.com/letronghieu4897/magento/wiki/Front-end#2override-block-theme)**
+ 	- **[3. Create new tab](https://github.com/letronghieu4897/magento/wiki/Front-end#3create-new-tab)**
+	- **[4. Create new CMS page and add Css](https://github.com/letronghieu4897/magento/wiki/Front-end#4create-new-cms-page-and-add-css)**
+	- **[5. Add static block into sidebar left](https://github.com/letronghieu4897/magento/wiki/Front-end#5add-static-block-into-sidebar-left)**
+	- **[6. Add static block into a block](https://github.com/letronghieu4897/magento/wiki/Front-end#6add-static-block-into-a-block)**
+	- **[7. Container and Block](https://github.com/letronghieu4897/magento/wiki/Front-end#7container-and-block)**
+	- **[8. Banner and Slider](https://github.com/letronghieu4897/magento/wiki/Front-end#8banner-and-slider)**
+	- **[9. Multiple languages](https://github.com/letronghieu4897/magento/wiki/Front-end#9multiple-languages)**
+	- **[10. Fix layout of theme](https://github.com/letronghieu4897/magento/wiki/Front-end#10fix-layout-of-theme)**
+	- **[11. Get image from Category Image](https://github.com/letronghieu4897/magento/wiki/Front-end#11get-image-from-category-image)**
 
 - [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 	- **1. Install Database or Schema**
