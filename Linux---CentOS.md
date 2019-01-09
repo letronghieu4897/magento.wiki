@@ -13,12 +13,12 @@
 ***
 
 ## **1**. Change user 
-### [Go Ahead](#linux-server)
+### [Go Header](#linux-server)
 * **chown -R [username].[groupname] /[path]** : chown -R hieunetpower.hieunetpower /var/www/
 
 * Mode to nginx user : **su -s /bin/bash nginx**
 ## **2**. Multiple site 
-### [Go Ahead](#linux-server)
+### [Go Header](#linux-server)
 * create file in : **/etc/nginx/sites-enabled/[name].conf**
 ```conf
 server {
@@ -42,14 +42,14 @@ Copy from env.php.local
 Copy from config.php.sample
 ```
 ## **3**. Command support 
-### [Go Ahead](#linux-server)
+### [Go Header](#linux-server)
  ```bash
  1. Find in folder
 $ grep -rn "Word_to_need_find" [Folder]/
  ```
  
 ## **4**. Patch Security Upgrade Version
-### [Go Ahead](#linux-server)
+### [Go Header](#linux-server)
  ```txt
  . _______________________________________________________________________
 ├── app
@@ -98,7 +98,7 @@ $ grep -rn "Word_to_need_find" [Folder]/
  ```
 
 ## **5**. Multiple PHP version
-### [Go Ahead](#linux-server)
+### [Go Header](#linux-server)
 ```php
 1. Download composer.phar : https://getcomposer.org/composer.phar
 
@@ -111,7 +111,7 @@ $ grep -rn "Word_to_need_find" [Folder]/
 ```
 
 ## **6**. Upgrade Magento Version
-### [Go Ahead](#linux-server)
+### [Go Header](#linux-server)
 
 ## [Link Download](https://magento.com/tech-resources/download)
 ```php
@@ -154,7 +154,7 @@ $ grep -rn "Word_to_need_find" [Folder]/
 # [LINK CONFIG SMTP](https://thachpham.com/wordpress/wordpress-tutorials/smtp-gmail-wordpress.html)
 
 ## **7**. Setup Server Staging
-### [Go Ahead](#linux-server)
+### [Go Header](#linux-server)
 ```php
 EXAMPLE : Bridgestone
 
@@ -215,7 +215,7 @@ server {
 ```
 
 ## 8. Upgrade php7 for magento 1 
-### [Go Ahead](#linux-server)
+### [Go Header](#linux-server)
 
 [SCP](http://www.hypexr.org/linux_scp_help.php)
 ```php
@@ -389,7 +389,7 @@ admin = desktop
 ```
 
 ### 9. Change url in database. Table core_config_table
-### [Go Ahead](#linux-server)
+### [Go Header](#linux-server)
 ```txt
 WAY 1 : 
 - Use HeidiSQL to change url in core_config_table 
@@ -408,7 +408,7 @@ WAY 2 :
 ```
 
 ## 9. Deploy on server
-### [Go Ahead](#linux-server)
+### [Go Header](#linux-server)
 ```bash
 $ php bin/magento maintenance:enable --ip= <server-ip>
 $ git pull origin master
@@ -434,4 +434,4 @@ $ php bin/magento maintenance:disable
 
 
 # Footer
-### [Go Ahead](#linux-server)
+### [Go Header](#linux-server)
