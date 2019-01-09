@@ -12,6 +12,7 @@
 - **[9. Multiple languages](#9multiple-languages)**
 - **[10. Fix layout of theme ](#10fix-layout-of-theme)**
 - **[11. Get image from Category Image](#11get-image-from-category-image)**
+- **[12. Navigation Attribute](#12navigation-attribute)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Ahead](#front-end)
@@ -603,6 +604,17 @@ Get image of Category
 
 GET IMAGE OF CHILD CATEGORY.
 ```
+## 12.Navigation Attribute
+### Hiding Attribute in Navigation
+```php
+- Store > Product > Choose Attribute > Storefront Properties > Use in Layered Navigation -> NO
+```
 
+### Find Attribute
+```php
+- Go to store > F12 > Check attribute =<"attribute-name">
+
+- Copy attribute-name > Go to Admin site > Store > Product > Search Attribute with attribute-name
+```
 # Footer
 ### [Go Ahead](#front-end)
