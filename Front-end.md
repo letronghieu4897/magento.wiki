@@ -15,7 +15,7 @@
 - **[12. Navigation Attribute](#12navigation-attribute)**
 *** 
 ## 1.Override Order Confirmation Email
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
 ```txt
 Marketing > Email Template > Add New Template > Choose New Order > Load
 ```
@@ -65,7 +65,7 @@ With name is Magento_Sales : get from registration.php
 Then create path source same path into file default.phtml [Look at Tree]
 ```
 ## 2.Override block, theme.........
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
 ```php
 1. Go into file registration.php : -> get name of folder : [Netpower_Ghn]
 2. Go to design > frontend > [Vendor] > [Theme] > Create folder with name get from [1].
@@ -90,7 +90,7 @@ Block
 2. Only reference container contain the block we want to override. 
 ```
 ## 3.Create new tab 
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
 ```xml
 <Example> Review Product </Example>
 . ___________________________________________
@@ -130,7 +130,7 @@ We can you $block as View.
 ```
 
 ## 4.Create new CMS page and add css
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
 ```txt
 1
 ```
@@ -267,7 +267,7 @@ Import file scss into this file.
 - Next, We look at the gulpfile.js created before. 
 
 ## 5.Add static block into sidebar left
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
 **1** For only one page specific.
 ```txt
 1. Go to Admin site 
@@ -320,7 +320,7 @@ Import file scss into this file.
 </page>
 ```
 ## 6.Add static block into a block 
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
 ```txt
 1. Select Block you want to add a other block into it.
 
@@ -334,7 +334,7 @@ CODE LOOK LIKE THIS :
 ```
 
 ## 7.Container and Block 
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
 ```php
 1. Container : referenceContainer is call this container, this container will contain all child. After call that , The container will echo all child. If you want to add container or block into this. CODE BELOW
 
@@ -388,7 +388,7 @@ CODE LOOK LIKE THIS :
 ```
 
 ## 8.Banner and Slider
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
 ```txt
 1. Load or Copy extension : Banner Slider.
 
@@ -398,7 +398,7 @@ CODE LOOK LIKE THIS :
 ```
 
 ## 9.Multiple languages
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
 ```txt
 . ________________________________________________________________________________________
 ├── app
@@ -418,7 +418,7 @@ Translate English to Norway languages
 ```
 
 ## 10.Fix layout of theme 
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
 ```php
 Example in Bridgestone
 . ________________________________________________________________________________________
@@ -443,7 +443,7 @@ porto-child : Theme overwrite.
 ```
 
 ## 11.Get image from Category Image 
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
 ### *NOTE : WRONG WAY
 ```phtml
 <?php
@@ -617,4 +617,4 @@ GET IMAGE OF CHILD CATEGORY.
 - Copy attribute-name > Go to Admin site > Store > Product > Search Attribute with attribute-name
 ```
 # Footer
-### [Go Ahead](#front-end)
+### [Go Header](#front-end)
