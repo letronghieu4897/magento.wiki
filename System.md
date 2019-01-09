@@ -9,7 +9,7 @@
 ***
 
 ## 1. Set mode 
-### [Go Ahead](#system)
+### [Go Header](#system)
 ```sh
 
 $ php bin/magento deploy:mode:show
@@ -21,7 +21,7 @@ $ php bin/magento deploy:mode:set production
 ``` 
 
 ## 2. Clear cache
-### [Go Ahead](#system)
+### [Go Header](#system)
 ```sh
 
 $ php bin/magento cache:status
@@ -37,7 +37,7 @@ $ php bin/magento cache:enable CACHE_TYPE
 ``` 
 
 ## 3. Indexer
-### [Go Ahead](#system)
+### [Go Header](#system)
 ```sh
 
 $ php bin/magento indexer:info
@@ -50,4 +50,4 @@ $ php bin/magento indexer:reindex [indexer]
 
 
 # Footer
-### [Go Ahead](#system)
+### [Go Header](#system)
