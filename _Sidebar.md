@@ -38,6 +38,7 @@
 	- **[9. Multiple languages](https://github.com/letronghieu4897/magento/wiki/Front-end#9multiple-languages)**
 	- **[10. Fix layout of theme](https://github.com/letronghieu4897/magento/wiki/Front-end#10fix-layout-of-theme)**
 	- **[11. Get image from Category Image](https://github.com/letronghieu4897/magento/wiki/Front-end#11get-image-from-category-image)**
+	- **[12. Navigation attribute](https://github.com/letronghieu4897/magento/wiki/Front-end#12navigation-attribute)**
 
 - [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 	- **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
