@@ -595,7 +595,12 @@ $ rm -rf <ExtensionName>
 
 ## 6. Add Extension
 ### [Go Ahead](#admin-site)
+```bash
+WAY 1 : COMPOSER
+$ php composer.phar <name-extention> : Finding name-extention
+```
 ```txt
+WAY 2 : DOWNLOAD FOLDER 
 if : folder having structure -> Copy paste.
 else if : folder not having structure
 	- Check file registration.php -> create folder 
