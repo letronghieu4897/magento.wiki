@@ -10,6 +10,7 @@
 - **[7.Setup Server Staging](#7-setup-server-staging)**
 - **[8.Upgrade php7 for magento 1](#8-upgrade-php7-for-magento-1)**
 - **[9.Deploy on server](#9-deploy-on-server)**
+- **[10.Base URL](#10-base-url)**
 ***
 
 ## **1**. Change user 
@@ -431,8 +432,15 @@ $ php bin/magento maintenance:disable
 - And then run : sh deploy.sh
 ```
 
+## 10. Base URL
+### [Go Header](#linux-server)
+```bash 
+$ php bin/magento setup:store-config:set --base-url="http://localhost:8080/"
 
+$ php bin/magento setup:store-config:set --base-url-secure="https://localhost:8080/"
 
+$ php bin/magento cache:flush
+```
 
 
 
