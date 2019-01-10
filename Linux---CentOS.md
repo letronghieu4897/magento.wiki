@@ -11,6 +11,7 @@
 - **[8.Upgrade php7 for magento 1](#8-upgrade-php7-for-magento-1)**
 - **[9.Deploy on server](#9-deploy-on-server)**
 - **[10.Base URL](#10-base-url)**
+- **[11.Build site on other server (Holteindustri)](#11-build-site-on-other-server)**
 ***
 
 ## **1**. Change user 
@@ -442,6 +443,47 @@ $ php bin/magento setup:store-config:set --base-url-secure="https://localhost:80
 $ php bin/magento cache:flush
 ```
 
+## 11. Build site on other server
+### [Go Header](#linux-server)
+```php
+1. Dump database from staging (or Production)
+2. Import database into new server
+3. Download media folder (in /pub/media)
+4. Import into new server
+5.
+6.
+7.
+8.
+```
+### 1. Dump database from staging (or Production) 
+```bash 
+$ mysqldump -u [user_name_database] -p [database_name] > ProjectName_yyyy_mm_dd.sql
+
+Go to new server
+GET file from other server.
+$ scp [user_name]@[host_name]:[path/to/file/ProjectName_yyyy_mm_dd.sql] [path/to/folder/you/want/to/save]
+
+OR
+
+use WinSCP to get file and push file.
+```
+### 2. Import database into new server
+```bash
+IN NEW SERVER
+$ mysql -u [user_name_database] -p [database_name] < ProjectName_yyyy_mm_dd.sql
+```
+
+### 3. Download media folder (in /pub/media)
+```bash 
+Open WinSCP to Connect to Staging (or Production) to
+GET media.
+- Go to /Project_Name/pub/media : Download this folder
+```
+
+### 4. Import into new server
+```txt
+- Copy folder into /pub/media on server
+```
 
 
 # Footer
