@@ -8,6 +8,7 @@
 	- **[7. Setup Server Staging](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#7-setup-server-staging)**
 	- **[8. Upgrade php7 for magento 1](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#8-upgrade-php7-for-magento-1)**
 	- **[9. Deploy on server](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#9-deploy-on-server)**
+	- **[10. Base URL](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#10-base-url)**
 
 - [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 	- **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System#1-set-mode)**
