@@ -364,6 +364,8 @@ TO CHECK PORT LISTEN OF PHP 7.2
 ### 6. Get file from server to local
 ```bash
 $ scp <your_username>@<removehost.com> : <path/file.sql> <folder container>
+
+$ scp netpower@45.255.....:/var/www/file.sql ./
 ```
 
 ### 7. Create Database and import file sql above
