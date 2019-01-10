@@ -379,8 +379,9 @@ $ scp netpower@45.255.....:/var/www/file.sql ./
 4. $ mysql -u <username> -p <new_database> < <data-dump>.sql
 ```
 
-### 8. Go to /app/etc/ cp local.xml.<environment> local.xml 
+### 8. Go to /app/etc/ cp local.xml.<environment> local.xml (MAGENTO 1) || app/etc/env.php
 ```txt
+MAGENTO 1
 fix connection information
 host
 username
