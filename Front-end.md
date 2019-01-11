@@ -9,7 +9,7 @@
 - **[6. Add static block into a block](#6add-static-block-into-a-block)**
 - **[7. Container and Block](#7container-and-block)**
 - **[8. Banner and Slider](#8banner-and-slider)**
-- **[9. Multiple languages](#9multiple-languages)**
+- **[9. Multiple languages (Translate Languages)](#9multiple-languages)**
 - **[10. Fix layout of theme ](#10fix-layout-of-theme)**
 - **[11. Get image from Category Image](#11get-image-from-category-image)**
 - **[12. Navigation Attribute](#12navigation-attribute)**
