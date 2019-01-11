@@ -68,8 +68,8 @@ Then create path source same path into file default.phtml [Look at Tree]
 ### [Go Header](#front-end)
 ```php
 1. Go into file registration.php : -> get name of folder : [Netpower_Ghn]
-2. Go to design > frontend > [Vendor] > [Theme] > Create folder with name get from [1].
-3. Create file name the same with file is overrided [Same path]
+2. Go to design > frontend > [Vendor] > [Theme] > Create folder with name get from [Netpower_Ghn] [1].
+3. Create file name the same with file is overrided [Same path] (from template/...)
 ```
 
 ```xml
