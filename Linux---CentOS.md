@@ -450,7 +450,7 @@ $ php bin/magento cache:flush
 2. Import database into new server
 3. Download media folder (in /pub/media)
 4. Import into new server
-5.
+5. 
 6.
 7.
 8.
