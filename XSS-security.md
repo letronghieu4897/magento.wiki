@@ -88,17 +88,52 @@ Function : No function need for JSON output
 
 Case: String output that should not contain HTML
 Function: escapeHtml
+
+- You can pass in an optional array of allowed tags that will not be escaped.
+
+- If a tag is allowed, the following attributes will not be escaped: id, class, href, target, style and title. Any other attribute for that allowed tag will be escaped.
 + <?= $block->escapeHtml($block->getLabel()) ?></span>
 
++ <?= $block->escapeHtml(__('Only registered users can write reviews. Please <a href="%1">Sign in</a> or <a href="%2">create an account</a>', $block->getLoginUrl(), $block->getCreateAccountUrl()), ['a']) ?>
+
++ <?= $block->escapeJs($block->escapeUrl($block->getCategoryUrl())) ?> : In <script>
 Case: URL output
 Function: escapeUrl
 
 + <?= $block->escapeUrl($block->getCategoryUrl()) ?>
 
-Case: HTML attributes
-Function: escapeQuote
+Case: Strings inside JavaScript
+Function: In a JavaScript context, use the escapeJs function.
 
-+ <?php $block->escapeQuote($block->getSpanClass()) ?>
+- In cases where the JavaScript code outputs content onto the page, use the escapeUrl or the escapeHtml function where appropriate.
+
+- For example, when a URL output string is inside a JavaScript context, use both escapeJs and escapeUrl. If you insert the output string from inside a JavaScript context into the DOM, use both escapeJs and escapeHtml.
+
+=================================================================================================
++ var field<?php echo $block->escapeJs($block->getFieldNamePostfix()) ?> = window.document.getElementById('my-element');
+
++ var categoryUrl = '<?php echo $block->escapeJs($block->escapeUrl($block->getCategoryUrl())) ?>';
+
+- // Escaping content that will be inserted into DOM
++ var string = <?php echo $block->escapeJs($block->escapeHtml(__('Only registered users can write reviews. Please <a href="%1">Sign in</a> or <a href="%2">create an account</a>', $block->getLoginUrl(), $block->getCreateAccountUrl()), ['a'])) ?>
++ jQuery('#my-element').append(string);
+ 
+- // Here we are not inserting the translated string into the DOM, so it is ok if the string contains non-allowed tags or 
+- // JavaScript because it will be handled as a string. Do not use escapeHtml here, the browser will display quotes 
+- // and other symbols as HTML entities (&#039;, &quot;, &amp;, etc)
++ alert('<?php echo $block->escapeJs(__('You are not authorized to perform this action.')) ?>');
+=================================================================================================
+
+
+Case: HTML attributes
+Function: escapeHtmlAttr
+
++  <span class="<?php echo $block->escapeHtmlAttr($block->getSpanClass()) ?>">Product Description</span>
++  <input name="field" value="<?php echo $block->escapeHtmlAttr($block->getFieldValue()) ?>" />
+
+-  <!--  Escaping translation inside attributes -->
++  <img src="product-blue.jpg" alt="<?php echo $block->escapeHtmlAttr(__('A picture of the product in blue')) ?>" />
+
 ```
 
 ```diff
