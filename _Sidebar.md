@@ -58,8 +58,10 @@
 	- **1. XAMPP**
 
 - **VIII.TRAIN**
-	- [**KnockoutJS**](https://github.com/letronghieu4897/magento/wiki/KnockoutJS)
-	- [**RequireJS**](https://github.com/letronghieu4897/magento/wiki/RequireJS)
-	- [**Gulp**](https://github.com/letronghieu4897/magento/wiki/Gulp)
+	- [**1. KnockoutJS**](https://github.com/letronghieu4897/magento/wiki/KnockoutJS)
+	- [**2. RequireJS**](https://github.com/letronghieu4897/magento/wiki/RequireJS)
+	- [**3. Gulp**](https://github.com/letronghieu4897/magento/wiki/Gulp)
 		- **1. Install**
 		- **2. Create gulpfile.js**
+
+- **IX.PROJECT**
