@@ -63,6 +63,7 @@
 	- [**3. Gulp**](https://github.com/letronghieu4897/magento/wiki/Gulp)
 		- **1. Install**
 		- **2. Create gulpfile.js**
+	- [**4. XSS security : escapeHTML**](https://github.com/letronghieu4897/magento/wiki/XSS-security)
 
 - [**IX.PROJECTS**](https://github.com/letronghieu4897/magento/wiki/PROJECTS)
 	- **[1.Bridgestone](https://github.com/letronghieu4897/magento/wiki/PROJECTS#1-bridgestone)**
