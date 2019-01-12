@@ -65,3 +65,9 @@
 		- **2. Create gulpfile.js**
 
 - [**IX.PROJECTS**](https://github.com/letronghieu4897/magento/wiki/PROJECTS)
+	- **[1.Bridgestone](https://github.com/letronghieu4897/magento/wiki/PROJECTS#1-bridgestone)**
+	- **[2.Tfjelland](https://github.com/letronghieu4897/magento/wiki/PROJECTS#2-tfjelland)**
+	- **[3.Holteindustri](https://github.com/letronghieu4897/magento/wiki/PROJECTS#3-holteindustri)**
+	- **[4.Madebyyou](https://github.com/letronghieu4897/magento/wiki/PROJECTS#4-madebyyou)**
+	- **[5.Makestyle](https://github.com/letronghieu4897/magento/wiki/PROJECTS#5-makestyle)**
+	- **[6.Lille Maja](https://github.com/letronghieu4897/magento/wiki/PROJECTS#6-lille-maja)**
