@@ -39,8 +39,9 @@ this script execute request to HACKER site with parameter is CLIENT'S cookie
 ### 1.2 Stored XSS (Many CLIENTS)
 ```diff
 To execute this attack. Hacker must through 2 steps 
-1. Insert script into database by from input (textarea, input, form...)
-2. Waiting for CLIENT access to website and do something with hacker's data was stored in database
+
++ 1. Insert script into database by from input (textarea, input, form...)
++ 2. Waiting for CLIENT access to website and do something with hacker's data was stored in database
 ```
 ![Stored Cross-site scripting](http://genknews.genkcdn.vn/thumb_w/640/2017/stored-xss-1485191307895.gif)
 ## 2. Escape
