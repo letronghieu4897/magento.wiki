@@ -1,4 +1,5 @@
 # XSS security 
+![Cross-site scripting](http://www.itshacked.com/wp-content/uploads/2010/12/Your-website-is-on-target-image2.jpg)
 ### [Go footer](#footer)
 - **[1.What is XSS](#1-what-is-xss)**
 - **[2.Escape](#2-escape)** 
