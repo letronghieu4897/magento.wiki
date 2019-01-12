@@ -8,25 +8,42 @@
 - **[6.Lille Maja](#6-lille-maja)**
 
 ***
-
-## [1. Bridgestone](#)
+## <img src="https://www.bridgestoneamericas.com/content/dam/bscorpcomm-sites/bridgestone-americas/images/brand-assets/logos/bridgestone-logos/bridgestone-b-mark-logos/album-cover.png" width="40" height="40" alt="Bridgestone"> [1. Bridgestone](#)
 ### [Go Header](#projects)
-- [1. Dekkguide - CMS page : BM2-11](https://netpower.atlassian.net/browse/BM2-11)
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. Dekkguide - CMS page : BM2-11](https://netpower.atlassian.net/browse/BM2-11)
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. Booking - Design Layout : BM2-23](https://netpower.atlassian.net/browse/BM2-23)
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. Category Page Design : BM2-9](https://netpower.atlassian.net/browse/BM2-9)
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [4. Payment Solution : BM2-5](https://netpower.atlassian.net/browse/BM2-5)
 
-## [2. Tfjelland](http://www.tfjelland.no/) 
+## <img src="http://www.tfjelland.no/Common/gfx/logo.png" width="50" height="20" alt="Bridgestone">[2. Tfjelland](http://www.tfjelland.no/) 
 ### [Go Header](#projects)
+- 1. 
+- 2. 
+- 3.
 
 ## [3. Holteindustri](http://holteindustri.no/) 
 ### [Go Header](#projects)
+- 1. 
+- 2. 
+- 3.
 
 ## [4. Madebyyou](https://www.madebyyou.no/)
 ### [Go Header](#projects)
+- 1. 
+- 2. 
+- 3.
 
 ## [5. Makestyle](https://makestyle.no/)
 ### [Go Header](#projects)
+- 1. 
+- 2. 
+- 3.
 
 ## [6. Lille Maja](https://lillemaja.no/)
 ### [Go Header](#projects)
+- 1. 
+- 2. 
+- 3.
 
 
 
