@@ -64,4 +64,4 @@
 		- **1. Install**
 		- **2. Create gulpfile.js**
 
-- **IX.PROJECT**
+- [**IX.PROJECTS**](https://github.com/letronghieu4897/magento/wiki/PROJECTS)
