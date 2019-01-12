@@ -44,11 +44,86 @@ To execute this attack. Hacker must through 2 steps
 + 2. Waiting for CLIENT access to website and do something with hacker's data was stored in database
 ```
 ![Stored Cross-site scripting](http://genknews.genkcdn.vn/thumb_w/640/2017/stored-xss-1485191307895.gif)
-## 2. Escape
+## [2. Escape](https://devdocs.magento.com/guides/v2.0/frontend-dev-guide/templates/template-security.html)
 ### [Go header](#xss-security)
 
+### 2.1 Following Rules for escaping output in templates 
+```diff
+- NO ESCAPE 
+
+1. If a method indicates that the contents is escaped, do not escape
++	getTitleHtml()
++	getHtmlTitle() 
+
+2. Type casing and php function count() 
++	echo (int)$var
++	echo (bool)$var
++	echo count($var)
+
+3. Single quotes
++	echo 'some text' 
+
+4. Double quotes without variables 
++	echo "some text"
 
 
+```
+```php
+<?php echo $block->getTitleHtml() ?>
+<?php echo $block->getHtmlTitle() ?>
+<?php echo $block->escapeHtml($block->getTitle()) ?>
+# <?php echo (int)$block->getId() ?>
+<?php echo count($var); ?>
+<?php echo 'some text' ?>
+<?php echo "some text" ?>
+<a href="<?php echo $block->escapeXssInUrl($block->getUrl()) ?>"><?php echo $block->getAnchorTextHtml() ?
+></a>
+```
+```diff
+- ESCAPE 
+Case : JSON output 
+Function : No function need for JSON output
++ <?= /* @noEscape */ $postData ?>
+
+Case: String output that should not contain HTML
+Function: escapeHtml
++ <?= $block->escapeHtml($block->getLabel()) ?></span>
+
+Case: URL output
+Function: escapeUrl
+
++ <?= $block->escapeUrl($block->getCategoryUrl()) ?>
+
+Case: HTML attributes
+Function: escapeQuote
+
++ <?php $block->escapeQuote($block->getSpanClass()) ?>
+```
+
+```diff
+- STATIC TEST
+
+!check it in dev\tests\static\testsuite\Magento\Test\Php\XssPhtmlTemplateTest.php
+
+It covers the following cases: 
+
++ /* @noEscape */ before output. Output doesn’t require escaping. Test is green.
+
++ /* @escapeNotVerified */ before output. Output escaping is not checked and should be verified. Test is green.
+
++ Methods which contain "html" in their names (for example echo $object->{suffix}Html{postfix}()). Data is ready for the HTML output. Test is green.
+
++ AbstractBlock methods escapeHtml, escapeUrl, escapeQuote, escapeXssInUrl are allowed. Test is green.
+
++ Type casting and php function count() are allowed (for example echo (int)$var, (bool)$var, count($var)). Test is green.
+
++ Output in single quotes (for example echo 'some text'). Test is green.
+
++ Output in double quotes without variables (for example echo "some text"). Test is green.
+
++ Other of previously mentioned. Output is not escaped. Test is red.
+
+```
 
 # Footer 
 
