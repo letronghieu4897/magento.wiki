@@ -11,6 +11,7 @@
 
 ## [1. Bridgestone](#)
 ### [Go Header](#projects)
+- [1. Dekkguide - CMS page : BM2-11](https://netpower.atlassian.net/browse/BM2-11)
 
 ## [2. Tfjelland](http://www.tfjelland.no/) 
 ### [Go Header](#projects)
