@@ -64,8 +64,8 @@
 		- **1. Install**
 		- **2. Create gulpfile.js**
 	- [**4. XSS security : escapeHTML**](https://github.com/letronghieu4897/magento/wiki/XSS-security)
-		- **[1.What is XSS**](https://github.com/letronghieu4897/magento/wiki/XSS-security#1-what-is-xss)
-		- **[2.Escape**](https://github.com/letronghieu4897/magento/wiki/XSS-security#2-escape)
+		- **[1.What is XSS](https://github.com/letronghieu4897/magento/wiki/XSS-security#1-what-is-xss)**
+		- **[2.Escape](https://github.com/letronghieu4897/magento/wiki/XSS-security#2-escape)**
 
 - [**IX.PROJECTS**](https://github.com/letronghieu4897/magento/wiki/PROJECTS)
 	- **[1.Bridgestone](https://github.com/letronghieu4897/magento/wiki/PROJECTS#1-bridgestone)**
