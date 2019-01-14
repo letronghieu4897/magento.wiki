@@ -626,6 +626,8 @@ registration.php
 ```diff
 - COPY ALL FOLDER INTO OTHER PROJECT
 + FROM Tfjelland
+
+$ cp -R folder parent_folder
 . _______________________________________________________________________
 ├── app
 │    ├── code 
