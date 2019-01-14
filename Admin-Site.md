@@ -11,6 +11,7 @@
 	- **4.2**. Load Extention for managing CRON JOB
 - **[5.Remove Extension](#5-remove-extension)**
 - **[6.Add Extension](#6-add-extension)**
+- **[7.Extension CustomerLock](#7-extension-customerlock)**
 ***
 
 ## 1. Create new Menu 
@@ -620,4 +621,24 @@ registration.php
 
 ```
 
+## 7. Extension CustomerLock
+### [Go Header](#admin-site)
+```diff
+- COPY ALL FOLDER INTO OTHER PROJECT
++ FROM Tfjelland
+. _______________________________________________________________________
+├── app
+│    ├── code 
+|	 │	   ├── Netpower 
+|	 │	   │	   ├── CustomerLock
+|	 │	   │	   └── Base
+|	 |	   └── MagePsycho
+|	 └── design
+|		   └── adminhtml
+|				   └── Netpower
+. ________________________________________________________________________
+```
+
+
 # Footer
+### [Go Header](#admin-site)
