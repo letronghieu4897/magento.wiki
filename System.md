@@ -48,6 +48,15 @@ $ php bin/magento indexer:reindex [indexer]
 
 ``` 
 
+## 4. Log 
+### [Go Header](#system)
+```php
+$writer = new \Zend\Log\Writer\Stream(BP . '/var/log/test.log');
+$logger = new \Zend\Log\Logger();
+$logger->addWriter($writer);
+$logger->info('Your text message');
+$logger->info($e->getMessage());
+```
 
 # Footer
 ### [Go Header](#system)
