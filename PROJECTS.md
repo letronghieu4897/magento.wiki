@@ -23,8 +23,8 @@
 
 ## [3. Holteindustri](http://holteindustri.no/) 
 ### [Go Header](#projects)
-- 1. 
-- 2. 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. Technical Changes : HOI-13](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-13)
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. Add customer lock  : HOI-19](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-19)
 - 3.
 
 ## [4. Madebyyou](https://www.madebyyou.no/)
