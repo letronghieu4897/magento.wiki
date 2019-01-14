@@ -35,7 +35,8 @@
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. ]() 
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. ]()
 
-## [5. Makestyle](https://makestyle.no/)
+
+## <img src="https://theme.zdassets.com/theme_assets/545524/33fc286270db20e87afcff742263b35da4332f77.jpg" width="40" height="20" alt="Bridgestone"> [5. Makestyle](https://makestyle.no/)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. ]() 
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. ]() 
