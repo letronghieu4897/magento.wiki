@@ -17,33 +17,33 @@
 
 ## <img src="http://www.tfjelland.no/Common/gfx/logo.png" width="50" height="20" alt="Bridgestone">[2. Tfjelland](http://www.tfjelland.no/) 
 ### [Go Header](#projects)
-- 1. 
-- 2. 
-- 3.
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. ]() 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. ]() 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. ]()
 
 ## [3. Holteindustri](http://holteindustri.no/) 
 ### [Go Header](#projects)
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. Technical Changes : HOI-13](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-13)
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. Add customer lock  : HOI-19](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-19)
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. Technical Changes : HOI-13](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-13) :five:
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. Add customer lock  : HOI-19](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-19) :four:
 - 3.
 
 ## [4. Madebyyou](https://www.madebyyou.no/)
 ### [Go Header](#projects)
-- 1. 
-- 2. 
-- 3.
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. ]() 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. ]() 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. ]()
 
 ## [5. Makestyle](https://makestyle.no/)
 ### [Go Header](#projects)
-- 1. 
-- 2. 
-- 3.
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. ]() 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. ]() 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. ]()
 
 ## [6. Lille Maja](https://lillemaja.no/)
 ### [Go Header](#projects)
-- 1. 
-- 2. 
-- 3.
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. ]() 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. ]() 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. ]()
 
 
 
