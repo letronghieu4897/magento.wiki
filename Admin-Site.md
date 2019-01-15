@@ -633,12 +633,38 @@ $ cp -R folder parent_folder
 │    ├── code 
 |	 │	   ├── Netpower 
 |	 │	   │	   ├── CustomerLock
+|	 |	   |	   |		├── etc 
+|	 |     |	   |		|	 ├── adminhtml 
+|	 |	   |	   |		|	 |		 └── system.xml
+|	 |	   |	   |		|	 ├── frontend 
+|	 |	   |	   |		|	 |		 └── events.xml
+|	 |	   |	   |		|	 └── email_template.xml
+|	 |	   |	   |		|
+|	 |	   |	   |		├── observer 
+|	 |	   |	   |		|	 └── Customer 
+|	 |	   |	   |		|			 └── CustomerRegisterSuccess.php 
+|	 | 	   |	   | 		|
+|	 |	   |	   |	    └── view 
+|	 |	   |	   |			 └── frontend 
+|	 |	   |	   |					 ├── layout 
+|	 |	   |	   |					 |		└── customer_email_customer_information.xml
+|	 |     |	   |					 ├── template 
+|	 |	   |	   |					 |		└── email
+|	 |	   |	   |					 |			  └── Customer 
+|	 |	   |	   |					 |					  └── items.phtml
+|	 |	   |	   |					 └── email 
+|	 |	   |	   |							└── adminotify.html
+|	 |	   |	   |
 |	 │	   │	   └── Base
+|	 |	   |
 |	 |	   └── MagePsycho
+|	 |	
 |	 └── design
 |		   └── adminhtml
 |				   └── Netpower
 . ________________________________________________________________________
+
+! COPY FORM Tfjelland and fix.
 ```
 
 
