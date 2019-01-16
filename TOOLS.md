@@ -1,3 +1,4 @@
 # TOOLS
+## [Go Footer](#footer)
 
 *****
