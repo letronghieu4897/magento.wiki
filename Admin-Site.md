@@ -12,6 +12,7 @@
 - **[5.Remove Extension](#5-remove-extension)**
 - **[6.Add Extension](#6-add-extension)**
 - **[7.Extension CustomerLock](#7-extension-customerlock)**
+- **[8.Allow PDF on WYSIWYG](#8-allow-pdf-on-wysiwyg)**
 ***
 
 ## 1. Create new Menu 
@@ -666,6 +667,9 @@ $ cp -R folder parent_folder
 
 ! COPY FROM Tfjelland and fix.
 ```
+
+## [8. Allow PDF on WYSIWYG](https://github.com/experius/Magento-2-Module-Experius-WysiwygDownloads) 
+### [Go Header](#admin-site)
 
 
 # Footer
