@@ -664,7 +664,7 @@ $ cp -R folder parent_folder
 |				   └── Netpower
 . ________________________________________________________________________
 
-! COPY FORM Tfjelland and fix.
+! COPY FROM Tfjelland and fix.
 ```
 
 
