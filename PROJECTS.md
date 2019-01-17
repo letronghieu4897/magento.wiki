@@ -31,10 +31,11 @@
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. Add customer lock  : **HOI-19**](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-19) <img src="https://image.flaticon.com/icons/svg/188/188242.svg" width="15" height="15" alt="number">
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. Upgrade mailchimp version  : **HOI-23**](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-23) <img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="15" height="15" alt="number">
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [4. Remove unused elements, extensions and clean up solution  : **HOI-24**](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-24) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="15" height="15" alt="number">
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [5. Wysiwyg edito : **HOI-15**](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-24) <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="15" height="15" alt="number">
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [5. Wysiwyg edito : **HOI-15**](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-15) <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="15" height="15" alt="number">
 
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [6. Shipping : **HOI-25**](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-25) <img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="15" height="15" alt="number">
 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [7. upgrade to Magento 2.3 & Move to Serverbolt : **HOI-9**](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-9) <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="15" height="15" alt="number">
 
 ******
 
