@@ -77,6 +77,7 @@
 - **[4.Madebyyou](https://github.com/letronghieu4897/magento/wiki/PROJECTS#4-madebyyou)**
 - **[5.Makestyle](https://github.com/letronghieu4897/magento/wiki/PROJECTS#5-makestyle)**
 - **[6.Lille Maja](https://github.com/letronghieu4897/magento/wiki/PROJECTS#6-lille-maja)**
+- **[7.Scanholm : Foodstuff](https://github.com/letronghieu4897/magento/wiki/PROJECTS#7-scanholm0-foodstuff)**
 
 [**X.TOOLS**](https://github.com/letronghieu4897/magento/wiki/TOOLS)
 - **[1.Jenkins](https://github.com/letronghieu4897/magento/wiki/TOOLS#1-jenkins)**
