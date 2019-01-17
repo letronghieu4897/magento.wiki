@@ -13,6 +13,8 @@
 - **[6.Add Extension](#6-add-extension)**
 - **[7.Extension CustomerLock](#7-extension-customerlock)**
 - **[8.Allow PDF on WYSIWYG](#8-allow-pdf-on-wysiwyg)**
+- **[9. Add categories](#9-add-categories)**
+
 ***
 
 ## 1. Create new Menu 
@@ -671,6 +673,20 @@ $ cp -R folder parent_folder
 ## [8. Allow PDF on WYSIWYG](https://github.com/experius/Magento-2-Module-Experius-WysiwygDownloads) 
 ### [Go Header](#admin-site)
 
-
+## 9. Add categories
+### [Go Header](#admin-site)
+```diff
+1. Dump Database backup on staging 
+2. app/code/Netpower/NERPIs/Controller/Test/Task.php (Check path controller) : To delete Category 
+- Example : Tfjelland.example/napi/test/task
+3. Convert xlsx to csv
+4. Convert csv to json 
++ 5. Go to database : Table is netpower_nerpis_task
+6. Column : Serialize_data 
+7. Copy Json to Serialize_data column
++ 8. Go to Admin > NERPIS > Task Watch
+9. Go to Catalog > Categories to check results.
+```
+### [4. Convert csv to json](https://www.csvjson.com/csv2json)
 # Footer
 ### [Go Header](#admin-site)
