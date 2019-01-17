@@ -32,23 +32,14 @@
 ## <img src="http://www.tfjelland.no/Common/gfx/logo.png" width="50" height="20" alt="Bridgestone">[2. Tfjelland](http://www.tfjelland.no/) 
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TFM-84** : Session timeout - user logged out](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-84) <img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="15" height="15" alt="1">
-
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. **TFM-85** : Add to cart button](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-85) <img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="15" height="15" alt="1"> 
-
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. **TFM-87** : Frame around the products on category listings](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-87) <img src="https://image.flaticon.com/icons/svg/188/188236.svg" width="15" height="15" alt="number">
-
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [4. **TFM-88** : Change text on product detail page](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-88) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="15" height="15" alt="number">
-
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [5. **TFM-90** : Alignment and price information in product grid](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-90) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="15" height="15" alt="number">
-
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [6. **TFM-91** : Alignment and price information in product grid](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-91) <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="15" height="15" alt="number"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="15" height="15" alt="number">
-
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [7. **TFM-92** : Add text to product in category listing](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-92) <img src="https://image.flaticon.com/icons/svg/188/188236.svg" width="15" height="15" alt="number">
-
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [8. **TFM-94** : Remove strike through of retail price on product page](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-94) <img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="15" height="15" alt="number">
-
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [9. **TFM-97** : Change order confirmation email](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-97) <img src="https://image.flaticon.com/icons/svg/188/188236.svg" width="15" height="15" alt="number">
-
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [10. **TFM-101** : Order export](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-101) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="15" height="15" alt="number">
 ******
 
@@ -59,9 +50,7 @@
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. **HOI-23** : Upgrade mailchimp  version](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-23) <img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="15" height="15" alt="number">
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [4. **HOI-24** : Remove unused elements, extensions and clean up solution](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-24) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="15" height="15" alt="number">
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [5. **HOI-15** : Wysiwyg edito ](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-15) <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="15" height="15" alt="number">
-
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [6. **HOI-25** : Shipping](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-25) <img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="15" height="15" alt="number">
-
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [7. **HOI-09** : upgrade to Magento 2.3 & Move to Serverbolt](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=196&modal=detail&selectedIssue=HOI-9) <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="15" height="15" alt="number">
 
 ******
@@ -92,6 +81,6 @@
 
 ## [7. Scanholm Foodstuff](https://www.scanholm.no/)
 ### [Go Header](#projects)
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **FIMM-260** : Add to cart button](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=97&modal=detail&selectedIssue=FIMM-260) <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="15" height="15" alt="1"> 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **FIMM-260** : Issue with product review displaying Scanholm.no](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=97&modal=detail&selectedIssue=FIMM-260) <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="15" height="15" alt="1"> 
 # Footer
 ### [Go Header](#projects)
