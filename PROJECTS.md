@@ -41,7 +41,7 @@
 
 ## <img src="https://madebyyou.staging.netpower.cloud/media/logo/stores/10/logo.png" width="40" height="20" alt="Madebyyou"> [4. Madebyyou](https://www.madebyyou.no/)
 ### [Go Header](#projects)
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. ]() 
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **MBYM-42** : Prepare before Golive](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=133&projectKey=MBYM&modal=detail&selectedIssue=MBYM-42) 
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. ]() 
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. ]()
 
