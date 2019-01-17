@@ -10,10 +10,10 @@
 ***
 ## <img src="https://www.bridgestoneamericas.com/content/dam/bscorpcomm-sites/bridgestone-americas/images/brand-assets/logos/bridgestone-logos/bridgestone-b-mark-logos/album-cover.png" width="40" height="40" alt="Bridgestone"> [1. Bridgestone](#)
 ### [Go Header](#projects)
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. Dekkguide - CMS page : **BM2-11**](https://netpower.atlassian.net/browse/BM2-11) <img src="https://image.flaticon.com/icons/svg/188/188238.svg" width="15" height="15" alt="number">
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. Booking - Design Layout : **BM2-23**](https://netpower.atlassian.net/browse/BM2-23) <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="15" height="15" alt="number">
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. Category Page Design : **BM2-9**](https://netpower.atlassian.net/browse/BM2-9) <img src="https://image.flaticon.com/icons/svg/42/42445.svg" width="15" height="15" alt="number"> 
-- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [4. Payment Solution : **BM2-5**](https://netpower.atlassian.net/browse/BM2-5)
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **BM2-11** : Dekkguide - CMS page ](https://netpower.atlassian.net/browse/BM2-11) <img src="https://image.flaticon.com/icons/svg/188/188238.svg" width="15" height="15" alt="number">
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. **BM2-23** : Booking - Design Layout](https://netpower.atlassian.net/browse/BM2-23) <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="15" height="15" alt="number">
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. **BM2-09** : Category Page Design ](https://netpower.atlassian.net/browse/BM2-9) <img src="https://image.flaticon.com/icons/svg/42/42445.svg" width="15" height="15" alt="number"> 
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [4. **BM2-05** : Payment Solution](https://netpower.atlassian.net/browse/BM2-5)
 
 ******
 
