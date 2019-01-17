@@ -687,6 +687,10 @@ $ cp -R folder parent_folder
 + 8. Go to Admin > NERPIS > Task Watch
 9. Go to Catalog > Categories to check results.
 ```
+### Database insert format 
+```diff
+Task type : erp/product/task_
+```
 ### Format JSON add categories 
 ```json
 [  
