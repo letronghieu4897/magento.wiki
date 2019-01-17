@@ -687,6 +687,22 @@ $ cp -R folder parent_folder
 + 8. Go to Admin > NERPIS > Task Watch
 9. Go to Catalog > Categories to check results.
 ```
+### Format JSON add categories 
+```json
+[  
+   {  
+      "categoryId":"14827",
+      "parentId":"11865",
+      "erpId":"14827",
+      "name":"Parafinlamper, -lykter m\/tilbe",
+      "companyName":null,
+      "description":"Fjelland Handel",
+      "active":true,
+      "created":"2019-01-15T14:33:45",
+      "attributes":null
+   }
+]
+```
 ### [4. Convert csv to json](https://www.csvjson.com/csv2json)
 # Footer
 ### [Go Header](#admin-site)
