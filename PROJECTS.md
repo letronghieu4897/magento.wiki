@@ -7,6 +7,17 @@
 - **[5.Makestyle](#5-makestyle)**
 - **[6.Lille Maja](#6-lille-maja)**
 
+<img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="15" height="15" alt="1">
+<img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="15" height="15" alt="2">
+<img src="https://image.flaticon.com/icons/svg/188/188236.svg" width="15" height="15" alt="3">
+<img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="15" height="15" alt="4">
+<img src="https://image.flaticon.com/icons/svg/188/188238.svg" width="15" height="15" alt="5">
+<img src="https://image.flaticon.com/icons/svg/188/188239.svg" width="15" height="15" alt="6">
+<img src="https://image.flaticon.com/icons/svg/188/188240.svg" width="15" height="15" alt="7">
+<img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="15" height="15" alt="8">
+<img src="https://image.flaticon.com/icons/svg/188/188242.svg" width="15" height="15" alt="9">
+<img src="https://image.flaticon.com/icons/svg/188/188243.svg" width="15" height="15" alt="10">
+
 ***
 ## <img src="https://www.bridgestoneamericas.com/content/dam/bscorpcomm-sites/bridgestone-americas/images/brand-assets/logos/bridgestone-logos/bridgestone-b-mark-logos/album-cover.png" width="40" height="40" alt="Bridgestone"> [1. Bridgestone](#)
 ### [Go Header](#projects)
@@ -19,10 +30,25 @@
 
 ## <img src="http://www.tfjelland.no/Common/gfx/logo.png" width="50" height="20" alt="Bridgestone">[2. Tfjelland](http://www.tfjelland.no/) 
 ### [Go Header](#projects)
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. ]() 
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. ]() 
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. ]()
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TFM-84** : Session timeout - user logged out](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-84) <img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="15" height="15" alt="1">
 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. **TFM-85** : Add to cart button](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-85) <img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="15" height="15" alt="1"> 
+
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. **TFM-87** : Frame around the products on category listings](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-87) <img src="https://image.flaticon.com/icons/svg/188/188236.svg" width="15" height="15" alt="number">
+
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [4. **TFM-88** : Change text on product detail page](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-88) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="15" height="15" alt="number">
+
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [5. **TFM-90** : Alignment and price information in product grid](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-90) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="15" height="15" alt="number">
+
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [6. **TFM-91** : Alignment and price information in product grid](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-91) <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="15" height="15" alt="number"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="15" height="15" alt="number">
+
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [7. **TFM-92** : Add text to product in category listing](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-92) <img src="https://image.flaticon.com/icons/svg/188/188236.svg" width="15" height="15" alt="number">
+
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [7. **TFM-94** : Remove strike through of retail price on product page](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-94) <img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="15" height="15" alt="number">
+
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [7. **TFM-97** : Change order confirmation email](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-97) <img src="https://image.flaticon.com/icons/svg/188/188236.svg" width="15" height="15" alt="number">
+
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [7. **TFM-101** : Order export](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=128&projectKey=TFM&modal=detail&selectedIssue=TFM-101) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="15" height="15" alt="number">
 ******
 
 ## <img src="http://holteindustri.no/site/holteindustri.no/design/layouts/images/holte-industri-header-logo-50ar.png" width="60" height="20" alt="Holteindustri"> [3. Holteindustri](http://holteindustri.no/) 
