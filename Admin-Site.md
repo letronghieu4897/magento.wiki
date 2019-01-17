@@ -689,7 +689,8 @@ $ cp -R folder parent_folder
 ```
 ### Database insert format 
 ```diff
-Task type : erp/product/task_
+Task type : erp/product/task_category_import
+Status : new
 ```
 ### Format JSON add categories 
 ```json
