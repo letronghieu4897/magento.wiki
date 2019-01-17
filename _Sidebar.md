@@ -30,6 +30,7 @@
 - **[6. Add Extension](https://github.com/letronghieu4897/magento/wiki/Admin-Site#6-add-extension)**
 - **[7. Extension CustomerLock](https://github.com/letronghieu4897/magento/wiki/Admin-Site#7-extension-customerlock)**
 - **[8. Allow PDF on WYSIWYG](https://github.com/letronghieu4897/magento/wiki/Admin-Site#8-allow-pdf-on-wysiwyg)**
+- **[9. Add categories](https://github.com/letronghieu4897/magento/wiki/Admin-Site#9-add-categories)**
 
 [**IV.Front-end**](https://github.com/letronghieu4897/magento/wiki/Front-end) 
 - **[1. Override Order Confirmation Email](https://github.com/letronghieu4897/magento/wiki/Front-end#1override-order-confirmation-email)**
