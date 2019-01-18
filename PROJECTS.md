@@ -92,6 +92,7 @@
 
 ## [9. Amajo](http://www.amajo.no/)
 ### [Go Header](#projects)
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **AM2-7** : Implement Consignor](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=172&projectKey=AM2&modal=detail&selectedIssue=AM2-7)
 
 # Footer
 ### [Go Header](#projects)
