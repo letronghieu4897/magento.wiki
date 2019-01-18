@@ -28,7 +28,7 @@
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **BM2-11** : Dekkguide - CMS page ](https://netpower.atlassian.net/browse/BM2-11) <img src="https://image.flaticon.com/icons/svg/188/188238.svg" width="20" height="20" alt="number"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. **BM2-23** : Booking - Design Layout](https://netpower.atlassian.net/browse/BM2-23) <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="number"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. **BM2-09** : Category Page Design ](https://netpower.atlassian.net/browse/BM2-9) <img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/AVL(-21).png" width="20" height="20" alt="number"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
-- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [4. **BM2-05** : Payment Solution](https://netpower.atlassian.net/browse/BM2-5) <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="1">
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [4. **BM2-05** : Payment Solution](https://netpower.atlassian.net/browse/BM2-5) <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="inprogress">
 
 ******
 
@@ -92,7 +92,7 @@
 
 ## [9. Amajo](http://www.amajo.no/)
 ### [Go Header](#projects)
-- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **AM2-7** : Implement Consignor](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=172&projectKey=AM2&modal=detail&selectedIssue=AM2-7)
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **AM2-7** : Implement Consignor](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=172&projectKey=AM2&modal=detail&selectedIssue=AM2-7) <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="inprogress">
 
 # Footer
 ### [Go Header](#projects)
