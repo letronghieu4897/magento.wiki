@@ -8,6 +8,7 @@
 - **[5.Makestyle](#5-makestyle)**
 - **[6.Lille Maja](#6-lille-maja)**
 - **[7.Scanholm : Foodstuff](#7-scanholm-foodstuff)**
+- **[8.Helseklubben](#8-helseklubben)**
 
 <img src="https://image.flaticon.com/icons/svg/179/179349.svg" width="20" height="20" alt="1">
 <img src="https://image.flaticon.com/icons/svg/179/179350.svg" width="20" height="20" alt="2">
@@ -70,7 +71,7 @@
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **EBS-47** : Makestyle_ update tp php7.2](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=185&projectKey=EBS&modal=detail&selectedIssue=EBS-47) <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Kijkwijzer_12.png" width="20" height="20" alt="number"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 
-
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. **MWSP-249** : Makestyle - Install SUPEE-10975](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-249) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="number"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 ******
 
 ## [6. Lille Maja](https://lillemaja.no/)
@@ -82,5 +83,10 @@
 ## [7. Scanholm Foodstuff](https://www.scanholm.no/)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **FIMM-260** : Issue with product review displaying Scanholm.no](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=97&modal=detail&selectedIssue=FIMM-260) <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
+
+
+## [8. Helseklubben](http://www.helseklubben.no/)
+### [Go Header](#projects)
+
 # Footer
 ### [Go Header](#projects)
