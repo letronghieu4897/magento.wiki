@@ -87,6 +87,8 @@
 
 ## [8. Helseklubben](http://www.helseklubben.no/)
 ### [Go Header](#projects)
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-251** : Helseklubben - Install SUPEE-10975](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-251) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
+
 
 # Footer
 ### [Go Header](#projects)
