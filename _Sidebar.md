@@ -85,3 +85,5 @@
 [**X.TOOLS**](https://github.com/letronghieu4897/magento/wiki/TOOLS)
 - **[1.Jenkins](https://github.com/letronghieu4897/magento/wiki/TOOLS#1-jenkins)**
 - **[2.ServerBolt](https://github.com/letronghieu4897/magento/wiki/TOOLS#2-serverbolt)**
+
+[**XI.GIT**](https://github.com/letronghieu4897/magento/wiki/GIT)
