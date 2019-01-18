@@ -1,5 +1,5 @@
 ![GIT](https://huynq.net/content/images/2017/09/git.jpg)
-#GIT 
+# GIT 
 
 ### [Go Footer](#footer)
 - **[1.Git init]()**
