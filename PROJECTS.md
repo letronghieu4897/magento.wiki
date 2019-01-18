@@ -92,7 +92,7 @@
 
 ## [9. Amajo](http://www.amajo.no/)
 ### [Go Header](#projects)
-- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **AM2-7** : Implement Consignor](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=172&projectKey=AM2&modal=detail&selectedIssue=AM2-7) <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="inprogress">
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **AM2-7** : Implement Consignor](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=172&projectKey=AM2&modal=detail&selectedIssue=AM2-7) <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="inprogress"> **([Link extension](https://consignor.zendesk.com/hc/en-us/articles/360015114714-Setting-up-the-Magento-2-Consignor-plugin))**
 
 # Footer
 ### [Go Header](#projects)
