@@ -1,4 +1,4 @@
-![GIT](https://huynq.net/content/images/2017/09/git.jpg)
+![GIT](https://wallpapercave.com/wp/wp3082300.png)
 # GIT 
 
 ### [Go Footer](#footer)
