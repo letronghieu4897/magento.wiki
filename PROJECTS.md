@@ -62,7 +62,7 @@
 
 ## <img src="https://madebyyou.staging.netpower.cloud/media/logo/stores/10/logo.png" width="40" height="20" alt="Madebyyou"> [4. Madebyyou](https://www.madebyyou.no/)
 ### [Go Header](#projects)
-- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **MBYM-42** : Prepare before Golive](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=133&projectKey=MBYM&modal=detail&selectedIssue=MBYM-42) <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="1">
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **MBYM-42** : Prepare before Golive](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=133&projectKey=MBYM&modal=detail&selectedIssue=MBYM-42) <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. ]() 
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. ]()
 
