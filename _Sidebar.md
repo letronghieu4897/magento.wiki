@@ -82,6 +82,9 @@
 - **[7.Scanholm : Foodstuff](https://github.com/letronghieu4897/magento/wiki/PROJECTS#7-scanholm-foodstuff)**
 - **[8.Helseklubben](https://github.com/letronghieu4897/magento/wiki/PROJECTS#8-helseklubben)**
 - **[9.Amajo](https://github.com/letronghieu4897/magento/wiki/PROJECTS#9-amajo)**
+- **[10.Figgjo](https://github.com/letronghieu4897/magento/wiki/PROJECTS#10-figgjo)**
+
+
 
 [**X.TOOLS**](https://github.com/letronghieu4897/magento/wiki/TOOLS)
 - **[1.Jenkins](https://github.com/letronghieu4897/magento/wiki/TOOLS#1-jenkins)**
