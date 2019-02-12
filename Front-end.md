@@ -13,6 +13,7 @@
 - **[10. Fix layout of theme ](#10fix-layout-of-theme)**
 - **[11. Get image from Category Image](#11get-image-from-category-image)**
 - **[12. Navigation Attribute](#12navigation-attribute)**
+- **[13. Add static block into phtml files](#13add-static-block-into-phtml-files)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -615,6 +616,41 @@ GET IMAGE OF CHILD CATEGORY.
 - Go to store > F12 > Check attribute =<"attribute-name">
 
 - Copy attribute-name > Go to Admin site > Store > Product > Search Attribute with attribute-name
+```
+
+## 13.Add static block into phtml files
+### [Go Header](#front-end)
+```php
+1. Create static block on admin (get Block ID EXAMPLE === block-id)
+
+2. WAY 1 : insert into XML			
+
+3. WAY 2 : create template files
+```
+
+### WAY 1
+```xml
+layout/local.xml
+=====================================================================
+EXAMPLE : INSERT STATIC BLOCK INSIDE after_body_start
+======================================================================
+<reference name="after_body_start">
+            <block type="cms/block" name="google_tag_block" before="-">
+   				 <action method="setBlockId"><block_id>block-id</block_id></action>
+			</block> 
+</reference>
+```
+
+### WAY 2 
+```xml 
+<reference name="after_body_start">
+    <block type="core/template" before="-" template="page/html/google_code.phtml"/>
+</reference>
+```
+```phtml
+page/html/google_code.phtml
+=========================================================================================================
+<?php echo $this->getLayout()->createBlock('cms/block')->setBlockId('block-id')->toHtml() ?>
 ```
 # Footer
 ### [Go Header](#front-end)
