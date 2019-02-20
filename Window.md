@@ -21,6 +21,10 @@ Change in : xampp > apache > conf > extra > httpd-vhosts.conf
 Change in : xampp > apache > conf > httpd.conf : chang port to 88
 ```
 
+```diff
+- NOTE : ADD HOSTS
+```
+
 ## 2. Setup Magento 1
 ```php
 1. Create local.xml 
