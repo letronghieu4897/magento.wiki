@@ -652,5 +652,19 @@ page/html/google_code.phtml
 =========================================================================================================
 <?php echo $this->getLayout()->createBlock('cms/block')->setBlockId('block-id')->toHtml() ?>
 ```
+
+### WAY 3 
+```php
+1. Create extend layout file
+2. Reference container contain Block you want to add Block
+3. Add Block (static)
+```
+```xml
+<block class="Magento\Cms\Block\Block" before="<block-name>"> 
+	<arguments>
+		<argument name="block-id" xsi:type = string>[id-block]</argument>
+	</arguments>
+</block>
+```
 # Footer
 ### [Go Header](#front-end)
