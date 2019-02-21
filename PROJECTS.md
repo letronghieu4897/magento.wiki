@@ -11,6 +11,7 @@
 - **[8.Helseklubben](#8-helseklubben)**
 - **[9.Amajo](#9-amajo)**
 - **[10.Figgjo](#10-figgjo)**
+- **[11.Blekkskriveren](#11-blekkskriveren)**
 
 <img src="https://image.flaticon.com/icons/svg/179/179349.svg" width="20" height="20" alt="1">
 <img src="https://image.flaticon.com/icons/svg/179/179350.svg" width="20" height="20" alt="2">
@@ -76,28 +77,41 @@
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. **MWSP-249** : Makestyle - Install SUPEE-10975](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-249) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="number"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 ******
 
-## [6. Lille Maja](https://lillemaja.no/)
+## <img src="https://scontent-sjc3-1.cdninstagram.com/vp/829b079299661e56dd10bbffee927a41/5CED53F3/t51.2885-19/s320x320/11374117_684239208375249_688425260_a.jpg?_nc_ht=scontent-sjc3-1.cdninstagram.com" width="50" height="50" alt="Bridgestone">[6. Lille Maja](https://lillemaja.no/)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **EBS-48** : Lille Maja Code up PHP version](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=185&projectKey=EBS&modal=detail&selectedIssue=EBS-48) <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Kijkwijzer_12.png" width="20" height="20" alt="number"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 
 ******
 
-## [7. Scanholm Foodstuff](https://www.scanholm.no/)
+## <img src="https://s3-eu-west-1.amazonaws.com/tpd/screenshotlogo-domain/5aa28b8a87f9bf0001605dbf/198x149.png" width="40" height="30" alt="Bridgestone">[7. Scanholm Foodstuff](https://www.scanholm.no/)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **FIMM-260** : Issue with product review displaying Scanholm.no](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=97&modal=detail&selectedIssue=FIMM-260) <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 
 
-## [8. Helseklubben](http://www.helseklubben.no/)
+## <img src="https://pbs.twimg.com/profile_images/373920899/Presentasjon1m.jpg" width="60" height="20" alt="Bridgestone">[8. Helseklubben](http://www.helseklubben.no/)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-251** : Helseklubben - Install SUPEE-10975](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-251) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 
-## [9. Amajo](http://www.amajo.no/)
+## <img src="http://www.statped.no/globalassets/laringsressurs/bilder/07-nettressurs/amajologo.jpg" width="60" height="20" alt="Bridgestone">[9. Amajo](http://www.amajo.no/)
 ### [Go Header](#projects)
 - ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **AM2-7** : Implement Consignor](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=172&projectKey=AM2&modal=detail&selectedIssue=AM2-7) <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="inprogress"> **([Link extension](https://consignor.zendesk.com/hc/en-us/articles/360015114714-Setting-up-the-Magento-2-Consignor-plugin))**
 
-## [10. Figgjo](http://www.figgjo.no/)
+## <img src="https://www.figgjo.com/media/logoer/figgjologo-farge.png" width="40" height="40" alt="Bridgestone">[10. Figgjo](http://www.figgjo.no/)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **SLSWD-978** : figgjo.no - replace Facebook Pixcel](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=91&projectKey=SLSWD&modal=detail&selectedIssue=SLSWD-978) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
+```php
+- Can't add script at begin <body> tag (Magento only support add on <head>). So, we must insert block into body. 
+```
+
+## <img src="https://pbs.twimg.com/profile_images/378800000609134183/7202ef3b16fb715bbc5a98e3eb241bda_400x400.jpeg" width="40" height="40" alt="Bridgestone">[11. Blekkskriveren](https://www.blekkskriveren.no/)
+### [Go Header](#projects)
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **EBS-71** : Blekkskriveren - activate captcha](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=185&projectKey=EBS&modal=detail&selectedIssue=EBS-71&assignee=hieu.le) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
+```php
+- frontend/ultimo/default/template/opc/customer/form/register.phtml  compare with Base file. 
+
+[Insert <?php echo $this->getChildHtml('form.additional.info'); ?> ]
+
+```
 
 # Footer
 ### [Go Header](#projects)
