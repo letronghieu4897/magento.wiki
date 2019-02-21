@@ -8,6 +8,7 @@
 	- 3.2 Using Factory
 - **[4. Get Data](#4get-data)**
 	- 4.1 From Admin Field
+- **[5. Extension template path hints](#5extension-template-path-hints)**
 
 ***
 ## 1.Install Database or Schema
@@ -430,6 +431,14 @@ public function collectRates(RateRequest $request)
     $adminField = $this->_scopeConfig->getValue('[id of section]/[id of group]/[id of field]', ScopeInterface::SCOPE_STORE);
 }
 
+```
+
+## 5.Extension template path hints
+### [Go Header](#back-end)
+```php 
+- Copy Netpower Base
+- Copy Netpower Backend
+- Copy MagePsycho/Easypathhints
 ```
 
 # Footer
