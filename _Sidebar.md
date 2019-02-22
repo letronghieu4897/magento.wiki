@@ -10,6 +10,7 @@
 - **[9. Deploy on server](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#9-deploy-on-server)**
 - **[10. Base URL](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#10-base-url)**
 - **[11. Build site on other server (Holteindustri)](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#11-build-site-on-other-server)**
+- **[12. Setup network manual](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#12-setup-network-manual)**
 
 [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 - **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System#1-set-mode)**
