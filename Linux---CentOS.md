@@ -517,33 +517,33 @@ DNS1=172.16.112.2
 $ sudo vim /etc/resolv.conf
 
 nameserver 172.16.112.2					: DNS server above
-=======================================================================================
+====================================================================================================
 ```
 ## 13. Setup Database MYSQL on Local
 ### [Go Header](#linux-server)
 ```bash
-$ wget http://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm
+- $ wget http://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm
 
-$ yum -y localinstall mysql57-community-release-el7-7.noarch.rpm
+- $ yum -y localinstall mysql57-community-release-el7-7.noarch.rpm
 	IF your server is having other mysql community cause conflic. 
 	RUN 
 	$ yum list installed | grep mysql 	: TO show list <name>, remove all list.
 
 	$ sudo yum remove <name>
 
-$ yum -y install mysql-community-server 
+- $ yum -y install mysql-community-server 
 
-$ service mysqld start
+- $ service mysqld start
 
-$ mysql --version
+- $ mysql --version
 
-$ grep 'temporary password' /var/log/mysqld.log 		: Check password default of Root
+- $ grep 'temporary password' /var/log/mysqld.log 		: Check password default of Root
 
-$ mysql -u root -p 				: Login into mysql by Root password got above.
+- $ mysql -u root -p 				: Login into mysql by Root password got above.
 
-mysql> SHOW VARIABLES LIKE 'validate_password%';	
+- mysql> SHOW VARIABLES LIKE 'validate_password%';	
 
-mysql> SET GLOBAL <name column>= <value> 	: Change value you want apply. 
+- mysql> SET GLOBAL <name column>= <value> 	: Change value you want apply. 
 
 	EXAMPLE 
 	+--------------------------------------+--------+
@@ -562,34 +562,35 @@ mysql> SET GLOBAL <name column>= <value> 	: Change value you want apply.
 	mysql> SET GLOBAL validate_password_special_char_count = 0;
 	mysql> SET GLOBAL validate_password_policy = 0;
 
-$ mysql_secure_installation 	: Change password of Root default.
+- $ mysql_secure_installation 	: Change password of Root default.
 
-$ mysql -u root -p 
+- $ mysql -u root -p 
 	<password>
 
-mysql> CREATE USER '<USER>'@'localhost' IDENTIFIED BY 'password';
+- mysql> CREATE USER '<USER>'@'localhost' IDENTIFIED BY 'password';
 
-mysql> CREATE DATABASE <name>; (Not qoute)
+- mysql> CREATE DATABASE <name>; (Not qoute)
 
-mysql> GRANT ALL PRIVILEGES ON <database>.<table> TO '<USER>'@'localhost';
+- mysql> GRANT ALL PRIVILEGES ON <database>.<table> TO '<USER>'@'localhost';
 	 GRANT ALL PRIVILEGES ON hieu.* TO '<USER>'@'localhost';
 
-mysql> exit;
+- mysql> exit;
 
-DUMP DATABASE YOU NEED AND PASTE FILE INTO SERVER.
-Go to folder contain file .sql you dumpped
+- DUMP DATABASE YOU NEED AND PASTE FILE INTO SERVER.
+	Go to folder contain file .sql you dumpped
 
-IF you DUMP on server 
-$ mysqldump -u username -p database_name > data-dump.sql
+- IF you DUMP on server 
+- $ mysqldump -u username -p database_name > data-dump.sql
 	EXAMPLE
 	$ mysqldump -u hieu -p hieu > Magento_CE_2_Hieu_Training.sql 
 
-AND IMPORT
-$ mysql -u username -p new_database < data-dump.sql
+- AND IMPORT
+- $ mysql -u username -p new_database < data-dump.sql
 	EXAMPLE
 	$ mysql -u hieu -p hieu < Magento_CE_2_Hieu_Training.sql
 
 DONE
+====================================================================================================
 ```
 
 
