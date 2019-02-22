@@ -12,6 +12,7 @@
 - **[9.Deploy on server](#9-deploy-on-server)**
 - **[10.Base URL](#10-base-url)**
 - **[11.Build site on other server (Holteindustri)](#11-build-site-on-other-server)**
+- **[12.Setup network manual](#12-setup-network-manual)**
 ***
 
 ## **1**. Change user 
@@ -483,6 +484,38 @@ GET media.
 ### 4. Import into new server
 ```txt
 - Copy folder into /pub/media on server
+```
+## 12. Setup network manual
+### [Go Header](#linux-server)
+```bash
+USE TOOL nmtui
+=======================================================================================
+$ nmtui 				: Active network
+
+$ sudo vim /etc/sysconfig/network-scripts/ifcfg-ens33 	: ONBOOT=yes
+
+$ nmcli d show 			: To show information network when automation. 
+
+$ nmtui 			 	: Config the same DNS and Gateway in above information.
+=======================================================================================
+```
+
+```php
+By handle
+=======================================================================================
+$ sudo vim sudo vim /etc/sysconfig/network-scripts/ifcfg-ens33
+
+ADD DNS , GATEWAY and IP
+EXAMPLE
+
+IPADDR=172.16.112.150
+PREFIX=16
+GATEWAY=172.16.112.2
+DNS1=172.16.112.2
+
+=======================================================================================
+
+
 ```
 
 
