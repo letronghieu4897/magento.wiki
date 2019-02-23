@@ -87,7 +87,7 @@
 - **[9.Amajo](https://github.com/letronghieu4897/magento/wiki/PROJECTS#9-amajo)**
 - **[10.Figgjo](https://github.com/letronghieu4897/magento/wiki/PROJECTS#10-figgjo)**
 - **[11.Blekkskriveren](https://github.com/letronghieu4897/magento/wiki/PROJECTS#11-blekkskriveren)**
-
+- **[12.TRAINING](https://github.com/letronghieu4897/magento/wiki/PROJECTS#12-training)**
 
 
 [**X.TOOLS**](https://github.com/letronghieu4897/magento/wiki/TOOLS)
