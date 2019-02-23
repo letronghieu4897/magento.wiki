@@ -12,6 +12,7 @@
 - **[9.Amajo](#9-amajo)**
 - **[10.Figgjo](#10-figgjo)**
 - **[11.Blekkskriveren](#11-blekkskriveren)**
+- **[12.TRAINING](#12-training)**
 
 <img src="https://image.flaticon.com/icons/svg/179/179349.svg" width="20" height="20" alt="1">
 <img src="https://image.flaticon.com/icons/svg/179/179350.svg" width="20" height="20" alt="2">
@@ -23,6 +24,13 @@
 <img src="https://image.flaticon.com/icons/svg/179/179360.svg" width="20" height="20" alt="8">
 <img src="https://image.flaticon.com/icons/svg/179/179361.svg" width="20" height="20" alt="9">
 
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg)
+
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) 
+
+- <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="INPROGRESS">
+
+- <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="COMPLETE">
 
 ***
 ## <img src="https://www.bridgestoneamericas.com/content/dam/bscorpcomm-sites/bridgestone-americas/images/brand-assets/logos/bridgestone-logos/bridgestone-b-mark-logos/album-cover.png" width="40" height="40" alt="Bridgestone"> [1. Bridgestone](#)
@@ -110,8 +118,14 @@
 - frontend/ultimo/default/template/opc/customer/form/register.phtml  compare with Base file. 
 
 [Insert <?php echo $this->getChildHtml('form.additional.info'); ?> ]
-
 ```
+
+## 12. TRAINING
+### [Go Header](#projects)
+
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TRAIN18-59** : Implement Magento Shipping Extension - GHN](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-59) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> 
+
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TRAIN18-60** : Implement Payment extension - MOMO](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-60) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> 
 
 # Footer
 ### [Go Header](#projects)
