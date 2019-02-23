@@ -58,6 +58,7 @@
 - **[4. Get Data](https://github.com/letronghieu4897/magento/wiki/Back-end#4get-data)**
 	- From Admin Field
 
+
 [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
 - **[2. Setup Magento 1](https://github.com/letronghieu4897/magento/wiki/Window#2-setup-magento-1)**
