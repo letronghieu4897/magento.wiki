@@ -57,7 +57,8 @@
 	- Using Factory
 - **[4. Get Data](https://github.com/letronghieu4897/magento/wiki/Back-end#4get-data)**
 	- From Admin Field
-
+- **[5. Extension template path hints](https://github.com/letronghieu4897/magento/wiki/Back-end#5extension-template-path-hints)**
+- **[6. Controller](https://github.com/letronghieu4897/magento/wiki/Back-end#6controller)**
 
 [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
