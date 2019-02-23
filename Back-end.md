@@ -9,6 +9,7 @@
 - **[4. Get Data](#4get-data)**
 	- 4.1 From Admin Field
 - **[5. Extension template path hints](#5extension-template-path-hints)**
+- **[6. Controller](#6controller)**
 
 ***
 ## 1.Install Database or Schema
@@ -439,6 +440,57 @@ public function collectRates(RateRequest $request)
 - Copy Netpower Base
 - Copy Netpower Backend
 - Copy MagePsycho/Easypathhints
+```
+
+## 6.Controller
+### [Go Header](#back-end)
+```php
+1. Create routes.xml 		: etc/routes.xml
+
+2. Create <controller>.php 	: Controller/<Folder_Action>/<controller>.php
+	EXAMPLE					: Controller/Testcontroller/Controllertest.php
+```
+
+### routes.xml
+```xml
+<?xml version="1.0" ?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <router id="standard">
+        <route frontName="netpowermomo" id="netpowermomo">
+            <module name="Netpower_Momo"/>
+        </route>
+    </router>
+</config>
+```
+
+### Controller/Testcontroller/Controllertest.php
+```php
+<?php
+
+namespace Netpower\Momo\Controller\Testcontroller;
+
+use \Magento\Framework\App\Action\Context; 
+
+class Controllertest extends \Magento\Framework\App\Action\Action
+{
+    public function __construct(
+        Context $context
+        )
+    {
+        return parent::__construct($context);
+    }
+
+    public function execute()
+    {
+        echo "TEST";
+    }
+
+}
+```
+
+### URL call Controller
+```diff
+- <caomoi.local>/netpowermomo/testcontroller/controllertest
 ```
 
 # Footer
