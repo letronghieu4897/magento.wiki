@@ -123,9 +123,9 @@
 ## 12. TRAINING
 ### [Go Header](#projects)
 
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TRAIN18-59** : Implement Magento Shipping Extension - GHN](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-59) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TRAIN18-59** : Implement Magento Shipping Extension - GHN](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-59)<img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="COMPLETE">
 
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TRAIN18-60** : Implement Payment extension - MOMO](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-60) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> 
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TRAIN18-60** : Implement Payment extension - MOMO](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-60) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="INPROGRESS">
 
 # Footer
 ### [Go Header](#projects)
