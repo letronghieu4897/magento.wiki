@@ -14,6 +14,8 @@
 - **[11.Build site on other server (Holteindustri)](#11-build-site-on-other-server)**
 - **[12.Setup network manual](#12-setup-network-manual)**
 - **[13.Setup Database MYSQL on Local](#13-setup-database-mysql-on-local)**
+- **[14.Php log](#14-php-log)**
+
 ***
 
 ## **1**. Change user 
@@ -592,6 +594,17 @@ nameserver 172.16.112.2					: DNS server above
 DONE
 ====================================================================================================
 ```
+
+## 14. PHP log
+### [Go Header](#linux-server)
+```php
+1. $ sudo vim /etc/opt/remi/php72/php-fpm.d/www.conf
+- - - - - - -  - - - - - - - - - - - - - - - - - - - - - - - - -
+CHANGE php_admin_value[error_log] = /var/log/nginx/error.log
+- - - - - - -  - - - - - - - - - - - - - - - - - - - - - - - - -
+```
+
+
 
 
 # Footer
