@@ -12,6 +12,7 @@
 - **[6. Controller](#6controller)**
 - **[7. Get data response and request](#7get-data-response-and-request)**
 - **[8. Session](#8session)**
+- **[9. Payment Redirect to Third Party Page](#9payment-redirect-to-third-party-page)**
 
 ***
 ## 1.Install Database or Schema
@@ -537,6 +538,59 @@ WE HAVE SOME KIND OF SESSION SUCH AS
 \Magento\Newsletter\Model\Session
 ```
 
+## 9.Payment Redirect to Third Party Page
+### [Go Header](#back-end)
+```javascript
+app/code/Test/Testpayment/view/frontend/web/js/view/payment/method-renderer/testpayment.js
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+/*browser:true*/
+/*global define*/
+define(
+    [
+        'ko',
+        'jquery',
+        'Magento_Checkout/js/view/payment/default',
+        'Test_Testpayment/js/action/set-payment-method-action'
+    ],
+    function (ko, $, Component, setPaymentMethodAction) {
+        'use strict';
+        return Component.extend({
+            defaults: {
+                redirectAfterPlaceOrder: false,
+                template: 'Test_Testpayment/payment/testpayment'
+            },
+            afterPlaceOrder: function () {
+                setPaymentMethodAction(this.messageContainer);
+                return false;
+            }
+        });
+    }
+);
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+```
+```javascript
+app/code/Test/Testpayment/frontend/web/js/action/set-payment-method-action.js
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+/*jshint jquery:true*/
+define(
+    [
+        'jquery',
+        'Magento_Checkout/js/model/quote',
+        'Magento_Checkout/js/model/url-builder',
+        'mage/storage',
+        'Magento_Checkout/js/model/error-processor',
+        'Magento_Customer/js/model/customer',
+        'Magento_Checkout/js/model/full-screen-loader'
+    ],
+    function ($, quote, urlBuilder, storage, errorProcessor, customer, fullScreenLoader) {
+        'use strict';
+        return function (messageContainer) {
+            $.mage.redirect(url); //url is your url
+        };
+    }
+);
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+```
 
 # Footer
 ### [Go Header](#back-end)
