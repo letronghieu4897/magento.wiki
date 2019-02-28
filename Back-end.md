@@ -93,6 +93,7 @@ class InstallSchema implements InstallSchemaInterface
 }
 ```
 * Go into Database. Search **setup_module** then DROP it. 
+*[YOU SHOULD Delete only Module you want to upgrade or install in setup_module table] [ **DELETE FROM setup_module WHERE module="<Name_Module>"**]
 * Go to Server : **php bin/magento setup:upgrade**
 
 ## 2.Cron Job 
