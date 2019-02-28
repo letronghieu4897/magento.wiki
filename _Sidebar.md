@@ -60,7 +60,7 @@
 	- From Admin Field
 - **[5. Extension template path hints](https://github.com/letronghieu4897/magento/wiki/Back-end#5extension-template-path-hints)**
 - **[6. Controller](https://github.com/letronghieu4897/magento/wiki/Back-end#6controller)**
-- **[7. ](https://github.com/letronghieu4897/magento/wiki/Back-end#7)**
+- **[7. Get data request](https://github.com/letronghieu4897/magento/wiki/Back-end#7get-data-response-and-request)**
 - **[8. Session](https://github.com/letronghieu4897/magento/wiki/Back-end#8session)**
 
 [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
