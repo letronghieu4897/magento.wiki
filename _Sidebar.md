@@ -12,6 +12,7 @@
 - **[11. Build site on other server (Holteindustri)](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#11-build-site-on-other-server)**
 - **[12. Setup network manual](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#12-setup-network-manual)**
 - **[13.Setup Database MYSQL on Local](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#13-setup-database-mysql-on-local)**
+- **[14.PHP log](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#14-php-log)**
 
 [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 - **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System#1-set-mode)**
