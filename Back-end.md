@@ -11,6 +11,7 @@
 - **[5. Extension template path hints](#5extension-template-path-hints)**
 - **[6. Controller](#6controller)**
 - **[7. Get data response and request](#7get-data-response-and-request)**
+- **[8. Session](#8session)**
 
 ***
 ## 1.Install Database or Schema
@@ -513,6 +514,28 @@ So, we don't have to declare
 
 ```
 
+## 8.Session
+### [Go Header](#back-end)
+
+```php
+\Magento\Checkout\Model\Session $_session;
+
+
+$_session->setCaomoi("MOI"); 
+
+
+YOU WANT TO GET IT : [$_session->getCaomoi()  = "MOI"]
+
+
+
+WE HAVE SOME KIND OF SESSION SUCH AS
+
+\Magento\Backend\Model\Session
+\Magento\Catalog\Model\Session
+\Magento\Checkout\Model\Session
+\Magento\Customer\Model\Session
+\Magento\Newsletter\Model\Session
+```
 
 
 # Footer
