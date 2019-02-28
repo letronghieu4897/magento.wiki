@@ -10,6 +10,7 @@
 	- 4.1 From Admin Field
 - **[5. Extension template path hints](#5extension-template-path-hints)**
 - **[6. Controller](#6controller)**
+- **[7. Get data response and request](#7get-data-response-and-request)**
 
 ***
 ## 1.Install Database or Schema
@@ -492,6 +493,27 @@ class Controllertest extends \Magento\Framework\App\Action\Action
 ```diff
 - <caomoi.local>/netpowermomo/testcontroller/controllertest
 ```
+
+## 7.Get data response and request
+### [Go Header](#back-end)
+
+### In Controller 
+```php
+$valueResponse = $this->getRequest()->getParams();
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+Controller extend \Magento\Framework\App\Action\Action  
+
+So, we don't have to declare
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+```
+
+### In orther file 
+```php
+
+```
+
+
 
 # Footer
 ### [Go Header](#back-end)
