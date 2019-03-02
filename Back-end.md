@@ -10,6 +10,7 @@
 	- 4.1 From Admin Field
 - **[5. Extension template path hints](#5extension-template-path-hints)**
 - **[6. Controller](#6controller)**
+	- 6.1 Redirect to other page
 - **[7. Get data response and request](#7get-data-response-and-request)**
 - **[8. Session](#8session)**
 - **[9. Payment Redirect to Third Party Page](#9payment-redirect-to-third-party-page)**
@@ -496,6 +497,23 @@ class Controllertest extends \Magento\Framework\App\Action\Action
 ### URL call Controller
 ```diff
 - <caomoi.local>/netpowermomo/testcontroller/controllertest
+```
+
+### 6.1 Redirect to other page
+```php
+...
+..
+.
+public function execute() { 
+	$resultRedirect = $this->resultRedirectFactory->create();
+    $resultRedirect->setPath(<path_frontname>_<controller>_<action>); Example momo/index/success;
+    return $resultRedirect;
+}
+
+
+.
+..
+...
 ```
 
 ## 7.Get data response and request
