@@ -21,7 +21,7 @@
 - **[3. Indexer](https://github.com/letronghieu4897/magento/wiki/System#3-indexer)**
 - **[4. Log](https://github.com/letronghieu4897/magento/wiki/System#4-log)**
 ******
-[**III.Admin Site ......................................**](https://github.com/letronghieu4897/magento/wiki/Admin-Site) 
+[**III.Admin Site**](https://github.com/letronghieu4897/magento/wiki/Admin-Site) 
 - **[1. Create new menu](https://github.com/letronghieu4897/magento/wiki/Admin-Site#1-create-new-menu)**
 - **[2. Create Grid on admin](https://github.com/letronghieu4897/magento/wiki/Admin-Site#2-create-grid-on-admin)**
 - **[3. Create new field](https://github.com/letronghieu4897/magento/wiki/Admin-Site#3-create-new-field)**
@@ -36,7 +36,7 @@
 - **[8. Allow PDF on WYSIWYG](https://github.com/letronghieu4897/magento/wiki/Admin-Site#8-allow-pdf-on-wysiwyg)**
 - **[9. Add categories](https://github.com/letronghieu4897/magento/wiki/Admin-Site#9-add-categories)**
 ******
-[**IV.Front-end ......................................**](https://github.com/letronghieu4897/magento/wiki/Front-end) 
+[**IV.Front-end**](https://github.com/letronghieu4897/magento/wiki/Front-end) 
 - **[1. Override Order Confirmation Email](https://github.com/letronghieu4897/magento/wiki/Front-end#1override-order-confirmation-email)**
 - **[2. Override block, theme.........](https://github.com/letronghieu4897/magento/wiki/Front-end#2override-block-theme)**
 - **[3. Create new tab](https://github.com/letronghieu4897/magento/wiki/Front-end#3create-new-tab)**
@@ -51,7 +51,7 @@
 - **[12. Navigation attribute](https://github.com/letronghieu4897/magento/wiki/Front-end#12navigation-attribute)**
 - **[13. Add static block into phtml files](https://github.com/letronghieu4897/magento/wiki/Front-end#13add-static-block-into-phtml-files)**
 ******
-[**V.Back-end ......................................**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
+[**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
 - **[2. Cron Job](https://github.com/letronghieu4897/magento/wiki/Back-end#2cron-job)**
 - **[3. Collection](https://github.com/letronghieu4897/magento/wiki/Back-end#3collection)**
@@ -66,14 +66,14 @@
 - **[8. Session](https://github.com/letronghieu4897/magento/wiki/Back-end#8session)**
 - **[9. Payment Redirect to Third Party Page](https://github.com/letronghieu4897/magento/wiki/Back-end#9payment-redirect-to-third-party-page)**
 ******
-[**VI.Windows ......................................**](https://github.com/letronghieu4897/magento/wiki/Window)
+[**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
 - **[2. Setup Magento 1](https://github.com/letronghieu4897/magento/wiki/Window#2-setup-magento-1)**
 ******
-[**VII.MAC ......................................**](https://github.com/letronghieu4897/magento/wiki/MAC)
+[**VII.MAC**](https://github.com/letronghieu4897/magento/wiki/MAC)
 - **1. XAMPP**
 ******
-**VIII.TRAIN ......................................**
+**VIII.TRAIN**
 - [**1. KnockoutJS**](https://github.com/letronghieu4897/magento/wiki/KnockoutJS)
 - [**2. RequireJS**](https://github.com/letronghieu4897/magento/wiki/RequireJS)
 - [**3. Gulp**](https://github.com/letronghieu4897/magento/wiki/Gulp)
@@ -83,7 +83,7 @@
 	- **[1.What is XSS](https://github.com/letronghieu4897/magento/wiki/XSS-security#1-what-is-xss)**
 	- **[2.Escape](https://github.com/letronghieu4897/magento/wiki/XSS-security#2-escape)**
 ******
-[**IX.PROJECTS ......................................**](https://github.com/letronghieu4897/magento/wiki/PROJECTS)
+[**IX.PROJECTS**](https://github.com/letronghieu4897/magento/wiki/PROJECTS)
 - **[1.Bridgestone](https://github.com/letronghieu4897/magento/wiki/PROJECTS#1-bridgestone)**
 - **[2.Tfjelland](https://github.com/letronghieu4897/magento/wiki/PROJECTS#2-tfjelland)**
 - **[3.Holteindustri](https://github.com/letronghieu4897/magento/wiki/PROJECTS#3-holteindustri)**
@@ -97,14 +97,14 @@
 - **[11.Blekkskriveren](https://github.com/letronghieu4897/magento/wiki/PROJECTS#11-blekkskriveren)**
 - **[12.TRAINING](https://github.com/letronghieu4897/magento/wiki/PROJECTS#12-training)**
 ******
-[**X.TOOLS ......................................**](https://github.com/letronghieu4897/magento/wiki/TOOLS)
+[**X.TOOLS**](https://github.com/letronghieu4897/magento/wiki/TOOLS)
 - **[1.Jenkins](https://github.com/letronghieu4897/magento/wiki/TOOLS#1-jenkins)**
 - **[2.ServerBolt](https://github.com/letronghieu4897/magento/wiki/TOOLS#2-serverbolt)**
 ******
-[**XI.GIT ......................................**](https://github.com/letronghieu4897/magento/wiki/GIT)
+[**XI.GIT**](https://github.com/letronghieu4897/magento/wiki/GIT)
 ******
-[**XII.Extension ......................................**](https://github.com/letronghieu4897/magento/wiki/Extension)
+[**XII.Extension**](https://github.com/letronghieu4897/magento/wiki/Extension)
 - **[1.GHN](https://github.com/letronghieu4897/magento/wiki/Extension#1-ghn)**
 - **[2.Momo](https://github.com/letronghieu4897/magento/wiki/Extension#2-momo)**
 ******
-[**XIII.MYSQL ......................................**](https://github.com/letronghieu4897/magento/wiki/MYSQL)
+[**XIII.MYSQL**](https://github.com/letronghieu4897/magento/wiki/MYSQL)
