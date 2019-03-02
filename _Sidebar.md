@@ -1,3 +1,4 @@
+******
 [**I.Linux CentOS**](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS)
 ******
 - **[1. Change user](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#1-change-user)**
@@ -14,8 +15,9 @@
 - **[12. Setup network manual](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#12-setup-network-manual)**
 - **[13.Setup Database MYSQL on Local](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#13-setup-database-mysql-on-local)**
 - **[14.PHP log](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#14-php-log)**
-
-[**II.System ......................................**](https://github.com/letronghieu4897/magento/wiki/System) 
+******
+[**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
+******
 - **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System#1-set-mode)**
 - **[2. Clear cache](https://github.com/letronghieu4897/magento/wiki/System#2-clear-cache)** 
 - **[3. Indexer](https://github.com/letronghieu4897/magento/wiki/System#3-indexer)**
