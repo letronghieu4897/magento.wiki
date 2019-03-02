@@ -1,6 +1,5 @@
 ******
 [**I.Linux CentOS**](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS)
-******
 - **[1. Change user](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#1-change-user)**
 - **[2. Multiple site](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#2-multiple-site)**
 - **[3. Command support](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#3-command-support)**
@@ -17,12 +16,11 @@
 - **[14.PHP log](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#14-php-log)**
 ******
 [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
-******
 - **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System#1-set-mode)**
 - **[2. Clear cache](https://github.com/letronghieu4897/magento/wiki/System#2-clear-cache)** 
 - **[3. Indexer](https://github.com/letronghieu4897/magento/wiki/System#3-indexer)**
 - **[4. Log](https://github.com/letronghieu4897/magento/wiki/System#4-log)**
-
+******
 [**III.Admin Site ......................................**](https://github.com/letronghieu4897/magento/wiki/Admin-Site) 
 - **[1. Create new menu](https://github.com/letronghieu4897/magento/wiki/Admin-Site#1-create-new-menu)**
 - **[2. Create Grid on admin](https://github.com/letronghieu4897/magento/wiki/Admin-Site#2-create-grid-on-admin)**
@@ -37,7 +35,7 @@
 - **[7. Extension CustomerLock](https://github.com/letronghieu4897/magento/wiki/Admin-Site#7-extension-customerlock)**
 - **[8. Allow PDF on WYSIWYG](https://github.com/letronghieu4897/magento/wiki/Admin-Site#8-allow-pdf-on-wysiwyg)**
 - **[9. Add categories](https://github.com/letronghieu4897/magento/wiki/Admin-Site#9-add-categories)**
-
+******
 [**IV.Front-end ......................................**](https://github.com/letronghieu4897/magento/wiki/Front-end) 
 - **[1. Override Order Confirmation Email](https://github.com/letronghieu4897/magento/wiki/Front-end#1override-order-confirmation-email)**
 - **[2. Override block, theme.........](https://github.com/letronghieu4897/magento/wiki/Front-end#2override-block-theme)**
@@ -52,7 +50,7 @@
 - **[11. Get image from Category Image](https://github.com/letronghieu4897/magento/wiki/Front-end#11get-image-from-category-image)**
 - **[12. Navigation attribute](https://github.com/letronghieu4897/magento/wiki/Front-end#12navigation-attribute)**
 - **[13. Add static block into phtml files](https://github.com/letronghieu4897/magento/wiki/Front-end#13add-static-block-into-phtml-files)**
-
+******
 [**V.Back-end ......................................**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
 - **[2. Cron Job](https://github.com/letronghieu4897/magento/wiki/Back-end#2cron-job)**
@@ -67,14 +65,14 @@
 - **[7. Get data request](https://github.com/letronghieu4897/magento/wiki/Back-end#7get-data-response-and-request)**
 - **[8. Session](https://github.com/letronghieu4897/magento/wiki/Back-end#8session)**
 - **[9. Payment Redirect to Third Party Page](https://github.com/letronghieu4897/magento/wiki/Back-end#9payment-redirect-to-third-party-page)**
-
+******
 [**VI.Windows ......................................**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
 - **[2. Setup Magento 1](https://github.com/letronghieu4897/magento/wiki/Window#2-setup-magento-1)**
-
+******
 [**VII.MAC ......................................**](https://github.com/letronghieu4897/magento/wiki/MAC)
 - **1. XAMPP**
-
+******
 **VIII.TRAIN ......................................**
 - [**1. KnockoutJS**](https://github.com/letronghieu4897/magento/wiki/KnockoutJS)
 - [**2. RequireJS**](https://github.com/letronghieu4897/magento/wiki/RequireJS)
@@ -84,7 +82,7 @@
 - [**4. XSS security : escapeHTML**](https://github.com/letronghieu4897/magento/wiki/XSS-security)
 	- **[1.What is XSS](https://github.com/letronghieu4897/magento/wiki/XSS-security#1-what-is-xss)**
 	- **[2.Escape](https://github.com/letronghieu4897/magento/wiki/XSS-security#2-escape)**
-
+******
 [**IX.PROJECTS ......................................**](https://github.com/letronghieu4897/magento/wiki/PROJECTS)
 - **[1.Bridgestone](https://github.com/letronghieu4897/magento/wiki/PROJECTS#1-bridgestone)**
 - **[2.Tfjelland](https://github.com/letronghieu4897/magento/wiki/PROJECTS#2-tfjelland)**
@@ -98,16 +96,15 @@
 - **[10.Figgjo](https://github.com/letronghieu4897/magento/wiki/PROJECTS#10-figgjo)**
 - **[11.Blekkskriveren](https://github.com/letronghieu4897/magento/wiki/PROJECTS#11-blekkskriveren)**
 - **[12.TRAINING](https://github.com/letronghieu4897/magento/wiki/PROJECTS#12-training)**
-
-
+******
 [**X.TOOLS ......................................**](https://github.com/letronghieu4897/magento/wiki/TOOLS)
 - **[1.Jenkins](https://github.com/letronghieu4897/magento/wiki/TOOLS#1-jenkins)**
 - **[2.ServerBolt](https://github.com/letronghieu4897/magento/wiki/TOOLS#2-serverbolt)**
-
+******
 [**XI.GIT ......................................**](https://github.com/letronghieu4897/magento/wiki/GIT)
-
+******
 [**XII.Extension ......................................**](https://github.com/letronghieu4897/magento/wiki/Extension)
 - **[1.GHN](https://github.com/letronghieu4897/magento/wiki/Extension#1-ghn)**
 - **[2.Momo](https://github.com/letronghieu4897/magento/wiki/Extension#2-momo)**
-
+******
 [**XIII.MYSQL ......................................**](https://github.com/letronghieu4897/magento/wiki/MYSQL)
