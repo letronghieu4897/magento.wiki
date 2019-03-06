@@ -65,6 +65,8 @@
 - **[7. Get data request](https://github.com/letronghieu4897/magento/wiki/Back-end#7get-data-response-and-request)**
 - **[8. Session](https://github.com/letronghieu4897/magento/wiki/Back-end#8session)**
 - **[9. Payment Redirect to Third Party Page](https://github.com/letronghieu4897/magento/wiki/Back-end#9payment-redirect-to-third-party-page)**
+- **[10. Upgrade Schema to insert new column into existing table](https://github.com/letronghieu4897/magento/wiki/Back-end#10upgrade-schema-to-insert-new-column-into-existing-table)**
+- **[11. Flow change status Order Magento 2](https://github.com/letronghieu4897/magento/wiki/Back-end#11flow-change-status-order-magento-2)**
 ******
 [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
