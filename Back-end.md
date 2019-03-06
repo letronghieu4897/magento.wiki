@@ -15,6 +15,7 @@
 - **[8. Session](#8session)**
 - **[9. Payment Redirect to Third Party Page](#9payment-redirect-to-third-party-page)**
 - **[10. Upgrade Schema to insert new column into existing table](#10upgrade-schema-to-insert-new-column-into-existing-table)**
+- **[11. Flow change status Order Magento 2](#11flow-change-status-order-magento-2)**
 
 ***
 ## 1.Install Database or Schema
@@ -646,9 +647,11 @@ class UpgradeSchema implements UpgradeSchemaInterface
         }
     } 
 } 
-
-
 ```
+
+## 11.Flow change status Order Magento 2
+### [Go Header](#back-end)
+![Flow Order status](https://i.stack.imgur.com/hTE3r.png)
 
 
 # Footer
