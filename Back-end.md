@@ -14,6 +14,7 @@
 - **[7. Get data response and request](#7get-data-response-and-request)**
 - **[8. Session](#8session)**
 - **[9. Payment Redirect to Third Party Page](#9payment-redirect-to-third-party-page)**
+- **[10. Upgrade Schema to insert new column into existing table](#10upgrade-schema-to-insert-new-column-into-existing-table)**
 
 ***
 ## 1.Install Database or Schema
@@ -611,6 +612,44 @@ define(
 );
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ```
+
+## 10.Upgrade Schema to insert new column into existing table
+### [Go Header](#back-end)
+```php
+Setup > UpgradeSchema
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+<?php
+namespace Netpower\Momo\Setup;
+
+use \Magento\Framework\Setup\UpgradeSchemaInterface;
+use \Magento\Framework\Setup\ModuleContextInterface;
+use \Magento\Framework\Setup\SchemaSetupInterface;
+
+use \Magento\Framework\DB\Ddl\Table;
+
+class UpgradeSchema implements UpgradeSchemaInterface
+{
+    public function upgrade(SchemaSetupInterface $setup, ModuleContextInterface $context)
+    {
+        if (version_compare($context->getVersion(), '<version_module> example 2.0.1>') < 0) {
+        $setup->startSetup();
+        $setup->getConnection()->addColumn(
+        $setup->getTable('<table_name>'),
+        '<column_name>',
+        [
+        'type' => Table::TYPE_INTEGER,
+        'length' => '20',
+        'unique' => true,
+        'comment' => 'pla pla pla'
+        ]);
+        $setup->endSetup();
+        }
+    } 
+} 
+
+
+```
+
 
 # Footer
 ### [Go Header](#back-end)
