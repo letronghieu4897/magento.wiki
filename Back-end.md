@@ -228,6 +228,19 @@ $ php bin/magento cron:run --group="default"
 //"default" is group declared in crontab.xml
 ```
 
+### **2.5** Change crontab.xml time schedule 
+```bash
+$ crontab -e  
+$ php bin/magento cache:flush 
+$ php bin/magento cron:run --group="default"
+```
+
+### **2.6** Check status CRON schedule
+```bash
+mysql> SELECT * FROM cron_schedule WHERE status = 'running';
+```
+
+
 ## 3.Collection 
 ### [Go Header](#back-end)
 ### **3.1** Create Collection
