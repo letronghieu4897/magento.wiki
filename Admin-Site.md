@@ -13,7 +13,8 @@
 - **[6.Add Extension](#6-add-extension)**
 - **[7.Extension CustomerLock](#7-extension-customerlock)**
 - **[8.Allow PDF on WYSIWYG](#8-allow-pdf-on-wysiwyg)**
-- **[9. Add categories](#9-add-categories)**
+- **[9.Add categories](#9-add-categories)**
+- **[10.Flow complete Order](#10-flow-complete-order)**
 
 ***
 
@@ -709,5 +710,18 @@ Status : new
 ]
 ```
 ### [4. Convert csv to json](https://www.csvjson.com/csv2json)
+
+## 10. Flow complete Order
+### [Go Header](#admin-site)
+```php
+1. After Place Order and Order status is Processing
+
+2. Go to Order detail > Ship > Submit Shipment 
+
+3. > Invoice : Submit Invoice 
+
+4. In Left Side choose Invoice > Credit Memo > Refund Offline/Refund
+```
+
 # Footer
 ### [Go Header](#admin-site)
