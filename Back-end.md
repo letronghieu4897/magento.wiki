@@ -16,6 +16,7 @@
 - **[9. Payment Redirect to Third Party Page](#9payment-redirect-to-third-party-page)**
 - **[10. Upgrade Schema to insert new column into existing table](#10upgrade-schema-to-insert-new-column-into-existing-table)**
 - **[11. Flow change status Order Magento 2](#11flow-change-status-order-magento-2)**
+- **[12. Create Constructor when Extend Class](#12create-constructor-when-extend-class)**
 
 ***
 ## 1.Install Database or Schema
@@ -666,6 +667,81 @@ class UpgradeSchema implements UpgradeSchemaInterface
 ### [Go Header](#back-end)
 ![Flow Order status](https://i.stack.imgur.com/hTE3r.png)
 
+## 12.Create Constructor when Extend Class
+### [Go Header](#back-end)
+```php
+PARENT CLASS 
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+public function __construct(
+        \Magento\Framework\Model\Context $context,
+        \Magento\Framework\Registry $registry,
+        \Magento\Framework\Api\ExtensionAttributesFactory $extensionFactory,
+        \Magento\Framework\Api\AttributeValueFactory $customAttributeFactory,
+        \Magento\Payment\Helper\Data $paymentData,
+        \Magento\Framework\App\Config\ScopeConfigInterface $scopeConfig,
+        \Magento\Payment\Model\Method\Logger $logger,
+        \Magento\Framework\Model\ResourceModel\AbstractResource $resource = null, // OPTIONAL
+        \Magento\Framework\Data\Collection\AbstractDb $resourceCollection = null, // OPTIONAL
+        array $data = [],	// OPTIONAL
+        DirectoryHelper $directory = null	// OPTIONAL
+    ) {
+        parent::__construct(
+            $context,
+            $registry,
+            $extensionFactory,
+            $customAttributeFactory,
+            $resource,
+            $resourceCollection,
+            $data
+        );
+        $this->_paymentData = $paymentData;
+        $this->_scopeConfig = $scopeConfig;
+        $this->logger = $logger;
+        $this->directory = $directory ?: ObjectManager::getInstance()->get(DirectoryHelper::class);
+        $this->initializeData($data);
+    }
+```
+
+```php
+EXTEND CLASS (Child)
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+public function __construct(
+        \Magento\Framework\Model\Context $context,
+        \Magento\Framework\Registry $registry,
+        \Magento\Framework\Api\ExtensionAttributesFactory $extensionFactory,
+        \Magento\Framework\Api\AttributeValueFactory $customAttributeFactory,
+        \Magento\Payment\Helper\Data $paymentData,
+        \Magento\Framework\App\Config\ScopeConfigInterface $scopeConfig,
+        \Magento\Payment\Model\Method\Logger $logger,
+        \Magento\Directory\Helper\Data $directory,
+        RefundOrder $refund,
+        Transport $transport,
+        MomoOrderFactory $momoOrderFactory,
+        Config $config,
+        \Magento\Framework\Model\ResourceModel\AbstractResource $resource = null, // OPTIONAL
+        \Magento\Framework\Data\Collection\AbstractDb $resourceCollection = null, // OPTIONAL
+        array $data = []	// OPTIONAL
+    ) {
+        parent::__construct(
+            $context,
+            $registry,
+            $extensionFactory,
+            $customAttributeFactory,
+            $paymentData,
+            $scopeConfig,
+            $logger,
+            $resource,
+            $resourceCollection,
+            $data,
+            $directory
+        );
+        $this->_refund = $refund;
+        $this->_transport = $transport;
+        $this->_momoOrderFactory = $momoOrderFactory;
+        $this->_config = $config;
+    }
+
+```
 
 # Footer
 ### [Go Header](#back-end)
