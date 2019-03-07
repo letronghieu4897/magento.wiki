@@ -70,6 +70,7 @@
 - **[11. Flow change status Order Magento 2](https://github.com/letronghieu4897/magento/wiki/Back-end#11flow-change-status-order-magento-2)**
 - **[12. Create Constructor when Extend Class](https://github.com/letronghieu4897/magento/wiki/Back-end#12create-constructor-when-extend-class)**
 - **[13. Show Refund in Invoice](https://github.com/letronghieu4897/magento/wiki/Back-end#13show-refund-in-invoice)**
+- **[14. Working with Order and Payment](https://github.com/letronghieu4897/magento/wiki/Back-end#14working-with-order-and-payment)**
 ******
 [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
