@@ -112,3 +112,4 @@
 [**XIII.MYSQL**](https://github.com/letronghieu4897/magento/wiki/MYSQL)
 ******
 [**XIV.ERRORS**](https://github.com/letronghieu4897/magento/wiki/ERRORS)
+- **[1.Constructor Error](https://github.com/letronghieu4897/magento/wiki/ERRORS#1-constructor-error)**
