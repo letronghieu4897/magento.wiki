@@ -18,6 +18,7 @@
 - **[11. Flow change status Order Magento 2](#11flow-change-status-order-magento-2)**
 - **[12. Create Constructor when Extend Class](#12create-constructor-when-extend-class)**
 - **[13. Show Refund in Invoice](#13show-refund-in-invoice)**
+- **[14. Working with Order and Payment](#14working-with-order-and-payment)**
 
 ***
 ## 1.Install Database or Schema
@@ -764,6 +765,59 @@ ADD BELOW CODE INTO CLASS PAYMENT
     protected $_canCaptureOnce              = false;
     protected $_canRefund                   = true;
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+```
+
+## 14.Working with Order and Payment
+### [Go Header](#back-end)
+
+### 1. Get Payment / Order 
+```php
+$payment = $order->getPayment();
+
+$order = $payment->get0rder();
+```
+
+### 2. Get order
+```php
+\Magento\Sales\Model\OrderFactory $orderFactory;
+
+$order = $orderFactory->create->load(<entity_id>);
+
+```
+
+### 3. Save transaction
+```php
+$payment = $order->getPayment();
+$payment->setTransactionId(<transaction Id>)
+		->setCurrencyCode($order->getBaseCurrencyCode())
+        ->registerCaptureNotification(<amount>);
+```
+
+### 4. Cancel Order
+```php
+$order->getPayment()->cancel();
+$order->addStatusHistoryComment(<MOMO Queue changes from pending to canceled>);
+$order->registerCancellation(<Cancel from MOMO with Error Code {$error}>);
+$order->save();	
+```
+
+### 5. Delete a record
+```php
+		$model = <modelFactory>->create();
+        $model->load(<id>);
+        $model->delete();
+```
+
+### 6. Save a record
+```php
+		$model = <modelFactory>->create();
+        $model->setData(<array>);
+        $model->save();
+```
+
+### 7. Update a random field record
+```php
+	$order->setState("processing");
 ```
 
 # Footer
