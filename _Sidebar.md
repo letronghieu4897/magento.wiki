@@ -1,11 +1,4 @@
 ******
-![Beginner](https://img.shields.io/badge/Magento-Beginner-brightgreen.svg)
-![Server](https://img.shields.io/badge/Magento-CetOS-red.svg)
-![System](https://img.shields.io/badge/Magento-System-brightgreen.svg)
-![Admin Site](https://img.shields.io/badge/Magento-Admin-red.svg)
-![Front-end](https://img.shields.io/badge/Magento-Frontend-brightgreen.svg)
-![Back-end](https://img.shields.io/badge/Magento-Backend-red.svg)
-
 [**I.Linux CentOS**](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS)
 - **[1. Change user](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#1-change-user)**
 - **[2. Multiple site](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#2-multiple-site)**
