@@ -110,3 +110,5 @@
 - **[2.Momo](https://github.com/letronghieu4897/magento/wiki/Extension#2-momo)**
 ******
 [**XIII.MYSQL**](https://github.com/letronghieu4897/magento/wiki/MYSQL)
+******
+[**XIV.ERRORS**](https://github.com/letronghieu4897/magento/wiki/ERRORS)
