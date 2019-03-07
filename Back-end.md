@@ -17,6 +17,7 @@
 - **[10. Upgrade Schema to insert new column into existing table](#10upgrade-schema-to-insert-new-column-into-existing-table)**
 - **[11. Flow change status Order Magento 2](#11flow-change-status-order-magento-2)**
 - **[12. Create Constructor when Extend Class](#12create-constructor-when-extend-class)**
+- **[13. Show Refund in Invoice](#13show-refund-in-invoice)**
 
 ***
 ## 1.Install Database or Schema
@@ -741,6 +742,28 @@ public function __construct(
         $this->_config = $config;
     }
 
+```
+
+## 13.Show Refund in Invoice
+### [Go Header](#back-end)
+```php
+WHEN ORDER SUCCESS, WE MUST SAVE TRANSACTION.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+$payment = $order->getPayment();
+			$payment->setTransactionId(<transactionId>)
+			            ->setCurrencyCode($order->getBaseCurrencyCode())
+                        ->registerCaptureNotification(<amount>);
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+```
+```php
+ADD BELOW CODE INTO CLASS PAYMENT
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+ 	protected $_canAuthorize                = false;
+    protected $_canCapture                  = false;
+    protected $_canCapturePartial           = false;
+    protected $_canCaptureOnce              = false;
+    protected $_canRefund                   = true;
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 ```
 
 # Footer
