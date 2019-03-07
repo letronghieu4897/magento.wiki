@@ -23,6 +23,16 @@
 <img src="https://image.flaticon.com/icons/svg/179/179359.svg" width="20" height="20" alt="7">
 <img src="https://image.flaticon.com/icons/svg/179/179360.svg" width="20" height="20" alt="8">
 <img src="https://image.flaticon.com/icons/svg/179/179361.svg" width="20" height="20" alt="9">
+- - - - - - -
+<img src="https://image.flaticon.com/icons/svg/188/188234.svg" width="20" height="20" alt="1">
+<img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="2">
+<img src="https://image.flaticon.com/icons/svg/188/188236.svg" width="20" height="20" alt="3">
+<img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="4">
+<img src="https://image.flaticon.com/icons/svg/188/188238.svg" width="20" height="20" alt="5">
+<img src="https://image.flaticon.com/icons/svg/188/188239.svg" width="20" height="20" alt="6">
+<img src="https://image.flaticon.com/icons/svg/188/188240.svg" width="20" height="20" alt="7">
+<img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="8">
+<img src="https://image.flaticon.com/icons/svg/188/188242.svg" width="20" height="20" alt="9">
 
 - ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg)
 
@@ -102,7 +112,7 @@
 
 ## <img src="http://www.statped.no/globalassets/laringsressurs/bilder/07-nettressurs/amajologo.jpg" width="60" height="20" alt="Bridgestone">[9. Amajo](http://www.amajo.no/)
 ### [Go Header](#projects)
-- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **AM2-7** : Implement Consignor](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=172&projectKey=AM2&modal=detail&selectedIssue=AM2-7) <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="inprogress"> **([Link extension](https://consignor.zendesk.com/hc/en-us/articles/360015114714-Setting-up-the-Magento-2-Consignor-plugin))**
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **AM2-7** : Implement Consignor](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=172&projectKey=AM2&modal=detail&selectedIssue=AM2-7) <img src="https://image.flaticon.com/icons/svg/188/188238.svg" width="20" height="20" alt="5"> <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="inprogress"> **([Link extension](https://consignor.zendesk.com/hc/en-us/articles/360015114714-Setting-up-the-Magento-2-Consignor-plugin))**
 
 ## <img src="https://www.figgjo.com/media/logoer/figgjologo-farge.png" width="40" height="40" alt="Bridgestone">[10. Figgjo](http://www.figgjo.no/)
 ### [Go Header](#projects)
@@ -123,9 +133,9 @@
 ## 12. TRAINING
 ### [Go Header](#projects)
 
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TRAIN18-59** : Implement Magento Shipping Extension - GHN](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-59)<img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="COMPLETE">
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TRAIN18-59** : Implement Magento Shipping Extension - GHN](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-59) <img src="https://pbs.twimg.com/profile_images/627176644860624896/pAXRLDS1_400x400.png" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="COMPLETE">
 
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TRAIN18-60** : Implement Payment extension - MOMO](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-60) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188239.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="INPROGRESS">
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TRAIN18-60** : Implement Payment extension - MOMO](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-60) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188239.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="1"> <img src="https://pngimage.net/wp-content/uploads/2018/06/on-progress-png-1.png" width="75" height="35" alt="INPROGRESS">
 
 # Footer
 ### [Go Header](#projects)
