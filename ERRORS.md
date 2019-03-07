@@ -1,8 +1,43 @@
 ![Error](https://i.redd.it/p03dr93urrox.png)
 # Errors
-## Go Footer 
+## [Go Footer](#footer)
 
+### **[1.Constructor Error](#1-constructor-error)**
 
+*******
+
+## 1. Constructor Error 
+### [Go Footer](#footer)
+```php
+1. 2 Type of Construct param is Required and Optional.
+
+2. Error when we add new custom param in extend class.
+
+3. If we put custom param above Optional type => Option type will be become Required => Cause errors.
+
+4. Fix it by the way put Optional params in the lastest constructor.
+```
+
+```php
+public function __construct(
+ \Magento\Quote\Model\Cart\CurrencyFactory $currencyFactory,  // required
+    JoinProcessorInterface $extensionAttributesJoinProcessor,    // required
+    \Magento\Framework\Model\Resource\AbstractResource $resource = null,       //optional
+    \Magento\Framework\Data\Collection\AbstractDb $resourceCollection = null,  //optional
+    array $data = [] //optional
+)
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+public function __construct(
+  \Magento\Quote\Model\Cart\CurrencyFactory $currencyFactory,  // required
+    JoinProcessorInterface $extensionAttributesJoinProcessor,    // required
+    \Magento\Framework\Model\Resource\AbstractResource $resource = null,       // required (even though it has a default value, because it is followed by parameters that don't have default values)
+    int $x, // required
+    \Magento\Framework\Data\Collection\AbstractDb $resourceCollection = null,  // optional (still optional because there are no required parameters following it)
+    array $data = [] // optional
+)
+```
 
 
 
