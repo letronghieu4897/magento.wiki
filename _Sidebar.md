@@ -67,6 +67,7 @@
 - **[9. Payment Redirect to Third Party Page](https://github.com/letronghieu4897/magento/wiki/Back-end#9payment-redirect-to-third-party-page)**
 - **[10. Upgrade Schema to insert new column into existing table](https://github.com/letronghieu4897/magento/wiki/Back-end#10upgrade-schema-to-insert-new-column-into-existing-table)**
 - **[11. Flow change status Order Magento 2](https://github.com/letronghieu4897/magento/wiki/Back-end#11flow-change-status-order-magento-2)**
+- **[12. Create Constructor when Extend Class](https://github.com/letronghieu4897/magento/wiki/Back-end#12create-constructor-when-extend-class)**
 ******
 [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
