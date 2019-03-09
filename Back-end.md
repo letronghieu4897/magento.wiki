@@ -105,6 +105,8 @@ class InstallSchema implements InstallSchemaInterface
 
 ## 2.Cron Job 
 ### [Go Header](#back-end)
+
+### [GO TO WEBSITE GET CRON TIME](https://crontab.guru/every-5-minutes)
 ```bash
 $ CRON JOB
 . _______________________________________________________________________
