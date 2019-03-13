@@ -19,6 +19,7 @@
 - **[12. Create Constructor when Extend Class](#12create-constructor-when-extend-class)**
 - **[13. Show Refund in Invoice](#13show-refund-in-invoice)**
 - **[14. Working with Order and Payment](#14working-with-order-and-payment)**
+- **[15. Travelling to find Controller XML](#15travelling-to-find-controller-xml)**
 
 ***
 ## 1.Install Database or Schema
@@ -820,6 +821,17 @@ $order->save();
 ### 7. Update a random field record
 ```php
 	$order->setState("processing");
+```
+
+# 15.Travelling to find Controller XML
+### [Go Header](#back-end)
+```php
+FLOW 
+
+1. Use template pathhint find Block
+2. In Block find Module
+3. In Module find Controller base on URL /frontname/controller/action 
+	- Special case : /frontname = /frontname/index/index
 ```
 
 # Footer
