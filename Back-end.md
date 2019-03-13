@@ -20,7 +20,7 @@
 - **[13. Show Refund in Invoice](#13show-refund-in-invoice)**
 - **[14. Working with Order and Payment](#14working-with-order-and-payment)**
 - **[15. Travelling to find Controller XML](#15travelling-to-find-controller-xml)**
-
+- **[16. Override files](#16override-files)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -823,16 +823,29 @@ $order->save();
 	$order->setState("processing");
 ```
 
-# 15.Travelling to find Controller XML
+## 15.Travelling to find Controller XML
 ### [Go Header](#back-end)
 ```php
 FLOW 
 
 1. Use template pathhint find Block
+
 2. In Block find Module
+
 3. In Module find Controller base on URL /frontname/controller/action 
 	- Special case : /frontname = /frontname/index/index
+
+	EXAMPLE caomoi.local/checkout/
+4. XML : checkout_index_index.xml
 ```
+
+## 16.Override files 
+### [Go Header](#back-end)
+
+### Using Plugin
+
+
+### Using Preference
 
 # Footer
 ### [Go Header](#back-end)
