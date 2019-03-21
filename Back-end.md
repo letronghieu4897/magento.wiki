@@ -21,6 +21,7 @@
 - **[14. Working with Order and Payment](#14working-with-order-and-payment)**
 - **[15. Travelling to find Controller XML](#15travelling-to-find-controller-xml)**
 - **[16. Plugin Preference to rewrite Block Model Controller Helper](#16plugin-preference-to-rewrite-block-model-controller-helper)**
+- **[17. PHP function](#17php-function)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -845,6 +846,17 @@ FLOW
 ### Using Plugin
 
 ### Using Preference
+
+## 17.PHP function
+### [Go Header](#back-end)
+```php
+1. declare(strict_types = 1) 
+=> Example function Float(1, '2') return Sum two params 
+=> When we use STRICT. inside function Float. 
+1 int -> 1.0 float
+'2' string -> 2.0 float 
+=> result is 3.0.
+```
 
 # Footer
 ### [Go Header](#back-end)
