@@ -15,7 +15,7 @@
 - **[12.Setup network manual](#12-setup-network-manual)**
 - **[13.Setup Database MYSQL on Local](#13-setup-database-mysql-on-local)**
 - **[14.Php log](#14-php-log)**
-
+- **[15.Searching word all files](#15-searching-word-all-files)**
 ***
 
 ## **1**. Change user 
@@ -604,8 +604,14 @@ CHANGE php_admin_value[error_log] = /var/log/nginx/error.log
 - - - - - - -  - - - - - - - - - - - - - - - - - - - - - - - - -
 ```
 
+## 15. Searching word all files
+### [Go Header](#linux-server)
+```php
+$ grep -rn "class = \"hello\-world\-test\""; 
+= 
+finding text : class = "hello-world-test"
 
-
+``` 
 
 # Footer
 ### [Go Header](#linux-server)
