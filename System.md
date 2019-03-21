@@ -58,5 +58,17 @@ $logger->info('Your text message');
 $logger->info($e->getMessage());
 ```
 
+```php
+
+$class = get_class($value);
+$type = gettype($value);
+$print = print_r($value);
+
+$logger->info($class);
+$logger->info($type);
+$logger->info($print);
+
+```
+
 # Footer
 ### [Go Header](#system)
