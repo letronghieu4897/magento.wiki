@@ -73,6 +73,10 @@
 - **[12. Create Constructor when Extend Class](https://github.com/letronghieu4897/magento/wiki/Back-end#12create-constructor-when-extend-class)**
 - **[13. Show Refund in Invoice](https://github.com/letronghieu4897/magento/wiki/Back-end#13show-refund-in-invoice)**
 - **[14. Working with Order and Payment](https://github.com/letronghieu4897/magento/wiki/Back-end#14working-with-order-and-payment)**
+- **[15. Travelling to find Controller XML](https://github.com/letronghieu4897/magento/wiki/Back-end#15travelling-to-find-controller-xml)**
+- **[16. Plugin Preference to rewrite Block Model Controller Helper](https://github.com/letronghieu4897/magento/wiki/Back-end#16plugin-preference-to-rewrite-block-model-controller-helper)**
+- **[17. PHP function](https://github.com/letronghieu4897/magento/wiki/Back-end#17php-function)**
+- **[18. Get data of Order use Qoute on JS](https://github.com/letronghieu4897/magento/wiki/Back-end#18get-data-of-order-use-qoute-on-js)**
 ******
 [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
