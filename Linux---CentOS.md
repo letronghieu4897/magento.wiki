@@ -16,6 +16,7 @@
 - **[13.Setup Database MYSQL on Local](#13-setup-database-mysql-on-local)**
 - **[14.Php log](#14-php-log)**
 - **[15.Searching word all files](#15-searching-word-all-files)**
+- **[16.Gulp error](#16-gulp-error)**
 ***
 
 ## **1**. Change user 
@@ -610,8 +611,14 @@ CHANGE php_admin_value[error_log] = /var/log/nginx/error.log
 $ grep -rn "class = \"hello\-world\-test\""; 
 = 
 finding text : class = "hello-world-test"
-
 ``` 
+
+## 16. Gulp error
+### [Go Header](#linux-server)
+```php
+$ npm install gulp 
+$ npm install node-ass
+```
 
 # Footer
 ### [Go Header](#linux-server)
