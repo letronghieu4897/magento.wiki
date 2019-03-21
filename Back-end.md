@@ -22,6 +22,7 @@
 - **[15. Travelling to find Controller XML](#15travelling-to-find-controller-xml)**
 - **[16. Plugin Preference to rewrite Block Model Controller Helper](#16plugin-preference-to-rewrite-block-model-controller-helper)**
 - **[17. PHP function](#17php-function)**
+- **[18. Get data of Order use Qoute on JS](#18get-data-of-order-use-qoute-on-js)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -856,6 +857,50 @@ FLOW
 1 int -> 1.0 float
 '2' string -> 2.0 float 
 => result is 3.0.
+```
+
+## 18.Get data of Order use Qoute on JS
+### [Go Header](#back-end)
+```php
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+view/frontend/web/js/view/payment/method-renderer.js  |
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+define(
+    [
+        'uiComponent',
+        'Magento_Checkout/js/model/payment/renderer-list',
+        'Magento_Checkout/js/model/quote',	<=========[[
+    ],
+    function (
+        Component,
+        rendererList,
+        quote, <=========[[
+    ) {
+
+        'use strict';
+        const min = 10000;
+        const max = 20000000;
+        var amount = quote.totals().grand_total;	<=========[[
+
+        if(amount == null) {
+
+        }
+
+        else if(amount < min || amount > max) {
+
+        } 
+        else {
+            rendererList.push(
+                {
+                    type: 'netpowermomo',
+                    component: 'Netpower_Momo/js/view/payment/method-renderer/netpowermomo'
+                }
+            );
+        }
+        
+        return Component.extend({});
+    }
+);
 ```
 
 # Footer
