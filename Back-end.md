@@ -23,6 +23,7 @@
 - **[16. Plugin Preference to rewrite Block Model Controller Helper](#16plugin-preference-to-rewrite-block-model-controller-helper)**
 - **[17. PHP function](#17php-function)**
 - **[18. Get data of Order use Qoute on JS](#18get-data-of-order-use-qoute-on-js)**
+- **[19. Di.xml dependency injection](#19dixml-dependency-injection)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -901,6 +902,14 @@ define(
         return Component.extend({});
     }
 );
+```
+
+## 19.Di.xml dependency injection
+### [Go Header](#back-end)
+```php
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+	<preference for="<path_Interface>" type="<path_Class>" />
+</config>
 ```
 
 # Footer
