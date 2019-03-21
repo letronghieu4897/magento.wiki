@@ -24,6 +24,7 @@
 - **[17. PHP function](#17php-function)**
 - **[18. Get data of Order use Qoute on JS](#18get-data-of-order-use-qoute-on-js)**
 - **[19. Di.xml dependency injection](#19dixml-dependency-injection)**
+- **[20. Add Payment information into admin order](#20add-payment-information-into-admin-order)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -910,6 +911,101 @@ define(
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
 	<preference for="<path_Interface>" type="<path_Class>" />
 </config>
+```
+
+## 20.Add Payment information into admin order 
+### [Go Header](#back-end)
+```php
+1. On payment model : add [ protected $_infoBlockType = \Netpower\Momo\Block\Payment\Info::class; ]
+
+2. Create Block file. 
+
+```
+
+```php
+
+<?php
+
+namespace Netpower\Momo\Block\Payment;
+
+use Netpower\Momo\Model\MomoOrderFactory;
+
+
+class Info extends \Magento\Payment\Block\Info 
+{
+    /**
+     * @var Netpower\Momo\Model\MomoOrderFactory
+     */
+    protected $_momoInfor;
+
+    public function __construct(
+        \Magento\Backend\Block\Template\Context $context, 
+        MomoOrderFactory $momoInfor,
+        array $data = []
+    )
+    {
+        parent::__construct($context, $data);
+        $this->_momoInfor = $momoInfor;
+    }
+
+     /**
+     * Prepare Momo-specific payment information
+     *
+     * @param \Magento\Framework\DataObject|array|null $transport
+     * @return \Magento\Framework\DataObject
+     */
+    protected function _prepareSpecificInformation($transport = null) <=========[[ Will render infor in admin order detail and checkout on storefront
+    {
+
+    	if (null !== $this->_paymentSpecificInformation) {
+            return $this->_paymentSpecificInformation;
+        }
+        $transport = parent::_prepareSpecificInformation($transport);
+
+        $data = [];
+
+        $payment = $this->getInfo();     <========[[ 
+
+        if($payment == null) {
+
+        } else {
+            $order = $payment->getOrder();	<===========[[
+
+            $grandTotal = $order->getData('grand_total');
+            $currency = $order->getData('store_currency_code');
+            $orderId = $order->getData('entity_id');
+
+            $orderMoMos = $this->_momoInfor->create()->getCollection()->getData();
+
+            $orderMomoss = [];
+            foreach($orderMoMos as $orderMoMo) {
+                if($orderMoMo['order_id'] == $orderId) {
+                    $orderMomoss = $orderMoMo; 
+                    break;
+                }
+            }
+  
+            $momoId = $payType = $tranId = null;
+
+            if($orderMomoss == []) {
+
+            } else {
+                $momoId = $orderMomoss['momo_id']; // $momoId = $requestId = $orderId
+                $payType = $orderMomoss['pay_type'];
+                $tranId = $orderMomoss['transaction_id'];
+
+                $data[(string)__('Total')] =  (int)$grandTotal . ' ' .$currency;
+                $data[(string)__('Request Momo Id')] = $momoId;
+                $data[(string)__('Transaction Id')] = $tranId;
+                $data[(string)__('Pay type')] =  $payType . ' ' .'<p> pla pla </p>' ;
+                $data[(string)__('Order Momo Id')] = $momoId;
+            }
+        }
+        $transport =  $transport->setData(array_merge($data, $transport->getData()));
+       
+        return $transport;
+    }
+}
 ```
 
 # Footer
