@@ -11,6 +11,11 @@
 
 ## **[2. ServerBolt](https://admin.servebolt.com/bolt/12036)**
 
-## **[3. SCP]()**
+## **[3. SCP](http://www.hypexr.org/linux_scp_help.php)**
+
+### 1. Copy file From Remote to Local
+```php
+$ scp <user_server>@<host_server>:<file> <path_in_local>
+```
 
 ### [Go Header](#tools)
