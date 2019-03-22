@@ -24,6 +24,8 @@
 - **[12. Setup network manual](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#12-setup-network-manual)**
 - **[13.Setup Database MYSQL on Local](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#13-setup-database-mysql-on-local)**
 - **[14.PHP log](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#14-php-log)**
+- **[15.Searching word all files](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#15-searching-word-all-files)**
+- **[16.Gulp error](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#16-gulp-error)**
 ******
 [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 - **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System#1-set-mode)**
@@ -81,6 +83,12 @@
 - **[12. Create Constructor when Extend Class](https://github.com/letronghieu4897/magento/wiki/Back-end#12create-constructor-when-extend-class)**
 - **[13. Show Refund in Invoice](https://github.com/letronghieu4897/magento/wiki/Back-end#13show-refund-in-invoice)**
 - **[14. Working with Order and Payment](https://github.com/letronghieu4897/magento/wiki/Back-end#14working-with-order-and-payment)**
+- **[15. Travelling to find Controller XML](https://github.com/letronghieu4897/magento/wiki/Back-end#15travelling-to-find-controller-xml)**
+- **[16. Plugin Preference to rewrite Block Model Controller Helper](https://github.com/letronghieu4897/magento/wiki/Back-end#16plugin-preference-to-rewrite-block-model-controller-helper)**
+- **[17. PHP function](https://github.com/letronghieu4897/magento/wiki/Back-end#17php-function)**
+- **[18. Get data of Order use Qoute on JS](https://github.com/letronghieu4897/magento/wiki/Back-end#18get-data-of-order-use-qoute-on-js)**
+- **[19. Di.xml dependency injection](https://github.com/letronghieu4897/magento/wiki/Back-end#19dixml-dependency-injection)**
+- **[20. Add Payment information into admin order](https://github.com/letronghieu4897/magento/wiki/Back-end#20add-payment-information-into-admin-order)**
 ******
 [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
@@ -116,6 +124,7 @@
 [**X.TOOLS**](https://github.com/letronghieu4897/magento/wiki/TOOLS)
 - **[1.Jenkins](https://github.com/letronghieu4897/magento/wiki/TOOLS#1-jenkins)**
 - **[2.ServerBolt](https://github.com/letronghieu4897/magento/wiki/TOOLS#2-serverbolt)**
+- **[3.SCP](https://github.com/letronghieu4897/magento/wiki/TOOLS#3-scp)**
 ******
 [**XI.GIT**](https://github.com/letronghieu4897/magento/wiki/GIT)
 ******
