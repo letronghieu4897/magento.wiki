@@ -761,6 +761,24 @@ $payment = $order->getPayment();
 			$payment->setTransactionId(<transactionId>)
 			            ->setCurrencyCode($order->getBaseCurrencyCode())
                         ->registerCaptureNotification(<amount>);
+
+
+
+
+OR OR OR OR OR SURE WAY
+
+$orderIncrementId = $this->_checkoutSession->getLastRealOrderId();
+                    $order = $this->_orderFactory->create();
+                    $order->loadByIncrementId($orderIncrementId);
+                    $payment = $order->getPayment();
+                    $payment->setTransactionId($dataResponse['out_trade_no'])
+                                ->setCurrencyCode($order->getBaseCurrencyCode())
+                                ->registerCaptureNotification($dataResponse['total_fee']);
+                    if (!empty($dataResponse)) {
+                        $payment->setAdditionalData(serialize($dataResponse));
+                    }
+                    $payment->save();
+                    $order->save();
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 ```
 ```php
