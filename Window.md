@@ -126,7 +126,7 @@ local.xml
 
 ```
 ```php
-env.php 
+env.php  // MAGENTO 2
 ====================================================
 <?php
 return [
