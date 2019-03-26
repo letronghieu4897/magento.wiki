@@ -29,7 +29,7 @@ Change in : xampp > apache > conf > httpd.conf : chang port to 88
 ```php
 1. Create local.xml 
 
-2. Create env.php
+2. Create env.php // Magento 2
 
 3. Config XAMPP [1]
 ```
