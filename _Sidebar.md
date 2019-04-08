@@ -110,6 +110,7 @@
 - **[10.Figgjo](https://github.com/letronghieu4897/magento/wiki/PROJECTS#10-figgjo)**
 - **[11.Blekkskriveren](https://github.com/letronghieu4897/magento/wiki/PROJECTS#11-blekkskriveren)**
 - **[12.TRAINING](https://github.com/letronghieu4897/magento/wiki/PROJECTS#12-training)**
+- **[13.Toto](https://github.com/letronghieu4897/magento/wiki/PROJECTS#13-toto)** 
 ******
 [**X.TOOLS**](https://github.com/letronghieu4897/magento/wiki/TOOLS)
 - **[1.Jenkins](https://github.com/letronghieu4897/magento/wiki/TOOLS#1-jenkins)**
