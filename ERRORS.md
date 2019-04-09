@@ -4,6 +4,8 @@
 
 ### **[1.Constructor Error](#1-constructor-error)**
 ### **[2.Update Patch SUPEE Error](#2-Update-patch-supee-error)**
+### **[3.Fail CSS,JS in Wordspress TOTO](#3-fail-cssjs-in-wordspress-toto)**
+### **[4.Error Redirect TOTO](#4-error-redirect-toto)**
 *******
 
 ## 1. Constructor Error 
@@ -45,6 +47,20 @@ public function __construct(
 1. Check files fail <Show on log>
 
 2. Comment code fail in file patch <file.sh>
+```
+
+## 3. Fail CSS,JS in Wordspress TOTO
+### [Go Footer](#footer)
+```php
+Theme > Performance > disable > merge css | merge js
+```
+
+## 4. Error Redirect TOTO
+### [Go Footer](#footer)
+```php
+1. Clear cache Magento
+
+2. Disable amasty
 ```
 
 
