@@ -111,6 +111,8 @@
 - **[11.Blekkskriveren](https://github.com/letronghieu4897/magento/wiki/PROJECTS#11-blekkskriveren)**
 - **[12.TRAINING](https://github.com/letronghieu4897/magento/wiki/PROJECTS#12-training)**
 - **[13.Toto](https://github.com/letronghieu4897/magento/wiki/PROJECTS#13-toto)** 
+- **[14.Oliviers & CO](https://github.com/letronghieu4897/magento/wiki/PROJECTS#14-oliviers-co)**
+- **[15.Hustec](https://github.com/letronghieu4897/magento/wiki/PROJECTS#15-hustec)**
 ******
 [**X.TOOLS**](https://github.com/letronghieu4897/magento/wiki/TOOLS)
 - **[1.Jenkins](https://github.com/letronghieu4897/magento/wiki/TOOLS#1-jenkins)**
