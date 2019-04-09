@@ -3,7 +3,7 @@
 ## [Go Footer](#footer)
 
 ### **[1.Constructor Error](#1-constructor-error)**
-
+### **[2.Update Patch SUPEE Error](#2-Update-patch-supee-error)**
 *******
 
 ## 1. Constructor Error 
@@ -39,7 +39,13 @@ public function __construct(
 )
 ```
 
+## 2. Update Patch SUPEE Error
+### [Go Footer](#footer)
+```php
+1. Check files fail <Show on log>
 
+2. Comment code fail in file patch <file.sh>
+```
 
 
 # Footer 
