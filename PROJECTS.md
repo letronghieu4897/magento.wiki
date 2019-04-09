@@ -14,6 +14,7 @@
 - **[11.Blekkskriveren](#11-blekkskriveren)**
 - **[12.TRAINING](#12-training)**
 - **[13.Toto](#13-toto)** 
+- **[14.Oliviers & CO](#14-oliviers-co)**
 
 
 <img src="https://image.flaticon.com/icons/svg/179/179349.svg" width="20" height="20" alt="1">
@@ -113,6 +114,7 @@
 ## <img src="https://pbs.twimg.com/profile_images/373920899/Presentasjon1m.jpg" width="60" height="auto" alt="Bridgestone">[8. Helseklubben](http://www.helseklubben.no/)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-251** : Helseklubben - Install SUPEE-10975](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-251) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-278** : Helseklubben - Update Patch SUPPEE-11086](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-278) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 
 ## <img src="http://www.statped.no/globalassets/laringsressurs/bilder/07-nettressurs/amajologo.jpg" width="60" height="auto" alt="Bridgestone">[9. Amajo](http://www.amajo.no/)
 ### [Go Header](#projects)
@@ -150,5 +152,11 @@
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. **EBS-110** : TOTO - Benefits - Hospitality](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=91&projectKey=SLSWD&modal=detail&selectedIssue=EBS-110) <img src="https://image.flaticon.com/icons/svg/188/188240.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [4. **EBS-109** : TOTO - Benefits - Sustainability](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=91&projectKey=SLSWD&modal=detail&selectedIssue=EBS-109) <img src="https://image.flaticon.com/icons/svg/188/188236.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 - ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [5. **EBS-104** : TOTO - New washlet enhancement](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=185&projectKey=EBS&modal=detail&selectedIssue=EBS-104) <img src="https://image.flaticon.com/icons/svg/188/188240.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-290** : TOTO - Update PATCH SUPPEE - 11086](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-290) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> 
+
+## <img src="https://www.olivers.no/skin/frontend/rwd/oliversresponsive/images/logo.gif" width="40" height="auto" alt="Bridgestone">[14. Oliviers CO](https://www.olivers.no/)
+### [Go Header](#projects)
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-288** : Oliviers & CO - Update PATCH SUPPEE - 11086](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-288) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1">
+
 # Footer
 ### [Go Header](#projects)
