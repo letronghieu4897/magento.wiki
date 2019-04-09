@@ -15,7 +15,7 @@
 - **[12.TRAINING](#12-training)**
 - **[13.Toto](#13-toto)** 
 - **[14.Oliviers & CO](#14-oliviers-co)**
-
+- **[15.Hustec](#15-hustec)**
 
 <img src="https://image.flaticon.com/icons/svg/179/179349.svg" width="20" height="20" alt="1">
 <img src="https://image.flaticon.com/icons/svg/179/179350.svg" width="20" height="20" alt="2">
@@ -157,6 +157,10 @@
 ## <img src="https://www.olivers.no/skin/frontend/rwd/oliversresponsive/images/logo.gif" width="40" height="auto" alt="Bridgestone">[14. Oliviers CO](https://www.olivers.no/)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-288** : Oliviers & CO - Update PATCH SUPPEE - 11086](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-288) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1">
+
+## [15. Hustec](https://www.blf.no)
+### [Go Header](#projects)
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-289** : Hustec AS - Update PATCH SUPPEE - 11086](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-289) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1">
 
 # Footer
 ### [Go Header](#projects)
