@@ -16,6 +16,7 @@
 - **[13.Toto](#13-toto)** 
 - **[14.Oliviers & CO](#14-oliviers-co)**
 - **[15.Hustec](#15-hustec)**
+- **[16.Stavanger Installasjon](#16-stavanger-installasjon)**
 
 <img src="https://image.flaticon.com/icons/svg/179/179349.svg" width="20" height="20" alt="1">
 <img src="https://image.flaticon.com/icons/svg/179/179350.svg" width="20" height="20" alt="2">
@@ -162,6 +163,10 @@
 ## [15. Hustec](https://www.tilhus.no)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-289** : Hustec AS - Update PATCH SUPPEE - 11086](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-289) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1">
+
+## [16. Stavanger Installasjon](https://www.si.no/)
+### [Go Header](#projects)
+- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **SLSWD-1001** : Add GDPR message to website www.si.no](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=91&projectKey=SLSWD&modal=detail&selectedIssue=SLSWD-1001)<img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="COMPLETE">
 
 # Footer
 ### [Go Header](#projects)
