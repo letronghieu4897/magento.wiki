@@ -1,5 +1,15 @@
 ![KnockoutJS](http://www.bvoke.com/wp-content/uploads/2015/08/knockoutjs.jpg)
+# Header
+### [Go Footer](#footer)
+## [1. Tree](#1tree)
+## [2. General Concepts](#2general-concepts)
+## [3. Knockout syntax](#3knockout-syntax)
+
+*****
+
 # 1.Tree
+### [Go Footer](#footer)
+
 ```txt
 KnockoutJS In Magento 2___________________________________________________________
 ├── General Concepts
@@ -27,6 +37,9 @@ KnockoutJS In Magento 2_________________________________________________________
 ._____________________________________________________________________________________
 ```
 # 2.General Concepts
+### [Go Footer](#footer)
+
+
 ## Aliases
 * In KnockoutJS use **[data-bind="<binding_name>: <value>"]**
 * In Magento 2 use can use alias* 
@@ -391,6 +404,12 @@ Magento custom knockout binding for displaying a tooltip.
 <div data-tooltip-trigger="trigger"/>
 ```
 
+## 3.Knockout syntax
+### [Go Footer](#footer)
+
+
+# Footer 
+## [Go Header](#header)
 
 
 
