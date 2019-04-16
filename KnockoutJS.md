@@ -517,6 +517,15 @@ function viewModel() {
     }
 }
 ko.applyBindings(new viewModel());
+```
+### TWO WAY TO USE DATA-BINDS
+```html
+
+<span data-bind="text: status"><span> 
+
+= 
+
+<span> <!--ko text: status --><!--/ko--> <span>
 
 ```
 # Footer 
