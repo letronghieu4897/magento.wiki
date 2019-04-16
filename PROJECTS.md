@@ -159,6 +159,9 @@
 ## <img src="https://www.olivers.no/skin/frontend/rwd/oliversresponsive/images/logo.gif" width="40" height="auto" alt="Bridgestone">[14. Oliviers CO](https://www.olivers.no/)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-288** : Oliviers & CO - Update PATCH SUPPEE - 11086](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-288) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1">
+```php
+https://admin.servebolt.com/bolt/12479/site/5230
+```
 
 ## [15. Hustec](https://www.tilhus.no)
 ### [Go Header](#projects)
