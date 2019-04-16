@@ -406,8 +406,119 @@ Magento custom knockout binding for displaying a tooltip.
 
 ## 3.Knockout syntax
 ### [Go Footer](#footer)
+```javascript
+function myViewModel() {
+	self = this;
 
+		// ===========> ko.observable('') : LIST VALUE OF firstname, Announce if  firstname has anything change
+	self.firstname = ko.observable('');
+	self.lastname = ko.observable('');
+	self.increment = ko.observable(1);
+	
+		// ===========> self.firstname() : READ DATA FROM self.firstname
+		// ===========> self.lastname() : READ DATA FROM self.lastname 
+	self.fullname = ko.computed(function(){ self.firstname() + ' ' + self.lastname()} , self); 
+		
+		// ===========> To working with list, collection, array... we use ko.observableArray
+	self.array = ko.observableArray([{name: 'Hieu', age: '22'}])
+		
+		// Function incre value of increment by one.
+	Increment = function() {
+		self.increment((self.increment() + 1))
+	}	
+}
+ko.applyBindings(new myViewModel());
+```
 
+### TEST HTML
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script type='text/javascript' src='knockout/knockout-3.5.0.js'></script>
+</head>
+<body>
+    <div class="cart-items" >
+			// ===========> data-bind mouseover call function addClass 
+        <div id="cart-item-firt" class="cart-item" data-bind="event: {mouseover: addClass, mouseout:removeClass}, class:classAppend " >
+            <p>HELLO</p>
+            <button class="cart-item-button" data-bind="click: clickAppend, class:clickAppendClass, ">CLICK</button>
+        </div>
+        <div class="cart-item" data-bind="event: {mouseover: addClassTwo, mouseout:removeClassTwo}, class:classAppend" >
+            <p>HELLO</p>
+            <button class="cart-item-button" data-bind="click: clickAppend,  class:clickAppendClass">CLICK</button>
+        </div>
+        <div id="cart-item-second" class="cart-item" data-bind="click: disable, visible: visible">
+        </div>
+    </div>
+    <table class="table-test" data-bind='foreach: arrayTest'>
+        <tr class="row-test">
+            <th class="value-test" data-bind="text: firstname"></th>
+            <th class="value-test" data-bind="text: lastname"></th>
+            <th class="value-test">
+                <button class="edit-button" >EDIT</button>
+                <button class="delete-button" data-bind="click: removeArray">DELETE</button>
+                <button class="add-button" data-bind="click: addArray">ADD</button>
+            </th>
+        </tr>
+    </table>
+    <script type='text/javascript' src='js/action.js'></script>
+</body>
+</html>
+```
+### TEST KNOCKOUT JS
+```javascript
+function viewModel() {
+    self = this;
+    self.classAppend = ko.observable(''),
+    self.indexBlock = ko.observable(0),
+    self.classAppendBlockTwo = ko.observable(''),
+    self.clickAppendClass = ko.observable(''),
+    self.clickAppendIndex = ko.observable(1),
+    self.visible = ko.observable(true)
+    self.arrayTest = ko.observableArray([{
+        firstname: 'Hieu', lastname: 'Le'
+    }])
+    addClass = function(){
+        self.classAppend('yellow-background fontsize-hover')
+    },
+    addClassTwo = function(){
+        self.classAppendBlockTwo('yellow-background fontsize-hover')
+    },
+    removeClass = function(){
+        self.classAppend('')
+    },
+    removeClassTwo = function() {
+        self.classAppendBlockTwo('')
+    }
+    clickAppend = function() {
+        if(self.clickAppendIndex() == 1) {
+            self.clickAppendClass('button-after-click')
+            self.clickAppendIndex(0)
+        }
+        else {
+            self.clickAppendClass('')
+            self.clickAppendIndex(1)
+        }
+    }
+    disable = function() {
+        self.visible(false)
+    }
+    addArray = function() {
+        self.arrayTest.push({firstname: 'Hieu', lastname:'Le'})
+    }
+    removeArray = function() {
+        self.arrayTest.pop();
+    }
+}
+ko.applyBindings(new viewModel());
+
+```
 # Footer 
 ## [Go Header](#header)
 
