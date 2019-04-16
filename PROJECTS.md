@@ -116,6 +116,12 @@
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-251** : Helseklubben - Install SUPEE-10975](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-251) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-278** : Helseklubben - Update Patch SUPPEE-11086](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-278) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="1">
+### Server Helseklubben Information 
+```php
+Deploy 	: 	SSH
+
+Source  : 	https://bitbucket.org/netpowerweb/magento_ce/src/Magento_CE_1_9_Salgvest/
+```
 
 ## <img src="http://www.statped.no/globalassets/laringsressurs/bilder/07-nettressurs/amajologo.jpg" width="60" height="auto" alt="Bridgestone">[9. Amajo](http://www.amajo.no/)
 ### [Go Header](#projects)
@@ -159,8 +165,14 @@
 ## <img src="https://www.olivers.no/skin/frontend/rwd/oliversresponsive/images/logo.gif" width="40" height="auto" alt="Bridgestone">[14. Oliviers CO](https://www.olivers.no/)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **MWSP-288** : Oliviers & CO - Update PATCH SUPPEE - 11086](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-288) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://ya-webdesign.com/images/proof-stamp-png.png" width="75" height="35" alt="COMPLETE">
+
+### Server Information Oliviers & CO
 ```php
-https://admin.servebolt.com/bolt/12479/site/5230
+
+Deploy : 	https://admin.servebolt.com/bolt/12479/site/5230
+
+Source : 	https://bitbucket.org/netpowerweb/custom_magento_oliviers/src/master/
+
 ```
 
 ## [15. Hustec](https://www.tilhus.no)
