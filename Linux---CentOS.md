@@ -618,7 +618,7 @@ finding text : class = "hello-world-test"
 ### [Go Header](#linux-server)
 ```php
 $ npm install gulp 
-$ npm install node-ass
+$ npm install node-sass
 ```
 
 # 17. Deploy Production
