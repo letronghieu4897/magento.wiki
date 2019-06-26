@@ -23,6 +23,7 @@
 - **[2. Clear cache](https://github.com/letronghieu4897/magento/wiki/System#2-clear-cache)** 
 - **[3. Indexer](https://github.com/letronghieu4897/magento/wiki/System#3-indexer)**
 - **[4. Log](https://github.com/letronghieu4897/magento/wiki/System#4-log)**
+- **[5. Migrate M1 to M2](https://github.com/letronghieu4897/magento/wiki/System#5-migrate-m1-to-m2)**
 ******
 [**III.Admin Site**](https://github.com/letronghieu4897/magento/wiki/Admin-Site) 
 - **[1. Create new menu](https://github.com/letronghieu4897/magento/wiki/Admin-Site#1-create-new-menu)**
