@@ -72,7 +72,24 @@ $logger->info($print);
 ```
 ## 5. Migrate M1 to M2
 ### [Go Header](#system)
-```
+```php
+1. Install Migrate tool of Magento
+
+2. Check version of Magento 1. Choose exactly version folder on vender/magento/data-migration-tool/etc/opensource-to-opensource/
+
+3. cp folder found above to your extension /etc : Example Netpower/Base/etc
+
+4. cp settings.xml, class-map.xml to folder in STEP 3
+
+5. Edit file config.xml on above folder
+
+6. Add information error to map.xml to fix
+
+7. Delete field with error FK
+
+8. Change name class in class-map.xml to fix class name error
+
+9. Run
 
 ```
 
