@@ -5,7 +5,8 @@
 - **[1.Set mode](#1-set-mode)**
 - **[2.Clear cache](#2-clear-cache)**
 - **[3.Indexer](#3-indexer)**
-
+- **[4.Log](#4-log)**
+- **[5.Migrate M1 to M2](#5-migrate-m1-to-m2)** 
 ***
 
 ## 1. Set mode 
@@ -69,6 +70,12 @@ $logger->info($type);
 $logger->info($print);
 
 ```
+## 5. Migrate M1 to M2
+### [Go Header](#system)
+```
+
+```
+
 
 # Footer
 ### [Go Header](#system)
