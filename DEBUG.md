@@ -1,13 +1,29 @@
-![DEBUG](https://cdn.lynda.com/course/592511/592511-636337370114249042-16x9.jpg)
+![DEBUG](https://ak0.picdn.net/shutterstock/videos/23914660/thumb/12.jpg)
 # DEBUG
 ### [Go Footer](#footer)
-- **[1. Collection](#1collection)**
-
+### **[1. Collection dump sql select](#1collection-dump-sql-select)**
+### **[2. Collection filter value on column](#2collection-filter-value-on-column)**
 ***
 
-## **1**.Collection
+## **1**.Collection dump sql select
 ### [Go Header](#debug)
+```php
+1. Use for CollectionFactory value. 
 
+EXAMPLE : collectionFactory $collection;
+
+2. var_dump($collection->getSelect()->__toString()); // dump sql select collection on database. 
+
+3. Copy sql dumped above to run query.
+
+```
+## **2**.Collection filter value on column
+### [Go Header](#debug)
+```php
+1. Filter value of collection.
+
+2. $collection->addFieldToFilter('column','value');
+```
 
 # Footer
 ### [Go Header](#debug)
