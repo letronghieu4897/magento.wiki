@@ -56,7 +56,7 @@
 - **[12. Navigation attribute](https://github.com/letronghieu4897/magento/wiki/Front-end#12navigation-attribute)**
 - **[13. Add static block into phtml files](https://github.com/letronghieu4897/magento/wiki/Front-end#13add-static-block-into-phtml-files)**
 - **[14. Preference in di.xml](https://github.com/letronghieu4897/magento/wiki/Front-end#14preference-in-dixml)**
-
+- **[15. Virtual Type](https://github.com/letronghieu4897/magento/wiki/Front-end#15virtual-type)**
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
