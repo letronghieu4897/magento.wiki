@@ -14,7 +14,8 @@
 - **[11. Get image from Category Image](#11get-image-from-category-image)**
 - **[12. Navigation Attribute](#12navigation-attribute)**
 - **[13. Add static block into phtml files](#13add-static-block-into-phtml-files)**
-- **[14. preference in di.xml](#14preference-in-dixml)**
+- **[14. Preference in di.xml](#14preference-in-dixml)**
+- **[15. Virtual Type](#15virtual-type)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -681,7 +682,8 @@ page/html/google_code.phtml
 </block>
 ```
 
-## 14.preference in di.xml
+## 14.Preference in di.xml
+### [Go Header](#front-end)
 ```xml
 <config>
     <preference for = 'Magento\...\UrlInterface' 
@@ -691,5 +693,21 @@ page/html/google_code.phtml
 # When having request to Magento\...\UrlInterface it will be inject into Magento\...\Url
 // DEPENDENCE INJECTION
 ```
+
+## 15.Virtual Type
+### [Go Header](#front-end)
+```xml
+<virtualType name="Netpower\...\className">
+    <argument name="valu" type="object">Netpower\...\TEST</argument>
+</virtualType>
+
+--- Block Netpower\...\TEST having mission is pass data into valu. [1]
+
+--- In block Netpower\...\className can get value of argument by : getValu(); [2]
+
+[2] get data from [1]. We can call class Netpower\...\className and use valu as real Block class.
+
+```
+
 # Footer
 ### [Go Header](#front-end)
