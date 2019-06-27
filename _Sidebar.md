@@ -133,3 +133,5 @@
 - **[1.Constructor Error](https://github.com/letronghieu4897/magento/wiki/ERRORS#1-constructor-error)**
 ******
 [**XV.DEBUG**](https://github.com/letronghieu4897/magento/wiki/DEBUG)
+- **[1.Collection dump sql select](https://github.com/letronghieu4897/magento/wiki/DEBUG#1collection-dump-sql-select)**
+
