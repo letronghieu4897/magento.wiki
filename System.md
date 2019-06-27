@@ -70,7 +70,8 @@ $logger->info($type);
 $logger->info($print);
 
 ```
-## 5. Migrate M1 to M2
+## 5. Migrate M1 to M2 
+LINK WIKI : https://netpower.atlassian.net/wiki/spaces/M2/pages/109608961/Migrations
 ### [Go Header](#system)
 ```php
 1. Install Migrate tool of Magento
