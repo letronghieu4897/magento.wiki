@@ -137,3 +137,4 @@
 [**XV.DEBUG**](https://github.com/letronghieu4897/magento/wiki/DEBUG)
 - **[1.Collection dump sql select](https://github.com/letronghieu4897/magento/wiki/DEBUG#1collection-dump-sql-select)**
 - **[2.Collection filter value on column](https://github.com/letronghieu4897/magento/wiki/DEBUG#2collection-filter-value-on-column)**
+- **[3.Add Extension Netpower Base to show block/container on Inspect](https://github.com/letronghieu4897/magento/wiki/DEBUG#3add-extension-netpower-base)**
