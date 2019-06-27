@@ -14,6 +14,7 @@
 - **[11. Get image from Category Image](#11get-image-from-category-image)**
 - **[12. Navigation Attribute](#12navigation-attribute)**
 - **[13. Add static block into phtml files](#13add-static-block-into-phtml-files)**
+- **[14. preference in di.xml](#14preference-in-dixml)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -665,6 +666,17 @@ page/html/google_code.phtml
 		<argument name="block-id" xsi:type = string>[id-block]</argument>
 	</arguments>
 </block>
+```
+
+## 14.preference in di.xml
+```xml
+<config>
+    <preference for = 'Magento\...\UrlInterface' 
+                type = 'Magento\...\Url' />
+</config>
+
+# When having request to Magento\...\UrlInterface it will be inject into Magento\...\Url
+// DEPENDENCE INJECTION
 ```
 # Footer
 ### [Go Header](#front-end)
