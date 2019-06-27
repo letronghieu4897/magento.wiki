@@ -640,6 +640,12 @@ define(
 ## 10.Upgrade Schema to insert new column into existing table
 ### [Go Header](#back-end)
 ```php
+1. Check version module  (/etc/module.xml)
+
+2. Go to database -> table setup-module -> delete old version
+```
+
+```php
 Setup > UpgradeSchema
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 <?php
