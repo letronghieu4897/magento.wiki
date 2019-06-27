@@ -389,6 +389,19 @@ CODE LOOK LIKE THIS :
 1. Inspect to check container or block base on command 
 ```
 
+### getChildBlock 
+```xml
+<referenceBlock name="parent">
+    <Block name="children" class="..." template="..." />
+</referenceBlock>
+
+In block "parent" we can call child block by 
+
+$block->getChildHtml('children'); 
+   or
+$block->getChildBlock('children');
+```
+
 ## 8.Banner and Slider
 ### [Go Header](#front-end)
 ```txt
