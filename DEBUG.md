@@ -3,6 +3,7 @@
 ### [Go Footer](#footer)
 ### **[1. Collection dump sql select](#1collection-dump-sql-select)**
 ### **[2. Collection filter value on column](#2collection-filter-value-on-column)**
+### **[3. Add extension Netpower Base to show block/container on inspect](#3add-extension-netpower-base)**
 ***
 
 ## **1**.Collection dump sql select
@@ -24,6 +25,14 @@ EXAMPLE : collectionFactory $collection;
 
 2. $collection->addFieldToFilter('column','value');
 ```
+## **3**.Add extension Netpower Base
+### [Go Header](#debug)
+```php
+1. copy folder Netpower/Base into app/code/
+
+2. php bin/magento setup:upgrade
+```
+
 
 # Footer
 ### [Go Header](#debug)
