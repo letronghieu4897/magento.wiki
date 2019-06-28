@@ -105,7 +105,7 @@
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. **MWSP-249** : Makestyle - Install SUPEE-10975](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=82&projectKey=MWSP&modal=detail&selectedIssue=MWSP-249) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="number"> <img src="https://image.flaticon.com/icons/svg/291/291200.svg" width="20" alt="COMPLETE STICK">
 ******
 
-## <img src="https://scontent-sjc3-1.cdninstagram.com/vp/829b079299661e56dd10bbffee927a41/5CED53F3/t51.2885-19/s320x320/11374117_684239208375249_688425260_a.jpg?_nc_ht=scontent-sjc3-1.cdninstagram.com" width="50" height="auto" alt="Bridgestone">[6. Lille Maja](https://lillemaja.no/)
+## [6. Lille Maja](https://lillemaja.no/)
 ### [Go Header](#projects)
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **EBS-48** : Lille Maja Code up PHP version](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=185&projectKey=EBS&modal=detail&selectedIssue=EBS-48) <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Kijkwijzer_12.png" width="20" height="20" alt="number"> <img src="https://image.flaticon.com/icons/svg/291/291200.svg" width="20" alt="COMPLETE STICK">
 
