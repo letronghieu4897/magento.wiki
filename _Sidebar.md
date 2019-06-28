@@ -18,6 +18,7 @@
 - **[16.Gulp error](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#16-gulp-error)**
 - **[17.Deploy Production](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#17-deploy-production)**
 - **[18.Alias for command line](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#18-alias-for-command-line)**
+- **[19. Upgrade Magento 2](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#19-upgrade-magento-2)**
 ******
 [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 - **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System#1-set-mode)**
