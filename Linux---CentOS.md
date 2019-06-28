@@ -656,11 +656,27 @@ $ vim ~/.bash_aliases
 
 4. Add alias for bash_aliases file 
 #### add ####
+# MAGENTO PHP72 SETUP UPGRADE
 alias setu='php72 bin/magento setup:upgrade'
 
-alias ca='php72 bin/magento cache:clean'
+# MAGENTO PHP72 SETUP DI COMPILE
+alias sedi='php72 bin/magento setup:di:compile'
 
-alias caf='php72 bin/magento cache:clean full_page layout'
+# MAGENTO PHP72 CLEAN CACHE
+alias cacl='php72 bin/magento cache:clean'
+
+# MAGENTO PHP72 CLEAN CACHE FULL PAGE LAYOUT
+alias cafl='php72 bin/magento cache:clean full_page layout'
+
+# MAGENTO PHP72 REINDEX
+alias rein='php72 bin/magento indexer:reindex'
+
+# MAGENTO PHP72 SHOW MODE 
+alias desh='php72 bin/magento deploy:mode:show'
+
+# MAGENTO PHP72 SET MODE 
+alias dede='php72 bin/magento deploy:mode:set developer'
+
 
 5. Reload file : source ~/.bash_aliases
 ```
