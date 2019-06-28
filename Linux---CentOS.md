@@ -18,6 +18,7 @@
 - **[15.Searching word all files](#15-searching-word-all-files)**
 - **[16.Gulp error](#16-gulp-error)**
 - **[17.Deploy Production](#17-deploy-production)**
+- **[18.Alias for command line](#18-alias-for-command-line)**
 ***
 
 ## **1**. Change user 
@@ -634,6 +635,36 @@ $ rm -rf var/cache
 Helseklubben	: SSH
 Olivier 		: ServerBolt
 ```
+
+
+# 18. Alias for command line
+### [Go Header](#linux-server)
+```bash 
+1. Add alias bash file into main file 
+$ vim ~/.bashrc 
+
+#### add ####
+if [ -f ~/.bash_aliases ]; then
+. ~/.bash_aliases
+fi
+
+2. reload file : 
+$ source ~/.bashrc 
+
+3. Create bash_aliases file
+$ vim ~/.bash_aliases
+
+4. Add alias for bash_aliases file 
+#### add ####
+alias setu='php72 bin/magento setup:upgrade'
+
+alias ca='php72 bin/magento cache:clean'
+
+alias caf='php72 bin/magento cache:clean full_page layout'
+
+5. Reload file : source ~/.bash_aliases
+```
+
 
 # Footer
 ### [Go Header](#linux-server)
