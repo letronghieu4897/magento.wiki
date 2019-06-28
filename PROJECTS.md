@@ -95,10 +95,7 @@
 
 ## <img src="https://madebyyou.staging.netpower.cloud/media/logo/stores/10/logo.png" width="40" height="auto" alt="Madebyyou"> [4. Madebyyou](https://www.madebyyou.no/)
 ### [Go Header](#projects)
-- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **MBYM-42** : Prepare before Golive](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=133&projectKey=MBYM&modal=detail&selectedIssue=MBYM-42) <img src="https://image.flaticon.com/icons/svg/291/291200.svg" width="20" alt="COMPLETE STICK">
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [2. ]() 
-- ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [3. ]()
-
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **MBYM-42** : Prepare before Golive](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=133&projectKey=MBYM&modal=detail&selectedIssue=MBYM-42) <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="8"> <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="2"> <img src="https://image.flaticon.com/icons/svg/291/291200.svg" width="20" alt="COMPLETE STICK">
 ******
 
 ## <img src="https://theme.zdassets.com/theme_assets/545524/33fc286270db20e87afcff742263b35da4332f77.jpg" width="40" height="auto" alt="Makestyle"> [5. Makestyle](https://makestyle.no/)
@@ -157,7 +154,11 @@ Source  : 	https://bitbucket.org/netpowerweb/magento_ce/src/Magento_CE_1_9_Salgv
 
 - ![Task](https://netpower.atlassian.net/secure/viewavatar?size=xsmall&avatarId=10316&avatarType=issuetype) [1. **TRAIN18-60** : Implement Payment extension - MOMO](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-60) <img src="https://image.flaticon.com/icons/svg/188/188235.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188239.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188238.svg" width="20" height="20" alt="1"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="1"> = <img src="https://astronlogia.com/wp-content/uploads/2011/04/65.png" width="30"> <img src="https://image.flaticon.com/icons/svg/291/291200.svg" width="20" alt="COMPLETE STICK">
 
-- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **TRAIN18-94** : Implement Payment method - Alipay](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-94)
+- ![Story](https://netpower.atlassian.net/images/icons/issuetypes/story.svg) [1. **TRAIN18-94** : Implement Payment method - Alipay](https://netpower.atlassian.net/secure/RapidBoard.jspa?rapidView=129&projectKey=TRAIN18&modal=detail&selectedIssue=TRAIN18-94) <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="8"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="8"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="8"> <img src="https://image.flaticon.com/icons/svg/188/188241.svg" width="20" height="20" alt="8"> <img src="https://image.flaticon.com/icons/svg/188/188237.svg" width="20" height="20" alt="4"> <img src="https://image.flaticon.com/icons/svg/291/291200.svg" width="20" alt="COMPLETE STICK">
+
+ 
+
+
 
 ## <img src="https://www.logolynx.com/images/logolynx/5a/5a766496911ae6d2d666a34426ad1bfa.jpeg" width="40" height="auto" alt="Bridgestone">[13. Toto](https://vn.toto.com/)
 ### [Go Header](#projects)
