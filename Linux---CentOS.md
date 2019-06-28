@@ -19,6 +19,7 @@
 - **[16.Gulp error](#16-gulp-error)**
 - **[17.Deploy Production](#17-deploy-production)**
 - **[18.Alias for command line](#18-alias-for-command-line)**
+- **[19.Upgrade Magento 2](#19-upgrade-magento-2)**
 ***
 
 ## **1**. Change user 
@@ -681,6 +682,52 @@ alias dede='php72 bin/magento deploy:mode:set developer'
 5. Reload file : source ~/.bash_aliases
 ```
 
+# 19. Upgrade Magento 2
+### [Go Header](#linux-server)
+```bash 
+1. Backup store
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+2. Turn on maintain mode 
+$ php bin/magento maintenance:enable
+
+*NOTE : It will create a new file var/.maintenance.flag. If you cannot disable maintenance mode, you can remove this file [Remmember!]
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+3. Upgrade magento version  [Example magento version 2.3.2]
+$ composer require magento/product-community-edition 2.3.2 --no-update   
+$ composer update
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+4. Clear cache
+$ rm -rf var/cache/*
+$ rm -rf var/page_cache/*
+$ rm -rf var/generation/*
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+5. Upgrade, Di compile and Reindex
+$ php bin/magento setup:upgrade
+$ php bin/magento setup:di:compile
+$ php bin/magento indexer:reindex
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+6. Disable maintain mode 
+$ php bin/magento maintenance:disable
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+7. Check version 
+$ php bin/magento --version
+
+$ chmod -R 777 pub var
+
+
+IF (Cannot access to frontend after upgrading?)
+$ find var vendor pub/static pub/media app/etc -type f -exec chmod u+w {} \; && find var vendor pub/static pub/media app/etc -type d -exec chmod u+w {} \; && chmod u+x bin/magento
+
+and then clear cache on step [4]
+
+
+```
 
 # Footer
 ### [Go Header](#linux-server)
