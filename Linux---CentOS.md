@@ -6,7 +6,7 @@
 - **[3.Command support](#3-command-support)**
 - **[4.Patch Security Upgrade Version](#4-patch-security-upgrade-version)**
 - **[5.Multiple PHP version](#5-multiple-php-version)**
-- **[6.Upgrade Magento Version](#6-upgrade-magento-version)**
+- **[6.Upgrade Magento 1 Version](#6-upgrade-magento-version)**
 - **[7.Setup Server Staging](#7-setup-server-staging)**
 - **[8.Upgrade php7 for magento 1](#8-upgrade-php7-for-magento-1)**
 - **[9.Deploy on server](#9-deploy-on-server)**
