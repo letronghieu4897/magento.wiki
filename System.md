@@ -261,9 +261,7 @@ php72 bin/magento migrate:data -r app/code/Netpower/Blf/etc/1.9.2.3/config/confi
 ```
 ***FIX ERROR BEFORE REINDEX :*** 
 
-
-![Error](https://netpower.atlassian.net/wiki/download/attachments/361693199/image2019-6-26_17-4-6.png)
-Cause: mismatch store id in table core_store of M1 and table store of M2
+![IMAGE ERROR](https://api.media.atlassian.com/file/1c9c6c8c-8dc6-4dfd-b631-60f940b212d0/image?mode=full-fit&client=53e9a81e-6292-4deb-a9d8-b0fe2dca7d74&token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI1M2U5YTgxZS02MjkyLTRkZWItYTlkOC1iMGZlMmRjYTdkNzQiLCJhY2Nlc3MiOnsidXJuOmZpbGVzdG9yZTpmaWxlOjFjOWM2YzhjLThkYzYtNGRmZC1iNjMxLTYwZjk0MGIyMTJkMCI6WyJyZWFkIl19LCJleHAiOjE1NjE5NTQ0NDUsIm5iZiI6MTU2MTk1MTA4NX0.hdXetcvnhZ9DbzYZ21CXi1-TTjZLXRHDY3U17moUGyE)
 
 Solution: go to vendor\magento\module-store\Model\StoreRepository.php function getById($id) and log the store id that is mismatched then insert that store to either  core_store of M1 or table store of M2
 
@@ -275,7 +273,7 @@ No such enity error when reindex (Before run reindex)
 
 **Solution**: Set the group_id to existing group_id in table store_group and set is_active to 0 for unused stores
 
-![Image Database](https://netpower.atlassian.net/wiki/download/attachments/361693199/image2019-6-28_14-47-30.png)
+![IMAGE DATABASE](https://api.media.atlassian.com/file/727434ab-c45d-4fd8-9225-14399c3eda1c/image?mode=full-fit&client=53e9a81e-6292-4deb-a9d8-b0fe2dca7d74&token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI1M2U5YTgxZS02MjkyLTRkZWItYTlkOC1iMGZlMmRjYTdkNzQiLCJhY2Nlc3MiOnsidXJuOmZpbGVzdG9yZTpmaWxlOjcyNzQzNGFiLWM0NWQtNGZkOC05MjI1LTE0Mzk5YzNlZGExYyI6WyJyZWFkIl19LCJleHAiOjE1NjE5NTQxNzUsIm5iZiI6MTU2MTk1MDgxNX0.riOGXAhLxMWcKzI45sGuGwBcuyPVY4wlE8o6zzmmJMQ)
 
 ***Note:***
 + Re-index without customer grid:
