@@ -260,19 +260,22 @@ php72 bin/magento migrate:data -r app/code/Netpower/Blf/etc/1.9.2.3/config/confi
 php72 bin/magento migrate:data -r app/code/Netpower/Blf/etc/1.9.2.3/config/config_migrate_order.xml
 ```
 ***FIX ERROR BEFORE REINDEX :*** 
-![Error](https://netpower.atlassian.net/wiki/download/attachments/361693199/image2019-6-26_17-4-6.png?version=1&modificationDate=1561707370795&cacheVersion=1&api=v2)
+
+
+![Error](https://netpower.atlassian.net/wiki/download/attachments/361693199/image2019-6-26_17-4-6.png)
 Cause: mismatch store id in table core_store of M1 and table store of M2
 
 Solution: go to vendor\magento\module-store\Model\StoreRepository.php function getById($id) and log the store id that is mismatched then insert that store to either  core_store of M1 or table store of M2
 
-No such enity error when reindex (Before run reindex) 
+No such enity error when reindex (Before run reindex)
+ 
 ![No such entity error ](http://mage2-blog.com/wp-content/uploads/2018/01/magento-2-indexer-returns-no-such-entity.png)
 
 **Cause**: The store in store table having group_id that does not exist in table store_group
 
 **Solution**: Set the group_id to existing group_id in table store_group and set is_active to 0 for unused stores
 
-![Image Database](https://netpower.atlassian.net/wiki/download/attachments/361693199/image2019-6-28_14-47-30.png?version=1&modificationDate=1561708017527&cacheVersion=1&api=v2)
+![Image Database](https://netpower.atlassian.net/wiki/download/attachments/361693199/image2019-6-28_14-47-30.png)
 
 ***Note:***
 + Re-index without customer grid:
@@ -285,6 +288,7 @@ Add  "-dmemory_limit=6G"
 Ex:  php -dmemory_limit=6G bin/magento setup:di:compile
 ```
 
+<img src="https://netpower.atlassian.net/wiki/download/attachments/361693199/image2019-6-28_14-47-30.png?version=1&modificationDate=1561708017527&cacheVersion=1&api=v2" />
 
 ### DETAIL 
 
