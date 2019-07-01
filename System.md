@@ -286,9 +286,6 @@ php bin/magento indexer:reindex design_config_grid && php bin/magento indexer:re
 
 Add  "-dmemory_limit=6G"
 Ex:  php -dmemory_limit=6G bin/magento setup:di:compile
-```
-
-<img src="https://netpower.atlassian.net/wiki/download/attachments/361693199/image2019-6-28_14-47-30.png?version=1&modificationDate=1561708017527&cacheVersion=1&api=v2" />
 
 ### DETAIL 
 
