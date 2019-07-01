@@ -188,6 +188,104 @@ php72 bin/magento migrate:delta -r app/code/Netpower/Base/etc/migrate/1.9.2.3/co
 
 ```
 
+### COMPLETELY WORK (The way above is error)
+```php
+= = = = = = = = = = = = = = = = = = = = = = = = = = = 
+                COMPLETELY MIGRATE
+= = = = = = = = = = = = = = = = = = = = = = = = = = = 
+```
+### LINK WIKI : [WIKI MIGRATE ](https://netpower.atlassian.net/wiki/spaces/M2/pages/361431047/BLF+Migration)
+
+***STEP 1 : Install extension***
+```php
+Copy into app/code then extract
+run command: php bin/magento setup:di:compile
+```
+
+***STEP 2 : Configure source and destination database, crypt key***
+```xml
+Change these files: 
+app/code/Netpower/Blf/etc/1.9.2.3/config/config.xml
+app/code/Netpower/Blf/etc/1.9.2.3/config/netpower/config_migrate_cms.xml
+app/code/Netpower/Blf/etc/1.9.2.3/config/netpower/config_migrate_tax.xml
+app/code/Netpower/Blf/etc/1.9.2.3/config/netpower/config_migrate_product_attribute.xml
+app/code/Netpower/Blf/etc/1.9.2.3/config/netpower/config_migrate_category.xml
+app/code/Netpower/Blf/etc/1.9.2.3/config/netpower/config_migrate_product.xml
+app/code/Netpower/Blf/etc/1.9.2.3/config/netpower/config_migrate_customer.xml
+app/code/Netpower/Blf/etc/1.9.2.3/config/netpower/config_migrate_orders.xml
+app/code/Netpower/Blf/etc/1.9.2.3/config/netpower/config_migrate_other.xml
+
+Replace config line:
+<source>
+    <database host="192.168.181.40" name="Magento_CE_1_9_2_3_Blf_Production" user="netpower" password="webPower2010" />
+</source>
+<destination>
+    <database host="192.168.181.40" name="Magento_CE_2_3_Blf" user="netpower" password="webPower2010" />
+</destination>
+<options>
+    <crypt_key>f49a3167568e4e0fa953bb3fd9797e6d</crypt_key>
+    <!-- from magento 1 -->
+</options>
+```
+
+***STEP 3 : Migrate data***
+```bash
+1. Migrate setting:
+
+php72 bin/magento migrate:settings -r app/code/Netpower/Blf/etc/1.9.2.3/config/config.xml
+
+2. Migrate cms, static block:
+
+php72 bin/magento migrate:data -r app/code/Netpower/Blf/etc/1.9.2.3/config/config_migrate_cms.xml
+
+3. Migrate tax, tax rule:
+php72 bin/magento migrate:data -r app/code/Netpower/Blf/etc/1.9.2.3/config/config_migrate_tax.xml
+
+4. Migrate product attribute:
+php72 bin/magento migrate:data -r app/code/Netpower/Blf/etc/1.9.2.3/config/config_migrate_product_attribute.xml
+
+5. Migrate category:
+php72 bin/magento migrate:data -r app/code/Netpower/Blf/etc/1.9.2.3/config/config_migrate_category.xml
+
+6. Migrate product:
+php72 bin/magento migrate:data -r app/code/Netpower/Blf/etc/1.9.2.3/config/config_migrate_product.xml
+
+7. Migrate customer:
+php72 bin/magento migrate:data -r app/code/Netpower/Blf/etc/1.9.2.3/config/config_migrate_customer.xml
+
+8. Migrate order, invoice, shipment:
+php72 bin/magento migrate:data -r app/code/Netpower/Blf/etc/1.9.2.3/config/config_migrate_orders.xml
+
+9. Migrate other table:
+php72 bin/magento migrate:data -r app/code/Netpower/Blf/etc/1.9.2.3/config/config_migrate_order.xml
+```
+***FIX ERROR BEFORE REINDEX :*** 
+![Error](https://netpower.atlassian.net/wiki/download/attachments/361693199/image2019-6-26_17-4-6.png?version=1&modificationDate=1561707370795&cacheVersion=1&api=v2)
+Cause: mismatch store id in table core_store of M1 and table store of M2
+
+Solution: go to vendor\magento\module-store\Model\StoreRepository.php function getById($id) and log the store id that is mismatched then insert that store to either  core_store of M1 or table store of M2
+
+No such enity error when reindex (Before run reindex) 
+![No such entity error ](http://mage2-blog.com/wp-content/uploads/2018/01/magento-2-indexer-returns-no-such-entity.png)
+
+**Cause**: The store in store table having group_id that does not exist in table store_group
+
+**Solution**: Set the group_id to existing group_id in table store_group and set is_active to 0 for unused stores
+
+![Image Database](https://netpower.atlassian.net/wiki/download/attachments/361693199/image2019-6-28_14-47-30.png?version=1&modificationDate=1561708017527&cacheVersion=1&api=v2)
+
+***Note:***
++ Re-index without customer grid:
+
+php bin/magento indexer:reindex design_config_grid && php bin/magento indexer:reindex catalog_product_flat && php bin/magento indexer:reindex catalog_category_product && php bin/magento indexer:reindex catalog_product_category && php bin/magento indexer:reindex catalog_product_price && php bin/magento indexer:reindex catalog_product_attribute && php bin/magento indexer:reindex catalogrule_rule && php bin/magento indexer:reindex catalogrule_product && php bin/magento indexer:reindex cataloginventory_stock && php bin/magento indexer:reindex catalogsearch_fulltext
+
++ Php memory limit: 
+
+Add  "-dmemory_limit=6G"
+Ex:  php -dmemory_limit=6G bin/magento setup:di:compile
+```
+
+
 ### DETAIL 
 
 # Footer
