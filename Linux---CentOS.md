@@ -678,6 +678,8 @@ alias desh='php72 bin/magento deploy:mode:show'
 # MAGENTO PHP72 SET MODE 
 alias dede='php72 bin/magento deploy:mode:set developer'
 
+# CLEAR
+alias c='clear'
 
 5. Reload file : source ~/.bash_aliases
 ```
