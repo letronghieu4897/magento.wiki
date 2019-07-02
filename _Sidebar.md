@@ -85,6 +85,8 @@
 - **[18. Get data of Order use Qoute on JS](https://github.com/letronghieu4897/magento/wiki/Back-end#18get-data-of-order-use-qoute-on-js)**
 - **[19. Di.xml dependency injection](https://github.com/letronghieu4897/magento/wiki/Back-end#19dixml-dependency-injection)**
 - **[20. Add Payment information into admin order](https://github.com/letronghieu4897/magento/wiki/Back-end#20add-payment-information-into-admin-order)**
+- **[21. Clear all discount price (Special price)](https://github.com/letronghieu4897/magento/wiki/Back-end#21clear-all-discount-price)**
+- **[22. Add new products using tools](https://github.com/letronghieu4897/magento/wiki/Back-end#22add-new-products-using-tools)
 ******
 [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
