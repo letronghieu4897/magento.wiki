@@ -25,6 +25,8 @@
 - **[18. Get data of Order use Qoute on JS](#18get-data-of-order-use-qoute-on-js)**
 - **[19. Di.xml dependency injection](#19dixml-dependency-injection)**
 - **[20. Add Payment information into admin order](#20add-payment-information-into-admin-order)**
+- **[21. Clear all discount price](#21clear-all-discount-price)**
+- **[22. Add new products using tools](#22add-new-products-using-tools)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -1032,5 +1034,35 @@ class Info extends \Magento\Payment\Block\Info
 }
 ```
 
+
+## 21.Clear all discount price
+### [Go Header](#back-end)
+
+**Step 1** 
+```php
+- Check table eav-attribute 
+|--- [1] Finding 'special-price' on attribute_code column to find attribute_id
+
+|--- [2] Go to catalog_product_entity_decimal find attribute_id on step [1] to finding entity_id
+
+|--- [3] Check it on frontend, admin and compare with database 
+NOTE : Using entity_id go to catalog_product_entity finding SKU. Using SKU to finding Product on frontend and admin.
+
+|--- [4] Delete all special-price in catalog_product_entity_decimal with attribute_id in step [2]
+
+- As step to find special price. Finding from date and end date of special price attribute_id to delete all.
+
+*EXAMPLE IN TOTO 
+DELETE FROM `catalog_product_entity_decimal` WHERE `attribute_id` = 76;
+
+DELETE FROM `catalog_product_entity_datetime` WHERE `attribute_id` = 77;
+
+DELETE FROM `catalog_product_entity_datetime` WHERE `attribute_id` = 78;
+```
+
+
+
+## 22.Add new products using tools
+### [Go Header](#back-end)
 # Footer
 ### [Go Header](#back-end)
