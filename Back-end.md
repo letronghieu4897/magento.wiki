@@ -1064,7 +1064,6 @@ DELETE FROM `catalog_product_entity_datetime` WHERE `attribute_id` = 78;
 
 ## 22.Add new products using tools
 ### [Go Header](#back-end)
-**Step 1**
 ```php
 - Format file csv from xsls file. 
 |--- [1] Create excel file online on google drive
@@ -1093,6 +1092,11 @@ TO IMPORT ATTACHMENT (File pdf, dwg ...) : USING EXTENSION NETPOWER.
 --- Catalog -> Manage Attachments -> import Csv 
 NOTE : Upload file with format csv : "sku","file" 
 and format name of file is file.csv
+
+
+*************** USE Window SCP to upload file 
+--------------------- Attachments : /data/www/html/media/custom/uploaded/file
+--------------------- Image products : 
 ```
 **FILE EXCEL EXAMPLE** : [Google drive](https://drive.google.com/file/d/1zM8EghQxlQobeSZ6Q6mJG8kq1pvjQ1Nh/view?usp=sharing)
 
