@@ -1039,6 +1039,8 @@ class Info extends \Magento\Payment\Block\Info
 ### [Go Header](#back-end)
 ```php
 - Check table eav-attribute 
+*** NOTE : Backup database before doing task
+
 |--- [1] Finding 'special-price' on attribute_code column to find attribute_id
 
 |--- [2] Go to catalog_product_entity_decimal find attribute_id on step [1] to finding entity_id
