@@ -1037,8 +1037,6 @@ class Info extends \Magento\Payment\Block\Info
 
 ## 21.Clear all discount price
 ### [Go Header](#back-end)
-
-**Step 1** 
 ```php
 - Check table eav-attribute 
 |--- [1] Finding 'special-price' on attribute_code column to find attribute_id
@@ -1064,5 +1062,37 @@ DELETE FROM `catalog_product_entity_datetime` WHERE `attribute_id` = 78;
 
 ## 22.Add new products using tools
 ### [Go Header](#back-end)
+**Step 1**
+```php
+- Format file csv from xsls file. 
+|--- [1] Create excel file online on google drive
+
+|--- [2] Using =ArrayFormula(""""&'Sheet name'!range&"""") 
+Example : =ArrayFormula(""""&'New Product VN'!A1:E7&"""")
+
+|--- [3] Download file formatted and open with Editor to fix """ => "
+
+|--- [4] Go to Admin -> System -> Import/Export -> Dataflow - Profiles -> Import All Products -> Upload File -> Save.
+To upload file for the tool
+ 
+|--- [5] On production ToTo has a tool is Magmi. With path [https://vn.toto.com/tools/massimport888/web/magmi.php]
+
+Tools using add 
+--- Default : Product details, Promotion...
+--- Categories : Add Raw Categories 
+--- Images : Add Image for products 
+
+How to use : 
+--- Choose Type of Profile (Default, Categories or Images)
+--- Select file uploaded 
+--- Save Profile and Run
+
+TO IMPORT ATTACHMENT (File pdf, dwg ...) : USING EXTENSION NETPOWER. 
+--- Catalog -> Manage Attachments -> import Csv 
+NOTE : Upload file with format csv : "sku","file" 
+and format name of file is file.csv
+```
+**FILE EXCEL EXAMPLE** : [Google drive](https://drive.google.com/file/d/1zM8EghQxlQobeSZ6Q6mJG8kq1pvjQ1Nh/view?usp=sharing)
+
 # Footer
 ### [Go Header](#back-end)
