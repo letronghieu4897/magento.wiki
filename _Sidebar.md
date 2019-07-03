@@ -126,6 +126,7 @@
 - **[1.Jenkins](https://github.com/letronghieu4897/magento/wiki/TOOLS#1-jenkins)**
 - **[2.ServerBolt](https://github.com/letronghieu4897/magento/wiki/TOOLS#2-serverbolt)**
 - **[3.SCP](https://github.com/letronghieu4897/magento/wiki/TOOLS#3-scp)**
+- **[4.HeidiSQL](https://github.com/letronghieu4897/magento/wiki/TOOLS#4-heidisql)**
 ******
 [**XI.GIT**](https://github.com/letronghieu4897/magento/wiki/GIT)
 ******
