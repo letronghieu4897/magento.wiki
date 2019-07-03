@@ -20,13 +20,15 @@ $ scp <user_server>@<host_server>:<file> <path_in_local>
 ```
 
 ## 4. HeidiSQL
-```xml
-- SSH : 
---- SSH Tunel tab 
------- IP,port username, password of SERVER
---- Setting
------- IP : localhost
------- username, password of DATABASE
+```php
+ SSH _______________________________________________________________________
+├── SSH Tunel tab	
+│    └── IP,port username, password of SERVER	
+|
+├── Setting
+|    ├── Host/IP : localhost
+|    └── username, password of DATABASE
+.___________________________________________________________________________
 ```
 
 ### [Go Header](#tools)
