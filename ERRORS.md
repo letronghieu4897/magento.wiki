@@ -6,6 +6,7 @@
 ### **[2.Update Patch SUPEE Error](#2-Update-patch-supee-error)**
 ### **[3.Fail CSS,JS in Wordspress TOTO](#3-fail-cssjs-in-wordspress-toto)**
 ### **[4.Error Redirect TOTO](#4-error-redirect-toto)**
+### **[5.Error packet bigger than](#5-error-packet-bigger-than)**
 *******
 
 ## 1. Constructor Error 
@@ -62,7 +63,17 @@ Theme > Performance > disable > merge css | merge js
 
 2. Disable amasty
 ```
+## 5. Error packet bigger than
+```cnf
+1. vim /etc/my.cnf
+- - - - - - - - - - - - - - - - - - - - - - - - 
+max_allowed_packet=524288000
+wait_timeout = 100
+log-error=/var/log/mysql/mysql_error.log
+- - - - - - - - - - - - - - - - - - - - - - - - 
 
+2. service mysqld restart
+```
 
 # Footer 
 ### [Go Header](#errors)
