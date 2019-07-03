@@ -7,6 +7,8 @@
 ### **[3.Fail CSS,JS in Wordspress TOTO](#3-fail-cssjs-in-wordspress-toto)**
 ### **[4.Error Redirect TOTO](#4-error-redirect-toto)**
 ### **[5.Error packet bigger than](#5-error-packet-bigger-than)**
+### **[6.Frontend is not load theme](#6-frontend-is-not-load-theme)**
+
 *******
 
 ## 1. Constructor Error 
@@ -64,7 +66,7 @@ Theme > Performance > disable > merge css | merge js
 2. Disable amasty
 ```
 ## 5. Error packet bigger than
-```cnf
+```php
 1. vim /etc/my.cnf
 - - - - - - - - - - - - - - - - - - - - - - - - 
 max_allowed_packet=524288000
@@ -73,6 +75,24 @@ log-error=/var/log/mysql/mysql_error.log
 - - - - - - - - - - - - - - - - - - - - - - - - 
 
 2. service mysqld restart
+```
+
+## 6. Frontend is not load theme
+**NOTE : USING PORTO THEME**
+```php
+admin _______________________________________________________________________
+├── PORTO
+|    ├── Installation
+│    │ 	  ├── Import static blocks
+|    |    ├── Import CMS Page
+│    │ 	  └── Choose New demos
+|    |
+|    └── Design Panel 
+|         └── Save Config
+├── STORE
+|    └── Config > General > Web > Choose Porto Demo.
+._________________________________________________________________________
+
 ```
 
 # Footer 
