@@ -106,21 +106,21 @@
 	- **[2.Escape](https://github.com/letronghieu4897/magento/wiki/XSS-security#2-escape)**
 ******
 [**IX.PROJECTS**](https://github.com/letronghieu4897/magento/wiki/PROJECTS)
-- **[1.Bridgestone](https://github.com/letronghieu4897/magento/wiki/PROJECTS#1-bridgestone)**
-- **[2.Tfjelland](https://github.com/letronghieu4897/magento/wiki/PROJECTS#2-tfjelland)**
-- **[3.Holteindustri](https://github.com/letronghieu4897/magento/wiki/PROJECTS#3-holteindustri)**
-- **[4.Madebyyou](https://github.com/letronghieu4897/magento/wiki/PROJECTS#4-madebyyou)**
-- **[5.Makestyle](https://github.com/letronghieu4897/magento/wiki/PROJECTS#5-makestyle)**
-- **[6.Lille Maja](https://github.com/letronghieu4897/magento/wiki/PROJECTS#6-lille-maja)**
-- **[7.Scanholm : Foodstuff](https://github.com/letronghieu4897/magento/wiki/PROJECTS#7-scanholm-foodstuff)**
-- **[8.Helseklubben](https://github.com/letronghieu4897/magento/wiki/PROJECTS#8-helseklubben)**
-- **[9.Amajo](https://github.com/letronghieu4897/magento/wiki/PROJECTS#9-amajo)**
-- **[10.Figgjo](https://github.com/letronghieu4897/magento/wiki/PROJECTS#10-figgjo)**
-- **[11.Blekkskriveren](https://github.com/letronghieu4897/magento/wiki/PROJECTS#11-blekkskriveren)**
-- **[12.TRAINING](https://github.com/letronghieu4897/magento/wiki/PROJECTS#12-training)**
-- **[13.Toto](https://github.com/letronghieu4897/magento/wiki/PROJECTS#13-toto)** 
-- **[14.Oliviers & CO](https://github.com/letronghieu4897/magento/wiki/PROJECTS#14-oliviers-co)**
-- **[15.Hustec](https://github.com/letronghieu4897/magento/wiki/PROJECTS#15-hustec)**
+- **[1. Bridgestone](https://github.com/letronghieu4897/magento/wiki/PROJECTS#1-bridgestone)**
+- **[2. Tfjelland](https://github.com/letronghieu4897/magento/wiki/PROJECTS#2-tfjelland)**
+- **[3. Holteindustri](https://github.com/letronghieu4897/magento/wiki/PROJECTS#3-holteindustri)**
+- **[4. Madebyyou](https://github.com/letronghieu4897/magento/wiki/PROJECTS#4-madebyyou)**
+- **[5. Makestyle](https://github.com/letronghieu4897/magento/wiki/PROJECTS#5-makestyle)**
+- **[6. Lille Maja](https://github.com/letronghieu4897/magento/wiki/PROJECTS#6-lille-maja)**
+- **[7. Scanholm : Foodstuff](https://github.com/letronghieu4897/magento/wiki/PROJECTS#7-scanholm-foodstuff)**
+- **[8. Helseklubben](https://github.com/letronghieu4897/magento/wiki/PROJECTS#8-helseklubben)**
+- **[9. Amajo](https://github.com/letronghieu4897/magento/wiki/PROJECTS#9-amajo)**
+- **[10. Figgjo](https://github.com/letronghieu4897/magento/wiki/PROJECTS#10-figgjo)**
+- **[11. Blekkskriveren](https://github.com/letronghieu4897/magento/wiki/PROJECTS#11-blekkskriveren)**
+- **[12. TRAINING](https://github.com/letronghieu4897/magento/wiki/PROJECTS#12-training)**
+- **[13. Toto](https://github.com/letronghieu4897/magento/wiki/PROJECTS#13-toto)** 
+- **[14. Oliviers & CO](https://github.com/letronghieu4897/magento/wiki/PROJECTS#14-oliviers-co)**
+- **[15. Hustec](https://github.com/letronghieu4897/magento/wiki/PROJECTS#15-hustec)**
 ******
 [**X.TOOLS**](https://github.com/letronghieu4897/magento/wiki/TOOLS)
 - **[1.Jenkins](https://github.com/letronghieu4897/magento/wiki/TOOLS#1-jenkins)**
@@ -137,11 +137,15 @@
 [**XIII.MYSQL**](https://github.com/letronghieu4897/magento/wiki/MYSQL)
 ******
 [**XIV.ERRORS**](https://github.com/letronghieu4897/magento/wiki/ERRORS)
-- **[1.Constructor Error](https://github.com/letronghieu4897/magento/wiki/ERRORS#1-constructor-error)**
+- **[1. Constructor Error](https://github.com/letronghieu4897/magento/wiki/ERRORS#1-constructor-error)**
+- **[2. Update Patch SUPEE Error](https://github.com/letronghieu4897/magento/wiki/ERRORS#2-Update-patch-supee-error)**
+- **[3. Fail CSS,JS in Wordspress TOTO](https://github.com/letronghieu4897/magento/wiki/ERRORS#3-fail-cssjs-in-wordspress-toto)**
+- **[4. Error Redirect TOTO](https://github.com/letronghieu4897/magento/wiki/ERRORS#4-error-redirect-toto)**
+- **[5. Error packet bigger than](https://github.com/letronghieu4897/magento/wiki/ERRORS#5-error-packet-bigger-than)**
 ******
 [**XV.DEBUG**](https://github.com/letronghieu4897/magento/wiki/DEBUG)
-- **[1.Collection dump sql select](https://github.com/letronghieu4897/magento/wiki/DEBUG#1collection-dump-sql-select)**
-- **[2.Collection filter value on column](https://github.com/letronghieu4897/magento/wiki/DEBUG#2collection-filter-value-on-column)**
-- **[3.Add Extension Netpower Base to show block/container on Inspect](https://github.com/letronghieu4897/magento/wiki/DEBUG#3add-extension-netpower-base)**
+- **[1. Collection dump sql select](https://github.com/letronghieu4897/magento/wiki/DEBUG#1collection-dump-sql-select)**
+- **[2. Collection filter value on column](https://github.com/letronghieu4897/magento/wiki/DEBUG#2collection-filter-value-on-column)**
+- **[3. Add Extension Netpower Base to show block/container on Inspect](https://github.com/letronghieu4897/magento/wiki/DEBUG#3add-extension-netpower-base)**
 ******
 [**XVI.ESTIMATE**](https://github.com/letronghieu4897/magento/wiki/ESTIMATE)
