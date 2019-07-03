@@ -150,3 +150,7 @@
 - **[3. Add Extension Netpower Base to show block/container on Inspect](https://github.com/letronghieu4897/magento/wiki/DEBUG#3add-extension-netpower-base)**
 ******
 [**XVI.ESTIMATE**](https://github.com/letronghieu4897/magento/wiki/ESTIMATE)
+******
+[**XVI.DATABASE**](https://github.com/letronghieu4897/magento/wiki/DATABASE)
+
+
