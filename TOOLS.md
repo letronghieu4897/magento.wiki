@@ -4,6 +4,7 @@
 - **[1.Jenkins](#1-jenkins)**
 - **[2.ServerBolt](#2-serverbolt)**
 - **[3.SCP](#3-scp)**
+- **[4.HeidiSQL](#4-heidisql)**
 
 *****
 
@@ -16,6 +17,16 @@
 ### 1. Copy file From Remote to Local
 ```php
 $ scp <user_server>@<host_server>:<file> <path_in_local>
+```
+
+## 4. HeidiSQL
+```xml
+- SSH : 
+--- SSH Tunel tab 
+------ IP,port username, password of SERVER
+--- Setting
+------ IP : localhost
+------ username, password of DATABASE
 ```
 
 ### [Go Header](#tools)
