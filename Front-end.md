@@ -710,7 +710,7 @@ page/html/google_code.phtml
 
 ```
 
-## 16. Onestep checkout
+## 16.Onestep checkout
 ### [Go Header](#front-end)
 ```php
 Copy extension OnePageCheckout from BLF or Lenspower from Lenspower.
