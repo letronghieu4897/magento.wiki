@@ -27,6 +27,7 @@
 - **[20. Add Payment information into admin order](#20add-payment-information-into-admin-order)**
 - **[21. Clear all discount price](#21clear-all-discount-price)**
 - **[22. Add new products using tools](#22add-new-products-using-tools)**
+- **[23. Install VIPPS](#23install-vipps)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -1099,6 +1100,18 @@ and format name of file is file.csv
 --------------------- Image products : 
 ```
 **FILE EXCEL EXAMPLE** : [Google drive](https://drive.google.com/file/d/1zM8EghQxlQobeSZ6Q6mJG8kq1pvjQ1Nh/view?usp=sharing)
+
+## 23.Install VIPPS (1hr)
+### [Go Header](#back-end)
+1. php72 composer.phar require vipps/module-payment **[LINK INSTRUCTION](https://github.com/vippsas/vipps-magento/blob/master/INSTALL.md)**
+
+2. Config VIPPS **[WIKI](https://netpower.atlassian.net/wiki/spaces/M2/pages/109641756/Netpower+MID+Payment+Accounts#NetpowerMIDPaymentAccounts-4.VIPPS)**
+
+```php
+NOTE : Commit : composer.json and composer.lock
+```
+
+
 
 # Footer
 ### [Go Header](#back-end)
