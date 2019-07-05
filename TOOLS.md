@@ -5,6 +5,7 @@
 - **[2.ServerBolt](#2-serverbolt)**
 - **[3.SCP](#3-scp)**
 - **[4.HeidiSQL](#4-heidisql)**
+- **[5.WinSCP](#5-winscp)**
 
 *****
 
@@ -30,5 +31,15 @@ $ scp <user_server>@<host_server>:<file> <path_in_local>
 |    └── username, password of DATABASE
 .___________________________________________________________________________
 ```
+## 5. WinSCP
+**Using for connect TOTO server
+```php
+Insert IP -> Advance Setting 
+---> Choose SSH tunnel upload file toto.ppk
+---> Choose Authentication upload file toto2.ppk
+
+=> Save and connect
+```
+
 
 ### [Go Header](#tools)
