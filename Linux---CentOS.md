@@ -20,6 +20,7 @@
 - **[17.Deploy Production](#17-deploy-production)**
 - **[18.Alias for command line](#18-alias-for-command-line)**
 - **[19.Upgrade Magento 2](#19-upgrade-magento-2)**
+- **[20.Multiple node version](#20-multiple-node-version)**
 ***
 
 ## **1**. Change user 
@@ -727,8 +728,30 @@ IF (Cannot access to frontend after upgrading?)
 $ find var vendor pub/static pub/media app/etc -type f -exec chmod u+w {} \; && find var vendor pub/static pub/media app/etc -type d -exec chmod u+w {} \; && chmod u+x bin/magento
 
 and then clear cache on step [4]
+```
 
+## 20. Multiple node version
+### [Go Header](#linux-server)
+```php
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
 
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+~/.nvm directory and adds the following source line to your profile: (~/.bash_profile, ~/.zshrc, ~/.profile, or ~/.bashrc).
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+$ source ~/.bashrc 
+$ command -v nvm
+nvm
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+nvm install v11.14.0 //Install specific node version
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+nvm use v11.14.0 // Choose specific node to use
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 ```
 
 # Footer
