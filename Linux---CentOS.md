@@ -21,6 +21,7 @@
 - **[18.Alias for command line](#18-alias-for-command-line)**
 - **[19.Upgrade Magento 2](#19-upgrade-magento-2)**
 - **[20.Multiple node version](#20-multiple-node-version)**
+- **[21.Move server](#21-move-server)**
 ***
 
 ## **1**. Change user 
@@ -754,6 +755,44 @@ nvm install v11.14.0 //Install specific node version
 nvm use v11.14.0 // Choose specific node to use
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 ```
+## 21. Move server
+### [Go Header](#linux-server)
+**EXAMPLE : Figgjo [Servebolt](https://admin.servebolt.com/bolt/12783)**
+```php
+1. Backup Database from old server and import for new server (45m)
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
+2. Change Domain (Test)
+--- Fix file local.xml (Don't forget add secure and unsecure url)
+--- Fix on Database (Table core_config_data) Search Path (%base%url) and update all to new url
+--- Compress media folder 
+If media folder is too large
+------ [1] (Remove media/catalog/product/cache/*)
+------ [2] remove media/js
+------ [3] Backup /media/tmp -> compress tar -xzvf tmp.tar.gz /tmp  => Move it to /tmp folder (mv tmp.tar.gz /tmp) and remove /tmp
+------ [4] Clone to new server.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+ERROR layout : 
+--- go to admin System > Configuration > Developer > JavaScript Setting > Disable Merge JS
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+3. Set HTTPS (Certificate SSL)
+[1].Download Certificate (See path in /etc/apache2/site-enables/figgjo.no.conf) 
+
+SSLCertificateFile ... 
+
+Include 3 files 
+___.chain.crt
+___.crt
+___.key
+[2]. Go to serveBolt -> Create new SSL -> Copy all contents of 3 files to input box to create SSL.
+[3]. Next step is in ___.chain.crt is having 3 certificate with BEGIN --- END
+
+[2 Input box]
+1 -> root (Check order server to watch which is Certificate for root)
+2 -> below root
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+```
 # Footer
 ### [Go Header](#linux-server)
