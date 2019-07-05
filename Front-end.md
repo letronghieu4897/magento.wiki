@@ -16,6 +16,7 @@
 - **[13. Add static block into phtml files](#13add-static-block-into-phtml-files)**
 - **[14. Preference in di.xml](#14preference-in-dixml)**
 - **[15. Virtual Type](#15virtual-type)**
+- **[16. Onestep checkout](#16onestep-checkout)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -708,6 +709,14 @@ page/html/google_code.phtml
 [2] get data from [1]. We can call class Netpower\...\className and use valu as real Block class.
 
 ```
+
+## 16. Onestep checkout
+### [Go Header](#front-end)
+```php
+Copy extension OnePageCheckout from BLF or Lenspower from Lenspower.
+[Need append more information]
+```
+
 
 # Footer
 ### [Go Header](#front-end)
