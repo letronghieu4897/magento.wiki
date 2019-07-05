@@ -59,6 +59,7 @@
 - **[13. Add static block into phtml files](https://github.com/letronghieu4897/magento/wiki/Front-end#13add-static-block-into-phtml-files)**
 - **[14. Preference in di.xml](https://github.com/letronghieu4897/magento/wiki/Front-end#14preference-in-dixml)**
 - **[15. Virtual Type](https://github.com/letronghieu4897/magento/wiki/Front-end#15virtual-type)**
+- **[16. Onestep Checkout](https://github.com/letronghieu4897/magento/wiki/Front-end#16onestep-checkout)**
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
