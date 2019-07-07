@@ -793,6 +793,19 @@ ___.key
 1 -> root (Check order server to watch which is Certificate for root)
 2 -> below root
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+4. Turn on maintenant mode Magento 1 (Note : Only turn on maintenant mode when prepared all data need to start)
+[1]. Go to source root 
+[2]. vim index.php
+[3]. Change | Add $maintenanceFile = 'maintenance.flag';
+[4]. Add 
+--- $ip = $_SERVER['REMOTE_ADDR'];
+--- $allowed = array('45.122.245.2');
+[5]. Change if (file_exists($maintenanceFile)) { => if (file_exists($maintenanceFile) && !in_array($ip, $allowed)) {
+[6]. $ touch maintenance.flag
+[7]. Disable : rm maintenance.flag
+ 
+
 ```
 # Footer
 ### [Go Header](#linux-server)
