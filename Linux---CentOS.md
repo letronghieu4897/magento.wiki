@@ -758,11 +758,13 @@ nvm use v11.14.0 // Choose specific node to use
 ## 21. Move server
 ### [Go Header](#linux-server)
 **EXAMPLE : Figgjo [Servebolt](https://admin.servebolt.com/bolt/12783)**
-```php
-1. Backup Database from old server and import for new server (45m)
+
+**1. Backup Database from old server and import for new server (45m)**
+
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
-2. Change Domain (Test)
+**2. Change Domain (Test)**
+```php
 --- Fix file local.xml (Don't forget add secure and unsecure url)
 --- Fix on Database (Table core_config_data) Search Path (%base%url) and update all to new url
 --- Compress media folder 
@@ -771,13 +773,15 @@ If media folder is too large
 ------ [2] remove media/js
 ------ [3] Backup /media/tmp -> compress tar -xzvf tmp.tar.gz /tmp  => Move it to /tmp folder (mv tmp.tar.gz /tmp) and remove /tmp
 ------ [4] Clone to new server.
+```
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
 ERROR layout : 
 --- go to admin System > Configuration > Developer > JavaScript Setting > Disable Merge JS
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
-3. Set HTTPS (Certificate SSL)
+**3. Set HTTPS (Certificate SSL)**
+```php
 [1].Download Certificate (See path in /etc/apache2/site-enables/figgjo.no.conf) 
 
 SSLCertificateFile ... 
@@ -792,9 +796,11 @@ ___.key
 [2 Input box]
 1 -> root (Check order server to watch which is Certificate for root)
 2 -> below root
+```
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
-4. Turn on maintenant mode Magento 1 (Note : Only turn on maintenant mode when prepared all data need to start)
+**4. Turn on maintenant mode Magento 1 (Note : Only turn on maintenant mode when prepared all data need to start)**
+```php
 [1]. Go to source root 
 [2]. vim index.php
 [3]. Change | Add $maintenanceFile = 'maintenance.flag';
@@ -807,6 +813,56 @@ ___.key
 
 [7]. Disable : rm maintenance.flag
 // Disable Maintenance mode
+```
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+
+**5. Change Domain Name**
+```php
+[1]. Database table : core_config_data (Search column path : %base%url%) and edit url
+[2]. Redirect multi url to one site (Fix file .htaccess) 
+[3]. Testing site 
+```
+**[LINK TESTING SITE](https://netpower.atlassian.net/wiki/spaces/M2/pages/362578489/Migration+Checklist)**
+```php
+I. Migrate
+Before migration, we should set maintenance mode on both server
+
+1.Move source code
+pull from GIT
+2. Move database
+Backup database
+Copy into new server
+Restore database
+3. Move files
+Backup image folder /media (ignore media/catalog/product/cache)
+Backup var folder /var (ignore var/log & var/cache)
+Move into new server
+Extract zip file into correct location
+
+
+II. Regression Test:
+1. Customer function:
+register account
+login
+logout
+2. Checkout function:
+place order
+invoice/ship/cancel
+3. Email function:
+register account
+reset password
+place order
+Mailgun integration
+4. Frontside:
+Layout
+Color
+6. Multiple browser or private mode testing:
+Make regression test above step with multiple browser (Firefox / Chrome) and private mode.
+5. Outside Netpower should be accessed
+
+
+6.Other function will be long to project
 
 ```
 # Footer
