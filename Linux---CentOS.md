@@ -802,9 +802,11 @@ ___.key
 --- $ip = $_SERVER['REMOTE_ADDR'];
 --- $allowed = array('45.122.245.2');
 [5]. Change if (file_exists($maintenanceFile)) { => if (file_exists($maintenanceFile) && !in_array($ip, $allowed)) {
-[6]. $ touch maintenance.flag
+[6]. $ touch maintenance.flag 
+// Enable Maintenance mode
+
 [7]. Disable : rm maintenance.flag
- 
+// Disable Maintenance mode
 
 ```
 # Footer
