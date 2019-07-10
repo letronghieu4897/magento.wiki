@@ -28,6 +28,7 @@
 - **[21. Clear all discount price](#21clear-all-discount-price)**
 - **[22. Add new products using tools](#22add-new-products-using-tools)**
 - **[23. Install VIPPS](#23install-vipps)**
+- **[24. Export Data](#24export-data)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -1111,7 +1112,242 @@ and format name of file is file.csv
 NOTE : Commit : composer.json and composer.lock
 ```
 
+## 24.Export Data
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+### 1. Export Product 
+**System > Import/Export > Dataflow Profiles > Create New Profile**
+![Export Products](https://www.upsieutoc.com/images/2019/07/10/7-10-2019-8-36-09-AM.png)
+[1]. Name of Data flow 
+[2]. Types Import | Export ; Store
+[3]. File name export and Path where place file
+[4]. Export All fields or Only Mapping fields
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+### 2. Export Categories
+**Use tools of TOTO [/tools/...]**
+```php
+<?php
+
+define('MAGENTO', realpath(dirname(__FILE__)));
+ini_set('memory_limit', '2048M');
+set_time_limit (0);
+require_once MAGENTO . '/../app/Mage.php';
+
+Mage::app();
+$_productCollection = Mage::getModel('catalog/product')
+                        ->getCollection()
+                        ->addAttributeToSort('created_at', 'DESC')
+                        ->addAttributeToSelect('*')
+                        ->load();
+$output = Mage::getBaseDir('media') . DS . 'sample-data' . DS . 'categories.csv';
+$fp = fopen($output, 'w+');
+$csvHeader = array('sku','categories');
+fputcsv( $fp, $csvHeader,",");
+
+echo "<b><h1><a href='". Mage::getBaseUrl('media')."/sample-data/categories.csv'>Download Me</a></h1></b><br/>";
 
 
+echo "<table style='border-collapse:collapse;width: 1702px;table-layout: fixed;'>
+                        <tr><td>sku</td>
+                        <td>categories</td>
+                </tr>";
+
+
+foreach ($_productCollection as $_product){
+    $collection1 = $_product->getCategoryCollection()
+        ->addAttributeToSelect('path')
+        ->addAttributeToSelect('is_active');
+
+    foreach($collection1 as $cat1){
+        $pathIds = explode('/', $cat1->getPath());
+        $collection = Mage::getModel('catalog/category')->getCollection()
+            ->setStoreId(Mage::app()->getStore()->getId())
+            ->addAttributeToSelect('name')
+            ->addAttributeToSelect('is_active')
+            ->addFieldToFilter('entity_id', array('in' => $pathIds));
+
+        $pahtByName = '';
+        foreach($collection as $cat){
+                if ($cat->getId() == 1 || $cat->getId() == 2) {
+                        # code...
+                        continue;
+                   }
+            $pahtByName .= '/' . $cat->getName();
+        }
+        $pathName = substr($pahtByName, 1);
+         fputcsv($fp, array($_product->getSku(),$pathName), ",");
+
+         echo "<tr style='border-bottom:1px solid silver;'>
+                        <td>{$_product->getSku()}</td>
+                        <td>{$pathName}</td>
+               </tr>";
+
+    }
+}
+
+echo "</table>";
+fclose($fp);
+
+
+```
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+### 3. Export Attachments
+**Use tools of TOTO [/tools/...]**
+```php
+<?php
+define('MAGENTO', realpath(dirname(__FILE__)));
+ini_set('memory_limit', '2048M');
+set_time_limit (0);
+require_once MAGENTO . '/../app/Mage.php';
+
+Mage::app();
+
+class Show{
+        static $_categories;
+
+        function getCsvData($file){
+                $csv = new Varien_File_Csv();
+                $csvData = $csv->getData($file);
+                $columns = array_shift($csvData);
+                foreach ($csvData as $k => $v) {
+                        $csvData[$k] = array_combine($columns, array_values($v));
+                }
+
+                return $csvData;
+        }
+
+        function getCategoryNames($ids){
+                $names = array();
+                foreach($ids as $id){
+                        $category = $this->getCategoryById($id);
+                        $names[]= $category->getName();
+                }
+
+                return $names;
+        }
+
+        function getCategoryById($id){
+                if(!isset(self::$_categories)){
+                        self::$_categories = array();
+                }
+
+                if(!isset(self::$_categories[$id])){
+                        self::$_categories[$id] = Mage::getModel('catalog/category')->load($id);
+                }
+
+                return self::$_categories[$id];
+        }
+
+        function writeCsv($file , $data ){
+
+                $csv = new Varien_File_Csv();
+                $csv->saveData($file,$data);
+        }
+
+        public function getFileExtension($filename, $pos = 0) {
+                return strtolower(substr($filename, strrpos($filename, '.') + $pos));
+        }
+        public function run(){
+                $output = Mage::getBaseDir('media') . DS . 'sample-data' . DS . 'attachment.csv';
+
+                $newData = [];
+                $newData[]= ['product_ids', 'uploaded_file','status','exist','rule'];
+
+                
+
+                echo "<b><a href='". Mage::getBaseUrl('media')."/sample-data/attachment.csv'>Download Me</a></b><br/>";
+                echo "Start<br/>";
+
+                echo "<table style='border-collapse:collapse;width: 1702px;table-layout: fixed;'>
+                        <tr><td>#</td>
+                        <td>product_ids</td>
+                        <td>exist</td>
+                        <td>uploaded_file</td>
+                        <td>rule</td>
+                </tr>";
+
+                $data = Mage::getModel('fileuploader/fileuploader')->getCollection();
+                $data->addFieldToSelect('*');
+                $data->getSelect()->joinLeft(
+                        array('product' => 'catalog_product_entity'), 'main_table.product_ids=product.entity_id',
+                        array('sku' => 'sku')
+                );
+
+                $count =0;
+                foreach($data as $row){
+                        $product_ids = $row->getProductIds();
+                        $sku = $row->getSku();
+                        $uploaded_file = $row->getUploadedFile();
+                        $status = $row->getFileStatus();
+                        $exist = file_exists('..'.$uploaded_file);
+
+                        $ext = $this->getFileExtension($uploaded_file, 1); 
+
+                        $title = 'Unknown';
+                        $filename = explode('/',$uploaded_file);     
+
+                        if(is_array($filename)){
+                          $filename = $filename[count($filename)-1];
+                          $filename_val = strtolower(str_replace(array('_','-'),array(''),$filename));
+                        }
+                        // echo "<h1>{$filename_val}</h1>";
+                        // echo "<h2>{$ext}</h2>";
+                        if(($ext=='dwg' || $ext=='dxf') && !strstr($filename_val,'3d')){
+                          $title = 'CAD';
+                        }else if($ext=='dxf' && strstr($filename_val,'3d')){
+                          $title = '3D DXF';
+                        }else if($ext=='pdf'){
+                            if(strstr($filename_val,'tskt')) {
+                                $title = 'TSKT';
+                            }
+                            else if(strstr($filename_val,'hdsd')) {
+                                $title = 'HDSD';
+                            }
+                            else if(strstr($filename_val,'hdld')) {
+                                $title = 'HDLD';
+                            }
+                        }else if($ext=='dwg' && strstr($filename_val,'3d')){
+                          $title = '3D DWG';
+                        }else if(in_array($ext,array('bmp','gif','jpg','jpeg','png'))){
+                          $title = "IMAGE";
+                        }else{
+                          $title = "FILES OTHER";
+                        }
+
+                        $newData[] = [
+                                'sku' => $sku,
+                                'uploaded_file' => $uploaded_file,
+                                'status' => $status,
+                                'exist' => $exist ? "TRUE":"FALSE",
+                                'rule' => $title  
+                        ];
+
+                        $color = "green";
+                        echo "<tr style='border-bottom:1px solid silver;'>
+                                        <td>{$count}</td>
+                                        <td width='50px'  style='color:".($exist? 'green' : 'red')."'>{$sku}</td>
+                                        <td width='50px' style='color:".($exist? 'green' : 'red')."'>".($exist ? 'TRUE' : 'FALSE')."</td>
+                                        <td width='300px'>{$uploaded_file}</td>
+                                        <td width='300px'>{$title}</td>
+                                </tr>";
+                        $count ++;
+                }
+
+                echo "</table>";
+                echo "End<br/>";
+
+                $this->writeCsv($output,$newData);
+        }
+
+}
+
+$show = new Show();
+$show->run();
+
+```
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+### 4. Custom Export 
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 # Footer
 ### [Go Header](#back-end)
