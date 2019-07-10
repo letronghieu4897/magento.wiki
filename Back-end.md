@@ -1113,6 +1113,7 @@ NOTE : Commit : composer.json and composer.lock
 ```
 
 ## 24.Export Data
+### [Go Header](#back-end)
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 ### 1. Export Product 
 **System > Import/Export > Dataflow Profiles > Create New Profile**
@@ -1343,11 +1344,8 @@ class Show{
 
 $show = new Show();
 $show->run();
-
 ```
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
-### 4. Custom Export 
 
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 # Footer
 ### [Go Header](#back-end)
