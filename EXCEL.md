@@ -12,8 +12,10 @@ Excel > Data tab > New Query > From file > From CSV > UTF-8
 ```
 
 ## 2. Combine row with same value of any column
+```php
 [1]. Install KuToolsForExcel
 [2]. KuTools > Content > Advanced combine rows 
+```
 
 ## 3. Merge 2 spreadSheets with key in one column same data
 **=VLOOKUP(Cell in current table, SheetName!range, number of table from range ,FALSE)**
