@@ -746,7 +746,9 @@ var config = {
 
 ## 19.Add script for magento 2
 ### [Go Header](#front-end)
-**1. Create file Magento_Theme/web/js/custom_script.js**
+### Example for Scroll header menu mobile LENSPOWER
+**1. Create file Magento_Theme/web/js/custom_header_script.js**
+
 **2. Create file Magento_Theme/templates/html/custom_script.phtml**
 ```php
 <script type="text/x-magento-init">
@@ -760,6 +762,48 @@ var config = {
     }
 </script>
 ```
+**3. Write JS for custom_header_script.js**
+**NOTE : Using Widget.**
+```javascript
+define([
+        "jquery",
+        'mage/translate'
+    ],
+    function ($, $t) {
+
+        'use strict';
+
+        $.widget('mage.headerScroll', { //============================= Declare a widget
+            _create: function () {
+                var self = this.element;
+                var startPos = $(".slider-container.slider-container-homepage").height() - 60;
+                if ($(document).width() < 768) {
+                    $(".page-header .header.content .logo").append("<a href='javascript:void(0)' id='stickyMenUSearchBut' class='sticky-menu-search-button'></a>");
+                    $("#stickyMenUSearchBut").click(function() {
+                        $(".page-header .header .block-search").slideToggle(300);
+                    });
+                }
+                $(window).on('scroll', function() {
+                    $('#stickyMenUSearchBut').hide();
+                    if ($(window).scrollTop() >= startPos) {
+                        $("body").addClass("has-sticky-menu");
+                        $(".page-header .header .block-search").hide();
+                        $('#stickyMenUSearchBut').show();
+                    } else {
+                        $('#stickyMenUSearchBut').hide();
+                        $("body").removeClass("has-sticky-menu");
+                        $(".page-header .header .block-search").show();
+                    }
+                });
+
+            },
+        });
+
+        return $.mage.headerScroll //============================= Return widget was declared
+    });
+
+```
+
 
 # Footer
 ### [Go Header](#front-end)
