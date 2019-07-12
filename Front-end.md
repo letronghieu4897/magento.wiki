@@ -19,6 +19,7 @@
 - **[16. Onestep checkout](#16onestep-checkout)**
 - **[17. Animation for add to cart](#17animation-for-add-to-cart)**
 - **[18. Override JS magento 2](#18override-js-magento-2)**
+- **[19. Add script for magento 2](#19add-script-for-magento-2)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -742,5 +743,23 @@ var config = {
     }
 };
 ```
+
+## 19.Add script for magento 2
+### [Go Header](#front-end)
+**1. Create file Magento_Theme/web/js/custom_script.js**
+**2. Create file Magento_Theme/templates/html/custom_script.phtml**
+```php
+<script type="text/x-magento-init">
+	{
+        "*": {   //======================================== APPLY FOR ALL ELEMENT
+           "Magento_Theme/js/custom_script": {}
+        }.
+        ".page-header" : { //======================================== USE FOR $.widget with this.element = .page-header DOM
+            "Magento_Theme/js/custom_header_script" : {}
+        }
+    }
+</script>
+```
+
 # Footer
 ### [Go Header](#front-end)
