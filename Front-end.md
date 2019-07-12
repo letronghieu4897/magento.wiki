@@ -17,6 +17,8 @@
 - **[14. Preference in di.xml](#14preference-in-dixml)**
 - **[15. Virtual Type](#15virtual-type)**
 - **[16. Onestep checkout](#16onestep-checkout)**
+- **[17. Animation for add to cart](#17animation-for-add-to-cart)**
+- **[18. Override JS magento 2](#18override-js-magento-2)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -717,6 +719,29 @@ Copy extension OnePageCheckout from BLF or Lenspower from Lenspower.
 [Need append more information]
 ```
 
+
+## 17.Animation for add to cart
+### [Go Header](#front-end)
+```php
+    app/code/Netpower/Lenspower/view/frontend/web/js/catalog-add-to-cart.js
+```
+
+## 18.Override JS magento 2
+### [Go Header](#front-end)
+**Check file requirejs-config.js of file need to override and copy Name or Path to your module in file requirejs-config.js**
+```javascript
+var config = {
+    map: {
+        '*': {
+            'Magento_Checkout/js/view/summary/abstract-total':'Netpower_Lenspower/js/view/checkout/summary/abstract-total',
+            configurableLens: 'Netpower_Lenspower/js/configurable',
+            packageLens: 'Netpower_Lenspower/js/package',
+            catalogAddToCart : 'Netpower_Lenspower/js/catalog-add-to-cart', 
+            // catalogAddToCart is a name of path for catalog-add-to-cart.js in core module
+        }
+    }
+};
+```
 
 # Footer
 ### [Go Header](#front-end)
