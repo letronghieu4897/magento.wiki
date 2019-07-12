@@ -62,6 +62,8 @@
 - **[14. Preference in di.xml](https://github.com/letronghieu4897/magento/wiki/Front-end#14preference-in-dixml)**
 - **[15. Virtual Type](https://github.com/letronghieu4897/magento/wiki/Front-end#15virtual-type)**
 - **[16. Onestep Checkout](https://github.com/letronghieu4897/magento/wiki/Front-end#16onestep-checkout)**
+- **[17. Animation for add to cart](https://github.com/letronghieu4897/magento/wiki/Front-end#17animation-for-add-to-cart)** 
+- **[18. Override JS magento 2](https://github.com/letronghieu4897/magento/wiki/Front-end#18override-js-magento-2)**
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
