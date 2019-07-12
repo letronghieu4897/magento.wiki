@@ -742,6 +742,5 @@ var config = {
     }
 };
 ```
-
 # Footer
 ### [Go Header](#front-end)
