@@ -8,6 +8,7 @@
 ### **[4.Error Redirect TOTO](#4-error-redirect-toto)**
 ### **[5.Error packet bigger than](#5-error-packet-bigger-than)**
 ### **[6.Frontend is not load theme](#6-frontend-is-not-load-theme)**
+### **[7.npm run gulp error](#7-npm-run-gulp-error)**
 
 *******
 
@@ -94,6 +95,13 @@ admin _______________________________________________________________________
 ._________________________________________________________________________
 
 ```
-
+## 7. npm run gulp error
+### [Go Header](#errors)
+```php
+[1]. Install nvm 
+[2]. Install multiple node version. Choose version node v8.3.0
+[3]. Copy file package.json from lenspower. 
+[4]. npm run gulp
+```
 # Footer 
 ### [Go Header](#errors)
