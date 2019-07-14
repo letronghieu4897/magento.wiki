@@ -147,7 +147,11 @@ yum install php72-php-fpm -y
 
 2. Change port of listen for each www.conf
 ```
-
+```php
+php70 composer.phar install
+php71 composer.phar install
+php72 composer.phar install
+```
 
 
 ## **6**. Upgrade Magento Version
