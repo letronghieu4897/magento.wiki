@@ -123,6 +123,31 @@ $ grep -rn "Word_to_need_find" [Folder]/
 	...
 ```
 
+```php
+yum install httpd -y
+yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
+yum install yum-utils -y
+yum install php56 -y
+yum install php70 -y
+yum install php71 -y
+yum install php72 -y
+yum install php56-php-fpm -y
+yum install php70-php-fpm -y
+yum install php71-php-fpm -y
+yum install php72-php-fpm -y
+
+
+
+1. find /etc/ -name "www.conf" // Finding file www.conf of php version 
+=> /opt/remi/php56/root/etc/php-fpm.d/www.conf
+=> /etc/opt/remi/php70/php-fpm.d/www.conf
+=> /etc/opt/remi/php71/php-fpm.d/www.conf
+=> /etc/opt/remi/php72/php-fpm.d/www.conf
+
+2. Change port of listen for each www.conf
+```
+
 
 
 ## **6**. Upgrade Magento Version
