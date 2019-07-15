@@ -136,6 +136,7 @@
 - **[3.SCP](https://github.com/letronghieu4897/magento/wiki/TOOLS#3-scp)**
 - **[4.HeidiSQL](https://github.com/letronghieu4897/magento/wiki/TOOLS#4-heidisql)**
 - **[5.WinSCP](https://github.com/letronghieu4897/magento/wiki/TOOLS#5-winscp)**
+- **[6.Sequel Pro](https://github.com/letronghieu4897/magento/wiki/TOOLS#6-sequel-pro)**
 ******
 [**XI.GIT**](https://github.com/letronghieu4897/magento/wiki/GIT)
 ******
