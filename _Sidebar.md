@@ -163,6 +163,8 @@
 [**XVI.ESTIMATE**](https://github.com/letronghieu4897/magento/wiki/ESTIMATE)
 ******
 [**XVI.DATABASE**](https://github.com/letronghieu4897/magento/wiki/DATABASE)
+- **[1. Replace Sensitive Data When Using Database From Production](https://github.com/letronghieu4897/magento/wiki/DATABASE#1-replace-sensitive-data-when-use-database-from-production)**
+
 ******
 [**XVII.EXCEL**](https://github.com/letronghieu4897/magento/wiki/EXCEL)
 
