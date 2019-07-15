@@ -6,6 +6,7 @@
 - **[3.SCP](#3-scp)**
 - **[4.HeidiSQL](#4-heidisql)**
 - **[5.WinSCP](#5-winscp)**
+- **[6.Sequel Pro](#6-sequel-pro)**
 
 *****
 
@@ -41,5 +42,13 @@ Insert IP -> Advance Setting
 => Save and connect
 ```
 
+# 6. Sequel Pro
+```php
+Using SSH
+- MYSQL : port 3306
+- SSH : port 22
+- user SSH : is user of server
+- user Mysql : user database
+```
 
 ### [Go Header](#tools)
