@@ -1,4 +1,4 @@
-![Front-end](https://varianto25.com/assets/img/wallpapers/front-end/social.jpg)
+![Front-end](https://frontendmasters.com/books/front-end-handbook/2018/images/spectrum.png)
 # Front-end
 ### [Go Footer](#footer)
 - **[1. Override Order Confirmation Email](#1override-order-confirmation-email)**
@@ -21,6 +21,7 @@
 - **[18. Override JS magento 2](#18override-js-magento-2)**
 - **[19. Add script for magento 2](#19add-script-for-magento-2)**
 - **[20. Product Detail](#20product-detail)**
+- **[21. KnockoutJS](#21knockoutjs)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -867,6 +868,147 @@ if ($_taxHelper->displayBothPrices()) {
 </span>
 ```
 
+# 21.KnockoutJS
+### [Go Header](#front-end)
+
+### 1.Click event - with Jquery
+```javascript
+/**
+ * Copyright 2019 Netpower, Inc. All rights reserved.
+ */
+
+/*global define*/
+define([
+    'jquery',
+    'underscore',
+    'Magento_Checkout/js/view/shipping',
+    'ko',
+    'Magento_Checkout/js/model/quote',
+    'Magento_Checkout/js/action/select-shipping-method',
+    'Magento_Checkout/js/action/set-shipping-information',
+    'Magento_Checkout/js/checkout-data',
+    'Magento_Checkout/js/action/get-totals',
+    'Magento_Checkout/js/model/address-converter',
+    'Magento_Customer/js/model/customer',
+    'Magento_Checkout/js/action/select-shipping-address',
+    'Magento_Customer/js/model/address-list',
+    'Netpower_OnePageCheckout/js/model/payment/is-loading',
+    'Netpower_OnePageCheckout/js/action/checkout/select-shipping-method'
+], function ($,
+             _,
+             Component,
+             ko,
+             quote,
+             selectShippingMethodAction,
+             setShippingInformationAction,
+             checkoutData,
+             getTotals,
+             addressConverter,
+             customer,
+             selectShippingAddress,
+             addressList,
+             paymentIsLoading,
+             onepageShippingMethod) {
+    'use strict';
+    var self;
+    return Component.extend({
+        defaults: {
+            template: 'Netpower_OnePageCheckout/checkout/shipping-method'
+        },
+        isAddressFormVisible: ko.observable(addressList().length === 0),
+        visible: ko.observable(true),
+        shippingRateGroup: ko.observable(),
+        shippingRate: ko.observable(),
+        setupListener: function () {
+            $('#onepage-checkout-shipping-method-additional-load').on('change', 'input', function () {
+                setShippingInformationAction();
+            });
+        },
+
+        initialize: function () {
+            self = this;
+            this._super();
+        },
+
+        /**
+         * Set shipping information handler
+         */
+        setShippingInformation: function () {
+            if (this.isAddressFormVisible()) {
+                var shippingAddress,
+                    addressData;
+                shippingAddress = quote.shippingAddress();
+                addressData = addressConverter.formAddressDataToQuoteAddress(
+                    this.source.get('shippingAddress')
+                );
+
+                for (var field in addressData) {
+                    if (addressData.hasOwnProperty(field) &&
+                        shippingAddress.hasOwnProperty(field) &&
+                        typeof addressData[field] !== 'function' &&
+                        _.isEqual(shippingAddress[field], addressData[field])
+                    ) {
+                        shippingAddress[field] = addressData[field];
+                    } else if (typeof addressData[field] !== 'function' && !_.isEqual(shippingAddress[field], addressData[field])) {
+                        shippingAddress = addressData;
+                        break;
+                    }
+                }
+
+                if (customer.isLoggedIn()) {
+                    shippingAddress.save_in_address_book = this.saveInAddressBook ? 1 : 0;
+                }
+
+                selectShippingAddress(shippingAddress);
+                if (customer.isLoggedIn()) {
+                    checkoutData.setNewCustomerShippingAddress(shippingAddress);
+                }
+
+            }
+
+            if (quote.shippingMethod()) {
+                paymentIsLoading.isLoading(true);
+                return setShippingInformationAction().always(function () {
+                    paymentIsLoading.isLoading(false);
+                });
+            } else {
+                return $.Deferred();
+            }
+        },
+
+        /**
+         * @param {Object} shippingMethod
+         * @return {Boolean}
+         */
+        selectShippingMethod: function (shippingMethod) {
+            self.setShippingInformation();
+            onepageShippingMethod(shippingMethod);
+            return true;
+        },
+// HERE ====================================================================================
+        setHeightForShippingMethod:  function() {
+            var self = $(this);
+            var setHeightElement = $('#checkout-step-shipping_method').find('.np-checkout-shipping-method').first();
+            if($(setHeightElement).hasClass('clear-max-height')) {
+                $(setHeightElement).removeClass('clear-max-height');
+            }
+            else {
+                $(setHeightElement).addClass('clear-max-height');
+            }
+        }
+    });
+});
+
+```
+**Using It**
+```html
+<div data-bind="click: setHeightForShippingMethod" class="read-more-information" id="js-read-more-information">
+    <a>
+        <span data-bind="i18n: 'More Shipping'"></span>
+    </a>
+</div>
+
+```
 
 # Footer
 ### [Go Header](#front-end)
