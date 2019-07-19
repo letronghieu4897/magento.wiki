@@ -20,6 +20,7 @@
 - **[17. Animation for add to cart](#17animation-for-add-to-cart)**
 - **[18. Override JS magento 2](#18override-js-magento-2)**
 - **[19. Add script for magento 2](#19add-script-for-magento-2)**
+- **[20. Product Detail](#20product-detail)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -802,6 +803,68 @@ define([
         return $.mage.headerScroll //============================= Return widget was declared
     });
 
+```
+
+## 20.Product Detail
+### [Go Header](#front-end)
+
+### 1. Price - Tax - Admin config
+```php
+app/design/frontend/Smartwave/porto_child/Magento_Catalog/templates/product/price/amount/default.phtml
+```
+```php
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+// @codingStandardsIgnoreFile
+
+?>
+
+<?php /** @var \Magento\Framework\Pricing\Render\Amount $block */ ?>
+<?php /** @var \Magento\Tax\Helper\Data $_taxHelper */ ?>
+<?php $_taxHelper = $this->helper('Magento\Tax\Helper\Data'); ?>
+<?php
+$labelTax = "";
+
+if ($_taxHelper->displayPriceIncludingTax()) {
+    $labelTax = strtolower($block->escapeHtml(__('Incl. Tax')));
+}
+
+if ($_taxHelper->displayPriceExcludingTax()) {
+    $labelTax = strtolower($block->escapeHtml(__('Excl. Tax')));
+}
+
+if ($_taxHelper->displayBothPrices()) {
+    $labelTax = strtolower($block->escapeHtml(__('Incl. Tax')));
+}
+?>
+
+<span class="price-container <?= /* @escapeNotVerified */ $block->getAdjustmentCssClasses() ?>"
+    <?= $block->getSchema() ? ' itemprop="offers" itemscope itemtype="http://schema.org/Offer"' : '' ?>>
+    <div class="adjustment-price">
+        <?php if ($block->hasAdjustmentsHtml()): ?>
+            <?= $block->getAdjustmentsHtml() ?>
+        <?php endif; ?>
+    </div>
+    <div class="price">
+        <?php if ($labelTax): ?>
+            <span class="price-label"><?= /* @escapeNotVerified */ $labelTax ?></span>
+        <?php endif; ?>
+        <span <?php if ($block->getPriceId()): ?> id="<?= /* @escapeNotVerified */ $block->getPriceId() ?>"<?php endif;?>
+            <?= ($block->getPriceDisplayLabel()) ? 'data-label="' . $block->getPriceDisplayLabel() . $block->getPriceDisplayInclExclTaxes() . '"' : '' ?>
+            data-price-amount="<?= /* @escapeNotVerified */ $block->getDisplayValue() ?>"
+            data-price-type="<?= /* @escapeNotVerified */ $block->getPriceType() ?>"
+            class="price-wrapper <?= /* @escapeNotVerified */ $block->getPriceWrapperCss() ?>"
+        ><?= /* @escapeNotVerified */ $block->formatCurrency($block->getDisplayValue(), (bool)$block->getIncludeContainer()) ?></span>
+        <?php if ($block->getSchema()): ?>
+            <meta itemprop="price" content="<?= /* @escapeNotVerified */ $block->getDisplayValue() ?>" />
+            <meta itemprop="priceCurrency" content="<?= /* @escapeNotVerified */ $block->getDisplayCurrencyCode() ?>" />
+        <?php endif; ?>
+    </div>
+</span>
 ```
 
 
