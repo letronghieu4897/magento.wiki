@@ -65,6 +65,9 @@
 - **[17. Animation for add to cart](https://github.com/letronghieu4897/magento/wiki/Front-end#17animation-for-add-to-cart)** 
 - **[18. Override JS magento 2](https://github.com/letronghieu4897/magento/wiki/Front-end#18override-js-magento-2)**
 - **[19. Add script for magento 2](https://github.com/letronghieu4897/magento/wiki/Front-end#19add-script-for-magento-2)**
+- **[20. Product Detail](https://github.com/letronghieu4897/magento/wiki/Front-end#20product-detail)**
+	- 1.Price - Tax - Admin Config
+
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
