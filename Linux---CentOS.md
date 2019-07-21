@@ -781,7 +781,9 @@ $ command -v nvm
 nvm
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
+// nvm ls-remote : Check all version of Node
 nvm install v11.14.0 //Install specific node version
+
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
 nvm use v11.14.0 // Choose specific node to use
