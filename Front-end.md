@@ -22,6 +22,7 @@
 - **[19. Add script for magento 2](#19add-script-for-magento-2)**
 - **[20. Product Detail](#20product-detail)**
 - **[21. KnockoutJS](#21knockoutjs)**
+- **[22. Template on JS file](#22template-on-js-file)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -1010,5 +1011,329 @@ define([
 
 ```
 
+## 22.Template on JS file
+### [Go Header](#front-end)
+
+### 1. Button -,+ on checkout (BLF)
+```php
+app/code/Netpower/OnePageCheckout/view/frontend/web/js/view/checkout/summary/item/details.js
+```
+```javascript
+/**
+ * Copyright 2019 Netpower, Inc. All rights reserved.
+ */
+
+define(
+    [
+        'jquery',
+        'uiComponent',
+        'mage/storage',
+        'Magento_Customer/js/customer-data',
+        'Magento_Checkout/js/action/get-totals',
+        'Magento_Checkout/js/model/totals',
+        'Magento_Checkout/js/model/quote',
+        'Netpower_OnePageCheckout/js/action/reload-shipping-method',
+        'Magento_Checkout/js/action/get-payment-information',
+        'Magento_Ui/js/modal/confirm',
+        'Magento_Ui/js/modal/alert',
+        'mage/translate',
+        'Magento_Catalog/js/price-utils'
+    ],
+    function (
+        $,
+        Component,
+        storage,
+        customerData,
+        getTotalsAction,
+        totals,
+        quote,
+        reloadShippingMethod,
+        getPaymentInformation,
+        confirm,
+        alertPopup,
+        Translate,
+        priceUtils
+    ) {
+        "use strict";
+        return Component.extend({
+
+
+            params: '',
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+            defaults: {
+                template: 'Netpower_OnePageCheckout/checkout/summary/item/details'
+            },
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+            getIndex: function(index) {
+                return index + ' ' + $.mage.__(' pcs.');
+            },
+
+            getValue: function(quoteItem) {
+                return quoteItem.name;
+            },
+
+            addQty: function (data) {
+                this.updateQty(data.item_id, 'update', data.qty + 1);
+            },
+
+            minusQty: function (data) {
+                this.updateQty(data.item_id, 'update', data.qty - 1);
+            },
+
+            updateNewQty: function (data) {
+                this.updateQty(data.item_id, 'update', data.qty);
+            },
+            
+            deleteItem: function (data) {
+                var self = this;
+                confirm({
+                    content: $.mage.__('Do you want to remove the item from cart?'),
+                    actions: {
+                        confirm: function () {
+                            self.updateQty(data.item_id, 'delete', '');
+                        },
+                        always: function (event) {
+                            event.stopImmediatePropagation();
+                        }
+                    }
+                });
+
+            },
+
+            showOverlay: function () {
+                $('body').trigger('processStart');
+            },
+
+            hideOverlay: function () {
+                $('body').trigger('processStop');
+            },
+
+            showPaymentOverlay: function () {
+                $('#control_overlay_payment').show();
+                $('#ajax-payment').show();
+            },
+
+            hidePaymentOverlay: function () {
+                $('#control_overlay_payment').hide();
+                $('#ajax-payment').hide();
+            },
+
+            updateTotal: function(point) {
+                var listReward = {
+                    '0': 'rewardpoint-earning',
+                    '1': 'rewardpoint-spending',
+                    '2': 'rewardpoint-use_point'
+                };
+                totals.isLoading(true);
+                $.ajax({
+                    url: rewardpointConfig.urlUpdateTotal,
+                    type: 'POST',
+                    data: {'reward_sales_rule': 'rate', 'reward_sales_point': point},
+                    complete: function (data) {
+                        var arrDataReward = $.map($.parseJSON(data.responseText), function (value, index) {
+                            return [value];
+                        });
+                        $.dataReward = arrDataReward;
+                        var deferred = $.Deferred();
+                        getPaymentInformation(deferred);
+                        $.when(deferred).done(function () {
+                            $.each(listReward, function (key, val) {
+                                $('tr.' + val).show();
+                                $('tr.' + val + ' td.amount span').text($.dataReward[key]);
+                            })
+                            totals.isLoading(false);
+                        });
+                    },
+                });
+            },
+
+            updateQty: function (itemId, type, qty) {
+                var params = {
+                    itemId: itemId,
+                    qty: qty,
+                    updateType: type
+                };
+                var self = this;
+                this.showOverlay();
+                storage.post(
+                    'onestepcheckout/quote/update',
+                    JSON.stringify(params),
+                    false
+                ).done(
+                    function (result) {
+                        var miniCart = $('[data-block="minicart"]');
+                        miniCart.trigger('contentLoading');
+                        customerData.reload('cart', true);
+                        miniCart.trigger('contentUpdated');
+                    }
+                ).fail(
+                    function (result) {
+
+                    }
+                ).always(
+                    function (result) {
+                        if (result.error) {
+                            alertPopup({
+                                content: Translate(result.error),
+                                autoOpen: true,
+                                clickableOverlay: true,
+                                focus: "",
+                                actions: {
+                                    always: function(){
+
+                                    }
+                                }
+                            });
+                        }
+
+                        if(result.cartEmpty || result.is_virtual){
+                            window.location.reload();
+                        }else{
+                            if (result.rewardpointsEarning) {
+                                $('tr.rewardpoint-earning td.amount span').text(result.rewardpointsEarning);
+                            }
+                            if (result.rewardpointsSpending) {
+                                $('tr.rewardpoint-spending td.amount span').text(result.rewardpointsSpending);
+                            }
+                            if (result.rewardpointsUsePoint) {
+                                $('tr.rewardpoint-use_point td.amount span').text(result.rewardpointsUsePoint);
+                            }
+                            if (result.affiliateDiscount) {
+                                $('tr td.amount span').each(function () {
+                                    if ($(this).data('th') == Translate('Affiliateplus Discount')) {
+                                        if (result.affiliateDiscount) {
+                                            $(this).text(priceUtils.formatPrice(result.affiliateDiscount, quote.getPriceFormat()));
+                                            $(this).show();
+                                        } else {
+                                            $(this).hide();
+                                        }
+
+                                    }
+                                })
+                            }
+                            if (result.getRulesJson && window.checkoutConfig.isCustomerLoggedIn) {
+                                var rewardSliderRules = $.parseJSON(result.getRulesJson).rate;
+                                var $range = $("#range_reward_point");
+                                var rewardpointConfig = result;
+                                rewardpointConfig.checkMaxpoint = parseInt(rewardpointConfig.checkMaxpoint);
+                                if(rewardpointConfig.checkMaxpoint){
+                                    self.updateTotal(rewardSliderRules.sliderOption.maxPoints);
+                                    $('#reward_sales_point').val(rewardSliderRules.sliderOption.maxPoints);
+                                }
+                                var slider = $range.data("ionRangeSlider");
+                                slider.update({
+                                    grid:true,
+                                    grid_num:((rewardSliderRules.sliderOption.maxPoints<4)?rewardSliderRules.sliderOption.maxPoints:4),
+                                    min:rewardSliderRules.sliderOption.minPoints,
+                                    max:rewardSliderRules.sliderOption.maxPoints,
+                                    step:rewardSliderRules.sliderOption.pointStep,
+                                    from:((rewardpointConfig.checkMaxpoint)?rewardSliderRules.sliderOption.maxPoints:rewardpointConfig.usePoint),
+                                    onUpdate: function (data) {
+                                        if(rewardSliderRules.sliderOption.maxPoints == data.from){
+                                            $('#reward_max_points_used').attr('checked','checked');
+                                        }else{
+                                            $('#reward_max_points_used').removeAttr('checked');
+                                        }
+                                        $("#reward_sales_point").val(data.from);
+                                        self.updateTotal(data.from);
+                                    }
+                                });
+                            }
+                            reloadShippingMethod();
+                            getPaymentInformation().done(function () {
+                                self.hideOverlay();
+                            });
+                        }
+
+                    }
+                );
+            }
+        });
+    }
+);
+
+```
+**Template file**
+```php
+app/code/Netpower/OnePageCheckout/view/frontend/web/template/checkout/summary/item/details.html
+```
+```html
+<!--
+/**
+ * Copyright 2019 Netpower, Inc. All rights reserved.
+ */
+-->
+
+<div class="before_details">
+    <!-- ko foreach: getRegion('before_details') -->
+        <!-- ko template: getTemplate() --><!-- /ko -->
+    <!-- /ko -->
+</div>
+<div class="product-item-details">
+    <!-- ko foreach: getRegion('top_details') -->
+    <!-- ko template: getTemplate() --><!-- /ko -->
+    <!-- /ko -->
+
+    <div class="product-item-inner">
+        <div class="product-item-name" data-bind="text: $parent.name"></div>
+    </div>
+
+    <!-- ko foreach: getRegion('additional_details') -->
+    <!-- ko template: getTemplate() --><!-- /ko -->
+    <!-- /ko -->
+
+    <!-- ko if: (JSON.parse($parent.options).length > 0)-->
+    <div class="product options" data-bind="mageInit: {'collapsible':{'openedState': 'active'}}">
+        <span data-role="title" class="toggle"><!-- ko i18n: 'View Details' --><!-- /ko --></span>
+        <div data-role="content" class="content">
+            <strong class="subtitle"><!-- ko i18n: 'Options Details' --><!-- /ko --></strong>
+            <div class="item-options">
+                <!--ko foreach: JSON.parse($parent.options)-->
+                <dl>
+                    <dt class="label" data-bind="text: label"></dt>
+                    <!-- ko if: ($data.full_view)-->
+                    <dd class="values" data-bind="html: full_view"></dd>
+                    <!-- /ko -->
+                    <!-- ko ifnot: ($data.full_view)-->
+                    <dd class="values" data-bind="html: value"></dd>
+                    <!-- /ko -->
+                </dl>
+                <!-- /ko -->
+            </div>
+        </div>
+    </div>
+    <!-- /ko -->
+
+    <!-- ko foreach: getRegion('bottom_details') -->
+    <!-- ko template: getTemplate() --><!-- /ko -->
+    <!-- /ko -->
+
+</div>
+
+<div class="details-qty">
+    <div class="product-item-head">
+        <span data-bind="i18n: 'Number of packages'"></span>
+    </div>
+    <div class="box-qty">
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+        <!--<select name="qty" data-bind="value: $parent.qty, event :{change: function(){updateNewQty($parent)}}, foreach: new Array(30)">-->
+            <!--<option data-bind="text: $parent.getIndex($index()+1), value: $index()+1"></option>-->
+        <!--</select>-->
+        <div data-change-type="minus" class="osc-minus" data-bind="click: function(){minusQty($parent)}">-</div>
+        <input class="qty qty-item-display" data-bind="value: $parent.qty, event :{change: function(){updateNewQty($parent)}}">
+        <div data-change-type="add" class="osc-add" data-bind="click: function(){addQty($parent)}">+</div>
+    </div>
+</div>
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+<div class="after_details">
+    <!-- ko foreach: getRegion('after_details') -->
+        <!-- ko template: getTemplate() --><!-- /ko -->
+    <!-- /ko -->
+</div>
+
+<div class="osc-delete" data-bind="click: function(){deleteItem($parent)}">
+    <span data-bind="i18n: 'Delete'"></span>
+</div>
+```
 # Footer
 ### [Go Header](#front-end)
