@@ -176,4 +176,4 @@
 - **[1. Open file format error](https://github.com/letronghieu4897/magento/wiki/EXCEL#1-open-file-format-error)**
 - **[2. Combine row with same value of any column](https://github.com/letronghieu4897/magento/wiki/EXCEL#2-combine-row-with-same-value-of-any-column)**
 - **[3. Merge 2 spreadSheets with key in one column same data](https://github.com/letronghieu4897/magento/wiki/EXCEL#3-merge-2-spreadsheets-with-key-in-one-column-same-data)**
-- **[4. Translate convert xls to csv](https://github.com/letronghieu4897/magento/wiki/EXCEL#3-merge-2-spreadsheets-with-key-in-one-column-same-data)**
+- **[4. Translate convert xls to csv](https://github.com/letronghieu4897/magento/wiki/EXCEL#4-translate-convert-xls-to-csv)**
