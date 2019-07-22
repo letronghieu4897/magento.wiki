@@ -4,6 +4,7 @@
 - **[1.Open file format error](#1-open-file-format-error)**
 - **[2.Combine row with same value of any column](#2-combine-row-with-same-value-of-any-column)**
 - **[3.Merge 2 spreadSheets with key in one column same data](#3-merge-2-spreadsheets-with-key-in-one-column-same-data)**
+- **[4.Translate convert xls to csv](#4-translate-convert-xls-to-csv)**
 *****
 
 ## 1. Open file format error
@@ -61,5 +62,12 @@ sku value
 6     B      #NA
 ```
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+## 4. Translate convert xls to csv
+### [Go Header](#excel)
+```bash
+=""""&A5&""""&","&""""&B5&""""
+```
+
 # FOOTER
 ### [Go Header](#excel)
