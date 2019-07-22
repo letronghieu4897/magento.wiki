@@ -67,7 +67,10 @@
 - **[19. Add script for magento 2](https://github.com/letronghieu4897/magento/wiki/Front-end#19add-script-for-magento-2)**
 - **[20. Product Detail](https://github.com/letronghieu4897/magento/wiki/Front-end#20product-detail)**
 	- 1.Price - Tax - Admin Config
-
+- **[21. KnockoutJS](https://github.com/letronghieu4897/magento/wiki/Front-end#21knockoutjs)**
+	- 1.Click event with Jquery
+- **[22. Template on JS file](https://github.com/letronghieu4897/magento/wiki/Front-end#22template-on-js-file)**
+	- 1.Button -,+ on checkout
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
