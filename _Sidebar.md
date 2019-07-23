@@ -149,6 +149,8 @@
 [**XII.Extension**](https://github.com/letronghieu4897/magento/wiki/Extension)
 - **[1.GHN](https://github.com/letronghieu4897/magento/wiki/Extension#1-ghn)**
 - **[2.Momo](https://github.com/letronghieu4897/magento/wiki/Extension#2-momo)**
+- **[3.Alipay](https://github.com/letronghieu4897/magento/wiki/Extension#3-alipay)**
+- **[4.Custom Stock Status](https://github.com/letronghieu4897/magento/wiki/Extension#4-custom-stock-status)**
 ******
 [**XIII.MYSQL**](https://github.com/letronghieu4897/magento/wiki/MYSQL)
 ******
