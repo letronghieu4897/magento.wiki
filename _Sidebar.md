@@ -182,5 +182,5 @@
 
 ******
 [**XVIII.WordPress**](https://github.com/letronghieu4897/magento/wiki/WordPress)
-- **[1. Get page from staging to production](https://github.com/letronghieu4897/magento/wiki/WordPress)**
+- **[1. Get page from staging to production](hhttps://github.com/letronghieu4897/magento/wiki/WordPress#1get-page-from-staging-to-production)**
 
