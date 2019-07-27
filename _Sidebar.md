@@ -71,6 +71,7 @@
 	- 1.Click event with Jquery
 - **[22. Template on JS file](https://github.com/letronghieu4897/magento/wiki/Front-end#22template-on-js-file)**
 	- 1.Button -,+ on checkout
+- **[23. Override mage/js file](https://github.com/letronghieu4897/magento/wiki/Front-end#23-override-mage-js-file)**
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
