@@ -23,6 +23,7 @@
 - **[20. Product Detail](#20product-detail)**
 - **[21. KnockoutJS](#21knockoutjs)**
 - **[22. Template on JS file](#22template-on-js-file)**
+- **[23.Override mage/js file](#23-override-mage-js-file)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -1335,5 +1336,15 @@ app/code/Netpower/OnePageCheckout/view/frontend/web/template/checkout/summary/it
     <span data-bind="i18n: 'Delete'"></span>
 </div>
 ```
+
+## 23. Override mage js file
+### [Go Header](#front-end)
+```php
+- Need override on theme (Not override on module)
+
+- /<Vendor>/<THEME>...
+```
+
+
 # Footer
 ### [Go Header](#front-end)
