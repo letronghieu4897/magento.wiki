@@ -9,6 +9,10 @@
 ```php
 1. Train Backup 
 - Having all things need to run site magento. (nginx, php, sample data, samba...)
+
+- Source in /usr/share/nginx/html/train
+
+- domain locale : training.local / desktop
 ```
 
 # Footer 
