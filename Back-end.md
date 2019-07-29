@@ -30,6 +30,7 @@
 - **[23. Install VIPPS](#23install-vipps)**
 - **[24. Export Data](#24export-data)**
 - **[25. getInstance](#25getinstance)**
+- **[26. get values of product attributes](#26get-values-of-product-attributes)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -1356,6 +1357,38 @@ Using for singleton pattern. Declare new one object if it not existed before. An
 
 ```
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+## 26.get values of product attributes
+### [Go Header](#back-end)
+```php
+EXAMPLE FOR GET ALL VALUES OF MANUFACTURER
+<?php
+namespace Netpower\Lenspower\Block\Attributes\Manufacturer;
+
+use Magento\Framework\View\Element\Template\Context;
+
+class Brands extends \Magento\Framework\View\Element\Template {
+    public function __construct(
+        Context $context,
+        array $data = []
+    ) {
+        parent::__construct($context, $data);
+    }
+
+    public function getAllValue() {
+        $products = \Magento\Framework\App\ObjectManager::getInstance();
+        $manufacturers = $products->get('\Magento\Catalog\Model\Product\Attribute\Repository')->get('manufacturer')->getOptions();
+        $values = [];
+        foreach ($manufacturers as $manufacturersOption) {
+            if ($manufacturersOption->getValue() != '') {
+                $values[$manufacturersOption->getValue()] = $manufacturersOption->getLabel();
+            }
+        }
+        return $values;
+    }
+}
+```
+
 
 # Footer
 ### [Go Header](#back-end)
