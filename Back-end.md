@@ -29,6 +29,7 @@
 - **[22. Add new products using tools](#22add-new-products-using-tools)**
 - **[23. Install VIPPS](#23install-vipps)**
 - **[24. Export Data](#24export-data)**
+- **[25. getInstance](#25getinstance)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -1344,6 +1345,15 @@ class Show{
 
 $show = new Show();
 $show->run();
+```
+
+## 25.getInstance
+### [Go Header](#back-end)
+```php
+class::getInstance(); 
+
+Using for singleton pattern. Declare new one object if it not existed before. And Using the Object is existing. (Only one object of getInstance exist and using).
+
 ```
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
