@@ -15,7 +15,7 @@
 - **[8.Allow PDF on WYSIWYG](#8-allow-pdf-on-wysiwyg)**
 - **[9.Add categories](#9-add-categories)**
 - **[10.Flow complete Order](#10-flow-complete-order)**
-
+- **[11.Add Block into Page content on admin](#11-add-block-into-page-content-on-admin)**
 ***
 
 ## 1. Create new Menu 
@@ -721,6 +721,15 @@ Status : new
 3. > Invoice : Submit Invoice 
 
 4. In Left Side choose Invoice > Credit Memo > Refund Offline/Refund
+```
+
+## 11. Add Block into Page content on admin
+### [Go Header](#admin-site)
+```php
+An Example 
+
+{{block class="Netpower\Lenspower\Block\Attributes\Manufacturer\Brands" name="attributes_manufacturer_brands" template="Netpower_Lenspower::attributes/brands.phtml"}}
+
 ```
 
 # Footer
