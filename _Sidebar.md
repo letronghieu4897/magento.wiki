@@ -73,6 +73,8 @@
 - **[22. Template on JS file](https://github.com/letronghieu4897/magento/wiki/Front-end#22template-on-js-file)**
 	- 1.Button -,+ on checkout
 - **[23. Override mage/js file](https://github.com/letronghieu4897/magento/wiki/Front-end#23-override-mage-js-file)**
+- **[24.Override widget js](https://github.com/letronghieu4897/magento/wiki/Front-end#24-override-widget-js)**
+- **[25.Get price to show on product list](https://github.com/letronghieu4897/magento/wiki/Front-end#25-get-price-to-show-on-product-list)**
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
