@@ -24,6 +24,7 @@
 - **[21. KnockoutJS](#21knockoutjs)**
 - **[22. Template on JS file](#22template-on-js-file)**
 - **[23.Override mage/js file](#23-override-mage-js-file)**
+- **[24.Override widget js](#24-override-widget-js)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -1345,6 +1346,30 @@ app/code/Netpower/OnePageCheckout/view/frontend/web/template/checkout/summary/it
 - /<Vendor>/<THEME>...
 ```
 
+## 24. Override widget js
+### [Go Header](#front-end)
+```php
+1. Declare on require-js
+
+2. create js file same path on require
+```
+```javascript
+EXAMPLE
+
+define([
+'jquery'
+], function($){
+  'use strict';
+  return function () {
+     $.widget('mage.validation', $.mage.validation, {
+       _listenFormValidate: function() {
+          this.element.on('invalid-form.validate', this.listenFormValidateHandler);
+       }
+     });
+     return $.mage.validation;
+   };
+});
+```
 
 # Footer
 ### [Go Header](#front-end)
