@@ -25,6 +25,7 @@
 - **[22. Template on JS file](#22template-on-js-file)**
 - **[23.Override mage/js file](#23-override-mage-js-file)**
 - **[24.Override widget js](#24-override-widget-js)**
+- **[25.Get price to show on product list](#25-get-price-to-show-on-product-list)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -1370,6 +1371,89 @@ define([
    };
 });
 ```
+
+## 25. Get price to show on product list
+### [Go Header](#front-end)
+```php
+<?php
+/**
+* Copyright © Magento, Inc. All rights reserved.
+* See COPYING.txt for license details.
+*/
+
+// @codingStandardsIgnoreFile
+
+?>
+
+<?php
+/** @var \Magento\Catalog\Pricing\Render\FinalPriceBox $block */
+
+/** ex: \Magento\Catalog\Pricing\Price\RegularPrice */
+/** @var \Magento\Framework\Pricing\Price\PriceInterface $priceModel */
+$priceModel = $block->getPriceType('regular_price');
+$productId = $block->getSaleableItem()->getId();
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+
+//Load product by product id
+$_product = $objectManager->create('Magento\Catalog\Model\Product')->load($productId);
+
+/** ex: \Magento\Catalog\Pricing\Price\FinalPrice */
+/** @var \Magento\Framework\Pricing\Price\PriceInterface $finalPriceModel */
+$finalPriceModel = $block->getPriceType('final_price');
+$idSuffix = $block->getIdSuffix() ? $block->getIdSuffix() : '';
+$schema = ($block->getZone() == 'item_view') ? true : false;
+==================== HERE ===============================================================
+//var_dump($finalPriceModel->getAmount()->getValue());
+//var_dump($priceModel->getAmount()->getValue());
+//var_dump($this->helper('\Magento\Catalog\Helper\Data')->getTaxPrice($_product, $finalPriceModel->getAmount()->getValue()));
+//var_dump($this->helper('\Magento\Catalog\Helper\Data')->getTaxPrice($_product, $priceModel->getAmount()->getValue()));
+====================================================================================
+?>
+<?php if ($block->hasSpecialPrice()): ?>
+
+   <span class="special-price">
+       <?php /* @escapeNotVerified */ echo $block->renderAmount($finalPriceModel->getAmount(), [
+           'display_label'     => __('Special Price'),
+           'price_id'          => $block->getPriceId('product-price-' . $idSuffix),
+           'price_type'        => 'finalPrice',
+           'include_container' => true,
+           'schema' => $schema
+       ]); ?>
+       <span class="old-price">
+           <?php /* @escapeNotVerified */ echo $block->renderAmount($priceModel->getAmount(), [
+               'display_label'     => __('Regular Price'),
+               'price_id'          => $block->getPriceId('old-price-' . $idSuffix),
+               'price_type'        => 'oldPrice',
+               'include_container' => true,
+               'skip_adjustments'  => true
+           ]); ?>
+       </span>
+   </span>
+
+
+<?php else: ?>
+   <?php /* @escapeNotVerified */ echo $block->renderAmount($finalPriceModel->getAmount(), [
+       'price_id'          => $block->getPriceId('product-price-' . $idSuffix),
+       'price_type'        => 'finalPrice',
+       'include_container' => true,
+       'schema' => $schema
+   ]); ?>
+<?php endif; ?>
+
+<?php if ($block->showMinimalPrice()): ?>
+   <?php if ($block->getUseLinkForAsLowAs()):?>
+       <a href="<?= /* @escapeNotVerified */ $block->getSaleableItem()->getProductUrl() ?>" class="minimal-price-link">
+           <?= /* @escapeNotVerified */ $block->renderAmountMinimal() ?>
+       </a>
+   <?php else:?>
+       <span class="minimal-price-link">
+           <?= /* @escapeNotVerified */ $block->renderAmountMinimal() ?>
+       </span>
+   <?php endif?>
+<?php endif; ?>
+```
+
+
 
 # Footer
 ### [Go Header](#front-end)
