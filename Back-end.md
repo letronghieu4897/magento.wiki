@@ -31,6 +31,7 @@
 - **[24. Export Data](#24export-data)**
 - **[25. getInstance](#25getinstance)**
 - **[26. get values of product attributes](#26get-values-of-product-attributes)**
+- **[27. Write javascript in phtml and using php variable](#27write-javascript-in-phtml-and-using-php-variable)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -1388,7 +1389,84 @@ class Brands extends \Magento\Framework\View\Element\Template {
     }
 }
 ```
+## 27.Write javascript in phtml and using php variable
+### [Go Header](#back-end)
+```phtml
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
 
+// @codingStandardsIgnoreFile
+
+?>
+
+<?php
+$productId = $block->getSaleableItem()->getId();
+/** @var \Magento\ConfigurableProduct\Pricing\Render\FinalPriceBox$block */
+
+/** @var \Magento\Framework\Pricing\Price\PriceInterface $priceModel */
+$priceModel = $block->getPriceType('regular_price');
+
+/** @var \Magento\Framework\Pricing\Price\PriceInterface $finalPriceModel */
+$finalPriceModel = $block->getPriceType('final_price');
+$idSuffix = $block->getIdSuffix() ? $block->getIdSuffix() : '';
+$schema = ($block->getZone() == 'item_view') ? true : false;
+?>
+<span class="normal-price">
+    <?php
+    $arguments = [
+        'display_label' => __('As low as'),
+        'price_id' => $block->getPriceId('product-price-' . $idSuffix),
+        'price_type' => 'finalPrice',
+        'include_container' => true,
+        'schema' => $schema,
+    ];
+    /* @noEscape */ echo $block->renderAmount($finalPriceModel->getAmount(), $arguments);
+    ?>
+</span>
+
+<?php if ($block->hasSpecialPrice()): ?>
+    <?php
+       $finalPriceSales = $finalPriceModel->getAmount()->getValue();
+       $originalPriceSales = $priceModel->getAmount()->getValue();
+       $salePricesRule = (100 - round(($finalPriceSales/$originalPriceSales)*100));
+       echo $product_labels = '<div class="product-labels configurable price-rule js-configurable-price-rule-label-'.$productId.'" ><div class="product-label sale-label">'.'-'.$salePricesRule.'%'.'</div></div>';
+
+   ?>
+    <span class="old-price sly-old-price no-display">
+        <?php /* @escapeNotVerified */ echo $block->renderAmount($priceModel->getAmount(), [
+            'display_label'     => __('Regular Price'),
+            'price_id'          => $block->getPriceId('old-price-' . $idSuffix),
+            'price_type'        => 'oldPrice',
+            'include_container' => true,
+            'skip_adjustments'  => true
+        ]); ?>
+    </span>
+<?php endif; ?>
+
+<?php if ($block->showMinimalPrice()): ?>
+    <?php if ($block->getUseLinkForAsLowAs()):?>
+        <a href="<?= /* @escapeNotVerified */ $block->getSaleableItem()->getProductUrl() ?>" class="minimal-price-link">
+            <?= /* @escapeNotVerified */ $block->renderAmountMinimal() ?>
+        </a>
+    <?php else:?>
+        <span class="minimal-price-link">
+            <?= /* @escapeNotVerified */ $block->renderAmountMinimal() ?>
+        </span>
+    <?php endif?>
+<?php endif; ?>
+
+=========================================================================================
+<script type="text/javascript">
+    require(['jquery'],
+        function($) {
+            console.log("<?php echo $productId ?>");
+        })
+</script>
+=========================================================================================
+```
 
 # Footer
 ### [Go Header](#back-end)
