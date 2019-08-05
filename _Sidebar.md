@@ -107,6 +107,7 @@
 - **[24. Export Data Product, Categories, Attachment... (TOTO)](https://github.com/letronghieu4897/magento/wiki/Back-end#24export-data)**
 - **[25. getInstance](https://github.com/letronghieu4897/magento/wiki/Back-end#25getinstance)**
 - **[26. Get values of product attributes](https://github.com/letronghieu4897/magento/wiki/Back-end#26get-values-of-product-attributes)**
+- **[27. Write javascript in phtml and using php variable](https://github.com/letronghieu4897/magento/wiki/Back-end#27write-javascript-in-phtml-and-using-php-variable)**
 ******
 [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
