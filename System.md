@@ -74,6 +74,9 @@ $logger->info($print);
 LINK WIKI : https://netpower.atlassian.net/wiki/spaces/M2/pages/109608961/Migrations
 ### [Go Header](#system)
 ```php
+NOTE : Using database default of Magento 2.
+```
+```php
 1. Install Migrate tool of Magento
 ```
 LINK DOWNLOAD: https://devdocs.magento.com/guides/v2.3/migration/migration-tool-install.html
