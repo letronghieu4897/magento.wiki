@@ -28,6 +28,7 @@
 - **[25.Get price to show on product list](#25-get-price-to-show-on-product-list)**
 - **[26.Show original price on product list of configurable product when apply price rule](#26-show-original-price-on-product-list-of-configurable-product-when-apply-price-rule)**
 - **[27.Show label sale price on product list of configurable product when apply price rule](#27-show-label-sale-price-on-product-list-of-configurable-product-when-apply-price-rule)**
+- **[28.Show label sale price on product detail AMASTY](#28-show-label-sale-price-on-product-detail-amasty)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -1607,7 +1608,13 @@ $schema = ($block->getZone() == 'item_view') ? true : false;
             }
         })
 </script>
-
 ```
+
+## 28. Show label sale price on product detail AMASTY
+### [Go Header](#front-end)
+```php
+INSTALL EXTENSION AMASTY PRODUCT LABEL
+```
+
 # Footer
 ### [Go Header](#front-end)
