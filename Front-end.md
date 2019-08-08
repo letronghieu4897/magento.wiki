@@ -27,6 +27,7 @@
 - **[24.Override widget js](#24-override-widget-js)**
 - **[25.Get price to show on product list](#25-get-price-to-show-on-product-list)**
 - **[26.Show original price on product list of configurable product when apply price rule](#26-show-original-price-on-product-list-of-configurable-product-when-apply-price-rule)**
+- **[27.Show label sale price on product list of configurable product when apply price rule](#27-show-label-sale-price-on-product-list-of-configurable-product-when-apply-price-rule)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -1457,6 +1458,8 @@ $schema = ($block->getZone() == 'item_view') ? true : false;
 ## 26. Show original price on product list of configurable product when apply price rule
 ### [Go Header](#front-end)
 ```phtml
+Magento_ConfigurableProduct/templates/product/price/final_price.phtml 
+
 <?php
 /**
  * Copyright © Magento, Inc. All rights reserved.
@@ -1519,6 +1522,92 @@ $schema = ($block->getZone() == 'item_view') ? true : false;
 
 ```
 
+## 27. Show label sale price on product list of configurable product when apply price rule
+### [Go Header](#front-end)
+```phtml
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
 
+// @codingStandardsIgnoreFile
+
+?>
+
+<?php
+$productId = $block->getSaleableItem()->getId();
+/** @var \Magento\ConfigurableProduct\Pricing\Render\FinalPriceBox$block */
+
+/** @var \Magento\Framework\Pricing\Price\PriceInterface $priceModel */
+$priceModel = $block->getPriceType('regular_price');
+
+/** @var \Magento\Framework\Pricing\Price\PriceInterface $finalPriceModel */
+$finalPriceModel = $block->getPriceType('final_price');
+$idSuffix = $block->getIdSuffix() ? $block->getIdSuffix() : '';
+$schema = ($block->getZone() == 'item_view') ? true : false;
+?>
+<span class="normal-price">
+    <?php
+    $arguments = [
+        'display_label' => __('As low as'),
+        'price_id' => $block->getPriceId('product-price-' . $idSuffix),
+        'price_type' => 'finalPrice',
+        'include_container' => true,
+        'schema' => $schema,
+    ];
+    /* @noEscape */ echo $block->renderAmount($finalPriceModel->getAmount(), $arguments);
+    ?>
+</span>
+
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+<?php if ($block->hasSpecialPrice()): ?>
+    <?php
+       $finalPriceSales = $finalPriceModel->getAmount()->getValue();
+       $originalPriceSales = $priceModel->getAmount()->getValue();
+       $salePricesRule = (100 - round(($finalPriceSales/$originalPriceSales)*100));
+       echo $product_labels = '<div class="product-labels configurable price-rule js-configurable-price-rule-label-'.$productId.'" ><div class="product-label sale-label">'.'-'.$salePricesRule.'%'.'</div></div>';
+
+   ?>
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+    <span class="old-price sly-old-price no-display">
+        <?php /* @escapeNotVerified */ echo $block->renderAmount($priceModel->getAmount(), [
+            'display_label'     => __('Regular Price'),
+            'price_id'          => $block->getPriceId('old-price-' . $idSuffix),
+            'price_type'        => 'oldPrice',
+            'include_container' => true,
+            'skip_adjustments'  => true
+        ]); ?>
+    </span>
+<?php endif; ?>
+
+<?php if ($block->showMinimalPrice()): ?>
+    <?php if ($block->getUseLinkForAsLowAs()):?>
+        <a href="<?= /* @escapeNotVerified */ $block->getSaleableItem()->getProductUrl() ?>" class="minimal-price-link">
+            <?= /* @escapeNotVerified */ $block->renderAmountMinimal() ?>
+        </a>
+    <?php else:?>
+        <span class="minimal-price-link">
+            <?= /* @escapeNotVerified */ $block->renderAmountMinimal() ?>
+        </span>
+    <?php endif?>
+<?php endif; ?>
+
+
+<script type="text/javascript">
+    require(['jquery'],
+        function($) {
+            var configurableProductSalePriceLabel = ".js-configurable-price-rule-label-" + "<?php echo $productId ?>";
+            var $productItemDetail = $(configurableProductSalePriceLabel).parent().parent();
+            var $productItemPhoto = $productItemDetail.siblings('.product-item-photo');
+            var $productLabelContainer = $productItemPhoto.children('.product-labels');
+            console.log($productLabelContainer.children('.product-label').hasClass('new-label'));
+            if($productLabelContainer.children('.product-label').hasClass('new-label')) {
+                $productLabelContainer.addClass("new-label-active");
+            }
+        })
+</script>
+
+```
 # Footer
 ### [Go Header](#front-end)
