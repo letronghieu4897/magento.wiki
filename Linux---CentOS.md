@@ -22,6 +22,7 @@
 - **[19.Upgrade Magento 2](#19-upgrade-magento-2)**
 - **[20.Multiple node version](#20-multiple-node-version)**
 - **[21.Move server](#21-move-server)**
+- **[22.Create file test.php on server](#22-create-file-testphp-on-server)**
 ***
 
 ## **1**. Change user 
@@ -898,6 +899,19 @@ Make regression test above step with multiple browser (Firefox / Chrome) and pri
 
 6.Other function will be long to project
 
+```
+
+### 22. Create file test.php on server
+### [Go Header](#linux-server)
+```php
+1. Create test.php in /pub 
+
+2. Fix file nginx.conf
+
+location ~ ^/(index|get|static|errors/report|errors/404|errors/503|health_check)\.php$
+
+add file name in here example for test.php
+location ~ ^/(index|get|static|errors/report|errors/404|errors/503|health_check|test)\.php$
 ```
 # Footer
 ### [Go Header](#linux-server)
