@@ -20,7 +20,8 @@
 - **[18.Alias for command line](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#18-alias-for-command-line)**
 - **[19. Upgrade Magento 2](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#19-upgrade-magento-2)**
 - **[20. Multiple Node version](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#20-multiple-node-version)**
-- **[21. Move Server Magento 1](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS/_edit#21-move-server)**
+- **[21. Move Server Magento 1](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#21-move-server)**
+- **[22.Create file test.php on server](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#22-create-file-testphp-on-server)**
 ******
 [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 - **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System#1-set-mode)**
