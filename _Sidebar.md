@@ -46,6 +46,7 @@
 - **[9. Add categories](https://github.com/letronghieu4897/magento/wiki/Admin-Site#9-add-categories)**
 - **[10.Flow complete Order](https://github.com/letronghieu4897/magento/wiki/Admin-Site#10-flow-complete-order)**
 - **[11.Add Block into Page content on admin](https://github.com/letronghieu4897/magento/wiki/Admin-Site#11-add-block-into-page-content-on-admin)**
+- **[12.Change password admin](https://github.com/letronghieu4897/magento/wiki/Admin-Site#12-change-password-admin)**
 ******
 [**IV.Front-end**](https://github.com/letronghieu4897/magento/wiki/Front-end) 
 - **[1. Override Order Confirmation Email](https://github.com/letronghieu4897/magento/wiki/Front-end#1override-order-confirmation-email)**
