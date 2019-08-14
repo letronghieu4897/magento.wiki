@@ -16,6 +16,7 @@
 - **[9.Add categories](#9-add-categories)**
 - **[10.Flow complete Order](#10-flow-complete-order)**
 - **[11.Add Block into Page content on admin](#11-add-block-into-page-content-on-admin)**
+- **[12.Change password admin](#12-change-password-admin)**
 ***
 
 ## 1. Create new Menu 
@@ -730,6 +731,14 @@ An Example
 
 {{block class="Netpower\Lenspower\Block\Attributes\Manufacturer\Brands" name="attributes_manufacturer_brands" template="Netpower_Lenspower::attributes/brands.phtml"}}
 
+```
+## 12. Change password admin
+### [Go Header](#admin-site)
+```bash
+UPDATE admin_user SET password = CONCAT(SHA2('xxxxxxxzW7MCNHISmT2', 256),':xxxxxxx:1') WHERE username = 'netpower';
+
+xxxxxxx : is key on app > etc > env.php
+zW7MCNHISmT2 : New password
 ```
 
 # Footer
