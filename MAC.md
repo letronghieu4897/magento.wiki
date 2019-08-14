@@ -1,9 +1,27 @@
 ![MAC](https://wallpapertag.com/wallpaper/full/1/1/6/234815-popular-apple-wallpapers-1920x1080.jpg)
 # MAC
 - **1**. XAMPP
+- **2**. Install NVM
 ***
 ## 1.XAMPP
 ```php
 1. Change in : xampp > conf > extra > httpd-vhosts.conf
 2. Change in conf > httpd.conf : DirectoryRoot.
+```
+
+## 2.Install NVM
+```php
+brew update
+brew install
+mkdir ~/.nvm
+vim ~/.bash_profile
+
+add : 
+export NVM_DIR=~/.nvm
+source $(brew --prefix nvm)/nvm.sh
+
+source ~/.bash_profile
+echo $NVM_DIR
+
+nvm install v10.7.0
 ```
