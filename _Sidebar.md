@@ -120,6 +120,7 @@
 ******
 [**VII.MAC**](https://github.com/letronghieu4897/magento/wiki/MAC)
 - **1. XAMPP**
+- **2. Install NVM**
 ******
 **VIII.TRAIN**
 - [**1. KnockoutJS**](https://github.com/letronghieu4897/magento/wiki/KnockoutJS)
