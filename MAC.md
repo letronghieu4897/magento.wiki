@@ -3,8 +3,8 @@
 - **1**. XAMPP
 - **2**. Install NVM
 - **3**. MAMP
- - **3.1** Connect database of MAMP
- - **3.2** Change PHP version
+   - **3.1** Connect database of MAMP
+   - **3.2** Change PHP version
 
 ***
 ## 1.XAMPP
