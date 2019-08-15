@@ -1099,9 +1099,19 @@ NOTE : Upload file with format csv : "sku","file"
 and format name of file is file.csv
 
 
+*NOTE : 
+-Remember upload Attachments and Images before import csv
+
+- Import Product : Run Dataflow - Profile
+- Import Categories, Images : Using Magmi Tools
+- Import Attachments : Using Admin import
+
+
+
+
 *************** USE Window SCP to upload file 
 --------------------- Attachments : /data/www/html/media/custom/uploaded/file
---------------------- Image products : 
+--------------------- Image products : /data/www/html/media/import
 ```
 **FILE EXCEL EXAMPLE** : [Google drive](https://drive.google.com/file/d/1zM8EghQxlQobeSZ6Q6mJG8kq1pvjQ1Nh/view?usp=sharing)
 
