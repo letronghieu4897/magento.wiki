@@ -2,6 +2,7 @@
 # MAC
 - **1**. XAMPP
 - **2**. Install NVM
+- **3**. MAMP
 ***
 ## 1.XAMPP
 ```php
@@ -24,4 +25,24 @@ source ~/.bash_profile
 echo $NVM_DIR
 
 nvm install v10.7.0
+```
+
+
+## 2.MAMP
+
+### 1.Connect database of MAMP
+```bash
+
+echo $PATH
+~
+ls -alh
+cat .bash_profile
+cp .bash_profile .bash_profile_backup
+locate mysql | less
+echo 'export
+PATH=$PATH:/Applications/MAMP/Library/bin' >> ~/.bash_profile
+source ~/.bash_profile
+echo $PATH
+mysql -u root -p root
+
 ```
