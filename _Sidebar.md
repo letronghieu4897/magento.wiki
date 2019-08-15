@@ -121,6 +121,9 @@
 [**VII.MAC**](https://github.com/letronghieu4897/magento/wiki/MAC)
 - **1. XAMPP**
 - **2. Install NVM**
+- **3. MAMP**
+   - 3.1 Connect database of MAMP
+   - 3.2 Change PHP version
 ******
 **VIII.TRAIN**
 - [**1. KnockoutJS**](https://github.com/letronghieu4897/magento/wiki/KnockoutJS)
