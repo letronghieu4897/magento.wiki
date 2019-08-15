@@ -3,6 +3,9 @@
 - **1**. XAMPP
 - **2**. Install NVM
 - **3**. MAMP
+ - **3.1** Connect database of MAMP
+ - **3.2** Change PHP version
+
 ***
 ## 1.XAMPP
 ```php
@@ -30,7 +33,7 @@ nvm install v10.7.0
 
 ## 2.MAMP
 
-### 1.Connect database of MAMP
+### 3.1 Connect database of MAMP
 ```bash
 
 echo $PATH
@@ -44,5 +47,17 @@ PATH=$PATH:/Applications/MAMP/Library/bin' >> ~/.bash_profile
 source ~/.bash_profile
 echo $PATH
 mysql -u root -p root
+
+```
+
+### 3.2 Change PHP version
+```php
+1. Open MAMP > Preference > PHP > choose php version
+
+2. vim ~/.bash_profile. Adding
+ export PATH=/Applications/MAMP/bin/php/php<version chosen above>/bin:$PATH
+
+3. source ~/.bash_profile
+
 
 ```
