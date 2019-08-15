@@ -1113,6 +1113,8 @@ and format name of file is file.csv
 --------------------- Attachments : /data/www/html/media/custom/uploaded/file
 --------------------- Image products : /data/www/html/media/import
 ```
+**LINK INSTRUCTION DETAIL** : [Googe Drive](https://drive.google.com/file/d/1wHeWH5Zw5cIa4eXGDqOHWe9q8McY3jP-/view?usp=sharing)
+
 **FILE EXCEL EXAMPLE** : [Google drive](https://drive.google.com/file/d/1zM8EghQxlQobeSZ6Q6mJG8kq1pvjQ1Nh/view?usp=sharing)
 
 ## 23.Install VIPPS (1hr)
