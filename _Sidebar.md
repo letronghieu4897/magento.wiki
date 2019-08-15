@@ -106,7 +106,7 @@
 - **[19. Di.xml dependency injection](https://github.com/letronghieu4897/magento/wiki/Back-end#19dixml-dependency-injection)**
 - **[20. Add Payment information into admin order](https://github.com/letronghieu4897/magento/wiki/Back-end#20add-payment-information-into-admin-order)**
 - **[21. Clear all discount price (Special price)](https://github.com/letronghieu4897/magento/wiki/Back-end#21clear-all-discount-price)**
-- **[22. Add new products using tools](https://github.com/letronghieu4897/magento/wiki/Back-end#22add-new-products-using-tools)**
+- **[22. Add new products using tools TOTO magento 1](https://github.com/letronghieu4897/magento/wiki/Back-end#22add-new-products-using-tools)**
 - **[23. Install VIPPS](https://github.com/letronghieu4897/magento/wiki/Back-end#23install-vipps)**
 - **[24. Export Data Product, Categories, Attachment... (TOTO)](https://github.com/letronghieu4897/magento/wiki/Back-end#24export-data)**
 - **[25. getInstance](https://github.com/letronghieu4897/magento/wiki/Back-end#25getinstance)**
