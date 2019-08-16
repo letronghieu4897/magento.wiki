@@ -1820,6 +1820,18 @@ class shippingMethodsActive extends \Magento\Framework\View\Element\Html\Select
 ## 30. Add template into html file by knockoutjs
 ### [Go Header](#front-end)
 **EXAMPLE OF BLF with Front-end 29. and Back-end 28**
+
+```php
+app/code/Netpower/OnePageCheckout/view/frontend/web/template/checkout/shipping-method.html
+```
+```html
+ <div class="custom-description-shipping-method">
+      <!-- ko foreach: $parent.getRegion('custom-description-shipping-method') -->
+      <!-- ko template: getTemplate() --><!-- /ko -->
+      <!-- /ko -->
+ </div>
+```
+******
 ```php
 app/code/Netpower/OnePageCheckout/view/frontend/layout/checkout_onepage_index.xml
 ```
