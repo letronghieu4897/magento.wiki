@@ -81,6 +81,7 @@
 - **[27.Show label sale price on product list of configurable product when apply price rule](https://github.com/letronghieu4897/magento/wiki/Front-end#27-show-label-sale-price-on-product-list-of-configurable-product-when-apply-price-rule)**
 - **[28.Show label sale price on product detail AMASTY](https://github.com/letronghieu4897/magento/wiki/Front-end#28-show-label-sale-price-on-product-detail-amasty)**
 - **[29.Add table field with add more field and multiple select on admin](https://github.com/letronghieu4897/magento/wiki/Front-end#29-add-table-field-with-add-more-field-and-multiple-select-on-admin)**
+- **[30.Add template into html file by knockoutjs](https://github.com/letronghieu4897/magento/wiki/Front-end#30-add-template-into-html-file-by-knockoutjs)**
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
