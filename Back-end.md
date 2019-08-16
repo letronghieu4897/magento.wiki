@@ -1482,7 +1482,7 @@ $schema = ($block->getZone() == 'item_view') ? true : false;
 ```
 ## 28.Get data from table with multiple select on admin by ConfigProvider
 ### [Go Header](#back-end)
-**EXAMPLE BLF with preference to Front-end** 
+**EXAMPLE BLF with preference to Front-end 29. Add table field with add more field and multiple select on admin** 
 ```php
 app/code/Netpower/OnePageCheckout/Helper/Data.php
 ```
