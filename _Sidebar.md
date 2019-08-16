@@ -79,6 +79,7 @@
 - **[25.Get price to show on product list](https://github.com/letronghieu4897/magento/wiki/Front-end#25-get-price-to-show-on-product-list)**
 - **[26. Show original price on product list of configurable product when apply price rule](https://github.com/letronghieu4897/magento/wiki/Front-end#26-show-original-price-on-product-list-of-configurable-product-when-apply-price-rule)**
 - **[27.Show label sale price on product list of configurable product when apply price rule](https://github.com/letronghieu4897/magento/wiki/Front-end#27-show-label-sale-price-on-product-list-of-configurable-product-when-apply-price-rule)**
+- **[29.Add table field with add more field and multiple select on admin](https://github.com/letronghieu4897/magento/wiki/Front-end#29-add-table-field-with-add-more-field-and-multiple-select-on-admin)**
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
