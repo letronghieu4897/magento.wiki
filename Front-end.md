@@ -30,6 +30,7 @@
 - **[27.Show label sale price on product list of configurable product when apply price rule](#27-show-label-sale-price-on-product-list-of-configurable-product-when-apply-price-rule)**
 - **[28.Show label sale price on product detail AMASTY](#28-show-label-sale-price-on-product-detail-amasty)**
 - **[29.Add table field with add more field and multiple select on admin](#29-add-table-field-with-add-more-field-and-multiple-select-on-admin)**
+- **[30.Add template into html file by knockoutjs](#30-add-template-into-html-file-by-knockoutjs)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -1815,6 +1816,79 @@ class shippingMethodsActive extends \Magento\Framework\View\Element\Html\Select
         return $this->setName($value);
     }
 }
+```
+## 30. Add template into html file by knockoutjs
+### [Go Header](#front-end)
+**EXAMPLE OF BLF with Front-end 29. and Back-end 28**
+```php
+app/code/Netpower/OnePageCheckout/view/frontend/layout/checkout_onepage_index.xml
+```
+```php
+<item name="shippingAddress" xsi:type="array">
+   <item name="children" xsi:type="array">
+   ... 
+   <item name="custom-description-shipping-method" xsi:type="array">
+      <item name="component" xsi:type="string">Netpower_OnePageCheckout/js/view/checkout/shipping-method-custom-description</item>
+      <item name="displayArea" xsi:type="string">custom-description-shipping-method</item>
+    </item>
+</item>
+
+component   : file script contain define template file html 
+displayArea : Area to display template
+```
+******
+```php
+app/code/Netpower/OnePageCheckout/view/frontend/web/js/view/checkout/shipping-method-custom-description.js
+```
+```javascript
+/**
+ * Copyright 2019 Netpower, Inc. All rights reserved.
+ */
+
+/*global define*/
+define([
+    'jquery',
+    'underscore',
+    'uiComponent',
+    'ko',
+
+], function ($,
+             _,
+             Component,
+             ko,
+             ) {
+    'use strict';
+    var self;
+    return Component.extend({
+        defaults: {
+            template: 'Netpower_OnePageCheckout/checkout/shipping/shipping-method-custom-description'
+        },
+        isAddressFormVisible: ko.observable(addressList().length === 0),
+        visible: ko.observable(true),
+        shippingRateGroup: ko.observable(),
+        shippingRate: ko.observable(),
+
+        initialize: function () {
+            self = this;
+            this._super();
+        },
+
+        getCustomDescription: function(shippingCode) {
+            console.log(shippingCode);
+            // var shippingCustom = window.checkoutConfig.shipping.shippingMethodsCustomDescription;
+            // return shippingCustom[shippingCode];
+        }
+    });
+});
+```
+******
+```php
+app/code/Netpower/OnePageCheckout/view/frontend/web/template/checkout/shipping/shipping-method-custom-description.html
+```
+```html
+<div class="">
+    <p data-bind="text: getCustomDescription(getMethod())"></p>
+</div>
 ```
 # Footer
 ### [Go Header](#front-end)
