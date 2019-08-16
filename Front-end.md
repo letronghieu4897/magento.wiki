@@ -29,6 +29,7 @@
 - **[26.Show original price on product list of configurable product when apply price rule](#26-show-original-price-on-product-list-of-configurable-product-when-apply-price-rule)**
 - **[27.Show label sale price on product list of configurable product when apply price rule](#27-show-label-sale-price-on-product-list-of-configurable-product-when-apply-price-rule)**
 - **[28.Show label sale price on product detail AMASTY](#28-show-label-sale-price-on-product-detail-amasty)**
+- **[29.Add table field with add more field and multiple select on admin](#29-add-table-field-with-add-more-field-and-multiple-select-on-admin)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -1615,6 +1616,205 @@ $schema = ($block->getZone() == 'item_view') ? true : false;
 ```php
 INSTALL EXTENSION AMASTY PRODUCT LABEL
 ```
+## 29. Add table field with add more field and multiple select on admin
+### [Go Header](#front-end)
+**Example on BLF for shipping methods**
+```php
+app/code/Netpower/Blf/etc/adminhtml/system.xml
+```
+```xml
+<?xml version="1.0" ?>
+<!--
+/**
+ * Copyright 2019 Netpower, Inc. All rights reserved.
+ */
+-->
 
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <tab id="netpower" sortOrder="0" translate="label">
+            <label>Netpower</label>
+        </tab>
+        <section id="blf" showInDefault="1" showInStore="1" showInWebsite="1" sortOrder="1"
+                 translate="label">
+            <label>Blf</label>
+            <resource>Netpower_Blf::config_netpower_settings</resource>
+            <tab>netpower</tab>
+            <group id="shipping" showInDefault="1" showInStore="1" showInWebsite="1" sortOrder="10" translate="label">
+                <label>Shipping</label>
+                <field id="shipping_methods_custom_text" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1"
+                       showInStore="1">
+                    <label>Shipping method and custom text</label>
+                    <frontend_model>Netpower\Blf\Block\Adminhtml\System\Config\ShippingMethodTextCustom</frontend_model>
+                    <backend_model>Magento\Config\Model\Config\Backend\Serialized\ArraySerialized</backend_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
+```
+******
+```php
+app/code/Netpower/Blf/Block/Adminhtml/System/Config/ShippingMethodTextCustom.php
+```
+```php
+<?php
+/**
+ *  Copyright 2019 Netpower. All rights reserved.
+ */
+
+namespace Netpower\Blf\Block\Adminhtml\System\Config;
+
+use Magento\Config\Block\System\Config\Form\Field\FieldArray\AbstractFieldArray;
+
+/**
+ * Class TopAttributes
+ * @package Netpower\Lenspower\Block\Adminhtml\System\Config
+ */
+class ShippingMethodTextCustom extends AbstractFieldArray
+{
+    protected $_itemRenderer;
+    protected $_itemRendererDefault;
+
+    /**
+     * @var bool
+     */
+    protected $_addAfter = TRUE;
+
+    /**
+     * @var
+     */
+    protected $_addButtonLabel;
+
+    /**
+     * Prepare to render the columns
+     */
+    protected function _prepareToRender()
+    {
+        $this->addColumn(
+            'shipping_id',
+            [
+                'label' => __('Shipping methods'),
+                'renderer' => $this->_getShippingMethodRenderer()
+            ]
+        );
+
+        $this->addColumn(
+            'attribute_label',
+            ['label' => __('Description')]
+        );
+
+        $this->_addAfter = FALSE;
+        $this->_addButtonLabel = __('Add');
+    }
+
+    /**\
+     * @return template
+     */
+    protected function _getShippingMethodRenderer() {
+        if (!$this->_itemRenderer) {
+            $this->_itemRenderer = $this->getLayout()->createBlock(
+                \Netpower\Blf\Block\Adminhtml\System\Config\Form\Field\shippingMethodsActive::class,
+                '',
+                [
+                    'data' => ['is_render_to_js_template' => true]
+                ]
+            );
+        }
+        return $this->_itemRenderer;
+    }
+
+    /**\
+     * @param \Magento\Framework\DataObject $row
+     * @throws \Magento\Framework\Exception\LocalizedException
+     */
+    protected function _prepareArrayRow(\Magento\Framework\DataObject $row)
+    {
+        $options = [];
+
+        if ($row->getData('shipping_id')) {
+            $options['option_' . $this->_getShippingMethodRenderer()->calcOptionHash($row->getData('shipping_id'))] = 'selected="selected"';
+        }
+        $row->setData('option_extra_attrs', $options);
+    }
+}
+```
+******
+```php
+app/code/Netpower/Blf/Block/Adminhtml/System/Config/Form/Field/shippingMethodsActive.php
+```
+```php
+<?php
+/**
+ *  Copyright 2019 Netpower. All rights reserved.
+ */
+
+namespace Netpower\Blf\Block\Adminhtml\System\Config\Form\Field;
+
+/**
+ * Class Attributes
+ * @package Netpower\Lenspower\Block\Adminhtml\System\Config\Form\Field
+ */
+class shippingMethodsActive extends \Magento\Framework\View\Element\Html\Select
+{
+    /**
+     * @var \Magento\Catalog\Model\ResourceModel\Product\Attribute\CollectionFactory
+     */
+    protected $collectionFactory;
+
+    /**
+     * Attributes constructor.
+     * @param \Magento\Framework\View\Element\Context $context
+     * @param \Magento\Catalog\Model\ResourceModel\Product\Attribute\CollectionFactory $collectionFactory
+     * @param array $data
+     */
+    public function __construct(
+        \Magento\Framework\View\Element\Context $context,
+        array $data = []
+    )
+    {
+        parent::__construct(
+            $context,
+            $data
+        );
+    }
+
+    /**
+     * @return string
+     */
+    public function _toHtml()
+    {
+        $objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+
+        $store = $objectManager->create('\Magento\Store\Model\StoreManagerInterface')->getStore();
+
+        /*
+         * Code to get list of active shipping methods
+         */
+        $activeCarriers = $objectManager->create('\Magento\Shipping\Model\Config')->getActiveCarriers($store);
+        $shippingMethodsArray = array();
+        foreach ($activeCarriers as $shippingCode => $shippingModel) {
+//            $shippingTitle = $objectManager->create('\Magento\Framework\App\Config\ScopeConfigInterface')->getValue('carriers/' . $shippingCode . '/title');
+            $shippingName = $objectManager->create('\Magento\Framework\App\Config\ScopeConfigInterface')->getValue('carriers/' . $shippingCode . '/name');
+            $shippingMethodsArray[$shippingCode] = array(
+                'label' => $shippingName,
+                'value' => $shippingCode
+            );
+            $this->addOption($shippingCode,  $shippingName);
+        }
+        return parent::_toHtml();
+    }
+
+    /**
+     * @param $value
+     * @return mixed
+     */
+    public function setInputName($value)
+    {
+        return $this->setName($value);
+    }
+}
+```
 # Footer
 ### [Go Header](#front-end)
