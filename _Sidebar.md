@@ -114,7 +114,8 @@
 - **[25. getInstance](https://github.com/letronghieu4897/magento/wiki/Back-end#25getinstance)**
 - **[26. Get values of product attributes](https://github.com/letronghieu4897/magento/wiki/Back-end#26get-values-of-product-attributes)**
 - **[27. Write javascript in phtml and using php variable](https://github.com/letronghieu4897/magento/wiki/Back-end#27write-javascript-in-phtml-and-using-php-variable)**
-- **[28.Show label sale price on product detail AMASTY](#28-show-label-sale-price-on-product-detail-amasty)**
+- **[28. Get data from table with multiple select on admin by ConfigProvider](https://github.com/letronghieu4897/magento/wiki/Back-end##28get-data-from-table-with-multiple-select-on-admin-by-configprovider)**
+
 ******
 [**VI.Windows**](https://github.com/letronghieu4897/magento/wiki/Window)
 - **[1. XAMPP](https://github.com/letronghieu4897/magento/wiki/Window#1-xampp)**
