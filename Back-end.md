@@ -32,6 +32,7 @@
 - **[25. getInstance](#25getinstance)**
 - **[26. get values of product attributes](#26get-values-of-product-attributes)**
 - **[27. Write javascript in phtml and using php variable](#27write-javascript-in-phtml-and-using-php-variable)**
+- **[28. Get data from table with multiple select on admin by ConfigProvider](#28get-data-from-table-with-multiple-select-on-admin-by-configprovider)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -1479,6 +1480,148 @@ $schema = ($block->getZone() == 'item_view') ? true : false;
 </script>
 =========================================================================================
 ```
+## 28.Get data from table with multiple select on admin by ConfigProvider
+### [Go Header](#back-end)
+**EXAMPLE BLF with preference to Front-end** 
+```php
+app/code/Netpower/OnePageCheckout/Helper/Data.php
+```
+```php
+<?php
+/**
+ * Copyright 2019 Netpower. All rights reserved.
+ */
 
+namespace Netpower\OnePageCheckout\Helper;
+
+use Magento\Framework\App\Helper\Context;
+use Magento\Store\Model\ScopeInterface;
+use Magento\Checkout\Model\Session;
+
+/**
+ * Class Data
+ * @package Netpower\Lenspower\Helper
+ */
+class Data extends \Magento\Framework\App\Helper\AbstractHelper
+{
+    CONST XML_SHIPPING_CUSTOM_DESCRIPTION_PATH = 'onepage_checkout/shipping/shipping_methods_custom_text';
+    protected $shippingMethodsCustomDescription = [];
+
+    /**
+     * @param null $storeId
+     * @return array
+     */
+    public function getShippingMethodsCustomDescriptionValues($storeId = null)
+    {
+        if (!$this->shippingMethodsCustomDescription) {
+            $configs = $this->scopeConfig->getValue(
+                self::XML_SHIPPING_CUSTOM_DESCRIPTION_PATH,
+                ScopeInterface::SCOPE_STORE,
+                $storeId
+            );
+
+            if (!$configs) {
+                return $this->shippingMethodsCustomDescription;
+            }
+
+            $configs = json_decode($configs, true);
+            $args = [];
+            foreach ($configs as $field) {
+                $args[] = [
+                    'shipping_id' => $field['shipping_id'],
+                    'custom_description' => $field['custom_description'],
+                ];
+            }
+
+            $this->shippingMethodsCustomDescription = $args;
+        }
+
+        return $this->shippingMethodsCustomDescription;
+    }
+}
+```
+******
+```php
+app/code/Netpower/OnePageCheckout/Model/Checkout/OnepageConfigProvider.php
+```
+```php
+<?php
+/**
+ * Copyright 2019 Netpower. All rights reserved.
+ */
+
+namespace Netpower\OnePageCheckout\Model\Checkout;
+
+use Magento\Checkout\Model\ConfigProviderInterface;
+use Netpower\OnePageCheckout\Helper\Data;
+use Magento\Framework\UrlInterface;
+
+/**
+ * Class OnepageConfigProvider
+ * @package Netpower\OnePageCheckout\Model\Checkout
+ */
+class OnepageConfigProvider implements ConfigProviderInterface
+{
+    /**
+     * Url Builder
+     *
+     * @var UrlInterface
+     */
+    protected $urlBuilder;
+
+    /**
+     * @var Data
+     */
+    protected $dataHelper;
+
+    /**
+     * KcoConfigProvider constructor.
+     * @param UrlInterface $urlBuilder
+     */
+    public function __construct(
+        UrlInterface $urlBuilder,
+        Data $dataHelper
+    )
+    {
+        $this->urlBuilder = $urlBuilder;
+        $this->dataHelper = $dataHelper;
+    }
+
+    /**
+     * Get JS config
+     *
+     * @return array
+     * @throws \Klarna\KcoCore\Exception
+     * @throws \Magento\Framework\Exception\NoSuchEntityException
+     */
+    public function getConfig()
+    {
+        return [
+            'onepage' => [
+                'methodUrl' => $this->getUrl('checkout/onepage/saveShippingMethod')
+            ],
+            'shipping' => [
+                'shippingMethodsCustomDescription' => $this->dataHelper->getShippingMethodsCustomDescriptionValues()
+            ]
+        ];
+    }
+
+    /**
+     * Generate url by route and parameters
+     *
+     * @param string $route
+     * @param array $params
+     * @return string
+     */
+    private function getUrl($route = '', array $params = [])
+    {
+        return $this->urlBuilder->getUrl($route, $params);
+    }
+}
+```
+******
+```php
+window.checkoutConfig : on console to test
+```
 # Footer
 ### [Go Header](#back-end)
