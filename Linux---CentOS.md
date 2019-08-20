@@ -916,7 +916,8 @@ location ~ ^/(index|get|static|errors/report|errors/404|errors/503|health_check|
 ```
 ## 23. Set new webstore magento 1 multiple store url
 ### [Go Header](#linux-server)
-**EXAMPLE for Byraservice** 
+**EXAMPLE for Byraservice : https://bat.webshop.byraservice.no** 
+
 **[TASK](https://netpower.atlassian.net/browse/SUP-1083)**
 
 **1. Create new webstore and get webstore CODE (System > Manage stores)**
