@@ -23,6 +23,7 @@
 - **[20.Multiple node version](#20-multiple-node-version)**
 - **[21.Move server](#21-move-server)**
 - **[22.Create file test.php on server](#22-create-file-testphp-on-server)**
+- **[23.Set new webstore magento 1 multiple store url](#23-set-new-webstore-magento-1-multiple-store-url)**
 ***
 
 ## **1**. Change user 
@@ -913,5 +914,25 @@ location ~ ^/(index|get|static|errors/report|errors/404|errors/503|health_check)
 add file name in here example for test.php
 location ~ ^/(index|get|static|errors/report|errors/404|errors/503|health_check|test)\.php$
 ```
+## 23. Set new webstore magento 1 multiple store url
+### [Go Header](#linux-server)
+**EXAMPLE for Byraservice** 
+**[TASK](https://netpower.atlassian.net/browse/SUP-1083)**
+
+**1. Create new webstore and get webstore CODE (System > Manage stores)**
+
+**2. .htaccess**
+```php
+SetEnvIf Host .*bat\.* MAGE_RUN_CODE=bat
+SetEnvIf Host .*bat\.* MAGE_RUN_TYPE=website
+```
+**3. location.nginx.conf**
+```php
+if ($host ~* ^(www.)?bat\.(.*)$) {
+    set $MAGE_RUN_CODE bat;
+    set $MAGE_RUN_TYPE website;
+}
+```
+
 # Footer
 ### [Go Header](#linux-server)
