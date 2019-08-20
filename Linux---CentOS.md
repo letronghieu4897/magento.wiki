@@ -933,6 +933,7 @@ if ($host ~* ^(www.)?bat\.(.*)$) {
     set $MAGE_RUN_TYPE website;
 }
 ```
+**4. systemctl reload nginx**
 
 # Footer
 ### [Go Header](#linux-server)
