@@ -22,6 +22,7 @@
 - **[20. Multiple Node version](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#20-multiple-node-version)**
 - **[21. Move Server Magento 1](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#21-move-server)**
 - **[22.Create file test.php on server](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#22-create-file-testphp-on-server)**
+- **[23.Setup Magento 1 source project](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#23-setup-magento-1-source-project)**
 ******
 [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 - **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System#1-set-mode)**
