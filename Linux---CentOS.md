@@ -24,6 +24,7 @@
 - **[21.Move server](#21-move-server)**
 - **[22.Create file test.php on server](#22-create-file-testphp-on-server)**
 - **[23.Set new webstore magento 1 multiple store url](#23-set-new-webstore-magento-1-multiple-store-url)**
+- **[24.Setup Magento 1 source project](#24-setup-magento-1-source-project)**
 ***
 
 ## **1**. Change user 
@@ -935,6 +936,19 @@ if ($host ~* ^(www.)?bat\.(.*)$) {
 }
 ```
 **4. systemctl reload nginx**
+
+
+## 24. Setup Magento 1 source project
+### [Go Header](#linux-server)
+```php
+1. Copy file local.xml.local => local.xml
+
+2. Set vhost for xampp 
+
+3. Set host on host file
+
+4. Restart xampp
+```
 
 # Footer
 ### [Go Header](#linux-server)
