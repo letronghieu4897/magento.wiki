@@ -947,7 +947,9 @@ if ($host ~* ^(www.)?bat\.(.*)$) {
 
 3. Set host on host file
 
-4. Restart xampp
+4. copy .htaccess
+
+5. Restart xampp
 ```
 
 # Footer
