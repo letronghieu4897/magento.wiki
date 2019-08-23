@@ -84,6 +84,7 @@
 - **[28.Show label sale price on product detail AMASTY](https://github.com/letronghieu4897/magento/wiki/Front-end#28-show-label-sale-price-on-product-detail-amasty)**
 - **[29.Add table field with add more field and multiple select on admin](https://github.com/letronghieu4897/magento/wiki/Front-end#29-add-table-field-with-add-more-field-and-multiple-select-on-admin)**
 - **[30.Add template into html file by knockoutjs](https://github.com/letronghieu4897/magento/wiki/Front-end#30-add-template-into-html-file-by-knockoutjs)**
+- **[31.Create widget to get best seller](https://github.com/letronghieu4897/magento/wiki/Front-end/_edit#31-create-widget-to-get-best-seller)
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
