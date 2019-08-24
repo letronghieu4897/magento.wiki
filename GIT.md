@@ -3,7 +3,7 @@
 
 ### [Go Footer](#footer)
 - **[1.Change branch name](#1-change-branch-name)**
-
+- **[2.Config CLI color for git](#2-config-cli-color-for-git)**
 *****
 ## 1. Change branch name
 ### [Go Header](#git)
@@ -22,6 +22,22 @@ Finally, push the <new_name> local branch and reset the upstream branch
 4. git push origin -u <new_name>
 That’s it. At this point, you have successfully renamed your local and remote Git branch.
 
+```
+
+## 2. Config CLI color for git
+### [Go Header](#git)
+```bash
+cd ~
+git clone https://github.com/magicmonty/bash-git-prompt.git .bash-git-prompt --depth=1
+```
+```bash
+vim ~/.bashrc 
+
+# ADD in endline
+GIT_PROMPT_ONLY_IN_REPO=1
+source ~/.bash-git-prompt/gitprompt.sh
+
+[[ -s ~/.bashrc ]] && source ~/.bashrc
 ```
 
 # Footer
