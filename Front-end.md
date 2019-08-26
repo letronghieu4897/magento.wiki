@@ -32,6 +32,7 @@
 - **[29.Add table field with add more field and multiple select on admin](#29-add-table-field-with-add-more-field-and-multiple-select-on-admin)**
 - **[30.Add template into html file by knockoutjs](#30-add-template-into-html-file-by-knockoutjs)**
 - **[31.Create widget to get best seller](#31-create-widget-to-get-best-seller)**
+- **[32.Change Copyright year static to dynamic year](#32-change-copyright-year-static-to-dynamic-year)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -2597,6 +2598,21 @@ require([
 **4.Add widget on admin**
 ```php
 Add widget by WYSIWYG > Choose name of widget was created
+```
+## 32. Change Copyright year static to dynamic year
+### [Go Header](#front-end)
+**app/design/frontend/Webbhuset/Holte/Magento_Theme/templates/html/copyright.phtml**
+```phtml
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+?>
+<small class="copyright">
+    <span><?= /* @escapeNotVerified */ preg_replace('/(^|\s)(\d{4})(\s|$)/m', " ".date('Y'). " ", $block->getCopyright()); ?></span>
+</small>
+
 ```
 
 # Footer
