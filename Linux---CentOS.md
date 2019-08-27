@@ -25,6 +25,7 @@
 - **[22.Create file test.php on server](#22-create-file-testphp-on-server)**
 - **[23.Set new webstore magento 1 multiple store url](#23-set-new-webstore-magento-1-multiple-store-url)**
 - **[24.Setup Magento 1 source project](#24-setup-magento-1-source-project)**
+- **[25.Set color for folder and file on command line](#25-set-color-for-folder-and-file-on-command-line)**
 ***
 
 ## **1**. Change user 
@@ -951,6 +952,16 @@ if ($host ~* ^(www.)?bat\.(.*)$) {
 
 5. Restart xampp
 ```
+## 25. Set color for folder and file on command line
+### [Go Header](#linux-server)
+```bash
+$ vim ~/.bashrc
+export LS_OPTIONS='--color=auto'
+eval "$(dircolors -b)"
+alias ls='ls $LS_OPTIONS'
 
+source ~/.bashrc
+
+```
 # Footer
 ### [Go Header](#linux-server)
