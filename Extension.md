@@ -6,6 +6,7 @@
 - **[2.Momo](#2-momo)**
 - **[3.Alipay](#3-alipay)**
 - **[4.Custom Stock Status](#4-custom-stock-status)**
+- **[5.Klarna](#5-klarna)**
 *****
 
 ## <img src="https://is3-ssl.mzstatic.com/image/thumb/Purple118/v4/13/c7/cd/13c7cd06-f48a-703c-2200-c4c11b8d06c0/source/512x512bb.jpg" width="30" height="30" alt="GHN">[1. GHN](https://bitbucket.org/netpowerweb/magento-2-ghn/src/master/)
