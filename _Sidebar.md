@@ -215,4 +215,4 @@
 - **[1. Virtual Machine](https://github.com/letronghieu4897/magento/wiki/Training-on-MacOS#1virtual-machine)**
 *****
 [**XX.Javascript**](https://github.com/letronghieu4897/magento/wiki/Javascript)
-
+- **[1. Foreach Object in Javascript](https://github.com/letronghieu4897/magento/wiki/Javascript/_edit#1-foreach-object-in-javascript)**
