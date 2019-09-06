@@ -57,5 +57,11 @@ composer.lock
 - Stores > attributes > product > custom_stock_status (id)
 ```
 
+## 5. Klarna
+### 1. Config Shipping method within iframe klarna
+```php
+Store > Configuration > Sales > Checkout > Klarna > Shipping in Iframe
+```
+
 # Footer
 ### [Go Header](#extension)
