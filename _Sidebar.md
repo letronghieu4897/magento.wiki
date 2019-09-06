@@ -213,3 +213,6 @@
 *****
 [**XIX.Training on MacOS**](https://github.com/letronghieu4897/magento/wiki/Training-on-MacOS)
 - **[1. Virtual Machine](https://github.com/letronghieu4897/magento/wiki/Training-on-MacOS#1virtual-machine)**
+*****
+[**XX.Javascript**](https://github.com/letronghieu4897/magento/wiki/Javascript)
+
