@@ -33,6 +33,7 @@
 - **[30.Add template into html file by knockoutjs](#30-add-template-into-html-file-by-knockoutjs)**
 - **[31.Create widget to get best seller](#31-create-widget-to-get-best-seller)**
 - **[32.Change Copyright year static to dynamic year](#32-change-copyright-year-static-to-dynamic-year)**
+- **[33.Change font for magento 2](#33-change-font-for-magento-2)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -2615,5 +2616,146 @@ Add widget by WYSIWYG > Choose name of widget was created
 
 ```
 
+## 33. Change font for magento 2 [Link Video](https://www.youtube.com/watch?v=sdoYJuhHBfo)
+### [Go Header](#front-end)
+```php
+1. app/design/frontend/<your_vendor_name>/<your_theme_name>/web/css/source/_typography.less
+copy from vendor/magento/theme-frontend-blank/web/css/source/_typography.less
+
+2. app/design/frontend/<your_vendor_name>/<your_theme_name>/web/css/source/_variables.less
+copy from vendor/magento/theme-frontend-luma/web/css/source/_variables.less
+```
+**app/design/frontend/<your_vendor_name>/<your_theme_name>/web/css/source/_typography.less**
+```less
+// /**
+//  * Copyright © Magento, Inc. All rights reserved.
+//  * See COPYING.txt for license details.
+//  */
+
+//
+//  Common
+//  _____________________________________________
+
+& when (@media-common = true) {
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+GOOGLE FONT : <link href="https://fonts.googleapis.com/css?family=Manjari&display=swap" rel="stylesheet">
+copy https://fonts.googleapis.com/css?family=Manjari and path to url to get code
+paste code above to override code below.
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+
+    .lib-font-face(
+        @family-name: @font-family-name__base,
+        @font-path: '@{baseDir}fonts/opensans/light/opensans-300',
+        @font-weight: 300,
+        @font-style: normal
+    );
+
+    .lib-font-face(
+        @family-name: @font-family-name__base,
+        @font-path: '@{baseDir}fonts/opensans/regular/opensans-400',
+        @font-weight: 400,
+        @font-style: normal
+    );
+
+    .lib-font-face(
+        @family-name: @font-family-name__base,
+        @font-path: '@{baseDir}fonts/opensans/semibold/opensans-600',
+        @font-weight: 600,
+        @font-style: normal
+    );
+
+    .lib-font-face(
+        @family-name: @font-family-name__base,
+        @font-path: '@{baseDir}fonts/opensans/bold/opensans-700',
+        @font-weight: 700,
+        @font-style: normal
+    );
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+}
+
+//
+//  Desktop
+//  _____________________________________________
+
+.media-width(@extremum, @break) when (@extremum = 'min') and (@break = @screen__m) {
+    h1 {
+        .lib-css(font-size, @h1__font-size-desktop);
+        .lib-css(margin-bottom, @h1__margin-bottom__desktop);
+    }
+}
+
+//
+//  Common
+//  _____________________________________________
+
+& when (@media-common = true) {
+    .items {
+        .lib-list-reset-styles();
+    }
+}
+
+```
+**app/design/frontend/<your_vendor_name>/<your_theme_name>/web/css/source/_variables.less**
+```less
+// /**
+//  * Copyright © Magento, Inc. All rights reserved.
+//  * See COPYING.txt for license details.
+//  */
+
+//
+//  Luma theme variables
+//  _____________________________________________
+
+//
+//  Typography
+//  ---------------------------------------------
+
+//  Fonts
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+GOOGLE FONT : font-family: 'Manjari', sans-serif;
+fix same font-family of google
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+
+
+@font-family-name__base: 'Manjari';
+@font-family__base: @font-family-name__base, @font-family__sans-serif;
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+
+//  Colors nesting
+@page__background-color: @color-white;
+
+//
+//  Icons
+//  ---------------------------------------------
+
+@icon-success: '\e60e';
+@icon-error: '\e61f';
+@icon-edit: '\e601';
+@icon-print: '\e624';
+@icon-star-empty: '\e625';
+@icon-download: '\e626';
+@icon-private: '\e629';
+@icon-present: '\e62a';
+@icon-gift-registry: '\e62b';
+
+@icon-calendar__font-size: 23px;
+
+//
+//  Sidebar
+//  ---------------------------------------------
+
+@sidebar__background-color: @color-white-smoke; // Used in cart sidebar, Checkout sidebar, Tier Prices, My account navigation, Rating block background
+
+//
+//  Sidebar blocks
+//  ---------------------------------------------
+
+@block-items__counter__color: @color-gray43;
+
+```
+```php
+php bin/magento setup:upgrade
+php bin/magento cache:clean
+```
 # Footer
 ### [Go Header](#front-end)
