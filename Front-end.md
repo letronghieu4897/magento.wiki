@@ -2616,7 +2616,8 @@ Add widget by WYSIWYG > Choose name of widget was created
 
 ```
 
-## 33. Change font for magento 2 [Link Video](https://www.youtube.com/watch?v=sdoYJuhHBfo)
+## 33. Change font for magento 2
+## [Link Video](https://www.youtube.com/watch?v=sdoYJuhHBfo) 
 ### [Go Header](#front-end)
 ```php
 1. app/design/frontend/<your_vendor_name>/<your_theme_name>/web/css/source/_typography.less
