@@ -85,8 +85,9 @@
 - **[28.Show label sale price on product detail AMASTY](https://github.com/letronghieu4897/magento/wiki/Front-end#28-show-label-sale-price-on-product-detail-amasty)**
 - **[29.Add table field with add more field and multiple select on admin](https://github.com/letronghieu4897/magento/wiki/Front-end#29-add-table-field-with-add-more-field-and-multiple-select-on-admin)**
 - **[30.Add template into html file by knockoutjs](https://github.com/letronghieu4897/magento/wiki/Front-end#30-add-template-into-html-file-by-knockoutjs)**
-- **[31.Create widget to get best seller](https://github.com/letronghieu4897/magento/wiki/Front-end/_edit#31-create-widget-to-get-best-seller)**
-- **[32.Change copyright year static to dynamic year](https://github.com/letronghieu4897/magento/wiki/Front-end/_edit#32-change-copyright-year-static-to-dynamic-year)**
+- **[31.Create widget to get best seller](https://github.com/letronghieu4897/magento/wiki/Front-end#31-create-widget-to-get-best-seller)**
+- **[32.Change copyright year static to dynamic year](https://github.com/letronghieu4897/magento/wiki/Front-end#32-change-copyright-year-static-to-dynamic-year)**
+- **[33.Change font for magento 2](https://github.com/letronghieu4897/magento/wiki/Front-end#33-change-font-for-magento-2)**
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
@@ -216,5 +217,5 @@
 - **[1. Virtual Machine](https://github.com/letronghieu4897/magento/wiki/Training-on-MacOS#1virtual-machine)**
 *****
 [**XX.Javascript**](https://github.com/letronghieu4897/magento/wiki/Javascript)
-- **[1. Foreach Object in Javascript](https://github.com/letronghieu4897/magento/wiki/Javascript/_edit#1-foreach-object-in-javascript)**
-- **[2.REST API on Javascript](https://github.com/letronghieu4897/magento/wiki/Javascript/_edit#2-rest-api-on-javascript)**
+- **[1. Foreach Object in Javascript](https://github.com/letronghieu4897/magento/wiki/Javascript#1-foreach-object-in-javascript)**
+- **[2.REST API on Javascript](https://github.com/letronghieu4897/magento/wiki/Javascript#2-rest-api-on-javascript)**
