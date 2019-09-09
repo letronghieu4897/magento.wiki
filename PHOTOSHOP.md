@@ -1,4 +1,4 @@
-![Front-end](https://frontendmasters.com/books/front-end-handbook/2018/images/spectrum.png)
+![Photoshop](https://wallpaperbro.com/img/47728.jpg)
 # PHOTOSHOP
 ### [Go Footer](#footer)
 - **[1.Increase trial day for photoshop 2018](#1-increase-trial-day-for-photoshop-2018)**
