@@ -219,3 +219,6 @@
 [**XX.Javascript**](https://github.com/letronghieu4897/magento/wiki/Javascript)
 - **[1. Foreach Object in Javascript](https://github.com/letronghieu4897/magento/wiki/Javascript#1-foreach-object-in-javascript)**
 - **[2.REST API on Javascript](https://github.com/letronghieu4897/magento/wiki/Javascript#2-rest-api-on-javascript)**
+*****
+[**XXI.PHOTOSHOP**](https://github.com/letronghieu4897/magento/wiki/PHOTOSHOP)
+
