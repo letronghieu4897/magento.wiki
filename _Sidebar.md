@@ -221,4 +221,4 @@
 - **[2.REST API on Javascript](https://github.com/letronghieu4897/magento/wiki/Javascript#2-rest-api-on-javascript)**
 *****
 [**XXI.PHOTOSHOP**](https://github.com/letronghieu4897/magento/wiki/PHOTOSHOP)
-
+- **[1.Increase trial day for photoshop 2018](https://github.com/letronghieu4897/magento/wiki/PHOTOSHOP#1-increase-trial-day-for-photoshop-2018)**
