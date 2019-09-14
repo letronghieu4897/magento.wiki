@@ -3,6 +3,7 @@
 ### [Go Footer](#footer)
 - **[1.Foreach Object in javascript](#1-foreach-object-in-javascript)**
 - **[2.REST API on Javascript](#2-rest-api-on-javascript)**
+- **[3.Apply function knockoutJS after render](#3-apply-function-knockoutjs-after-render)**
 
 *** 
 ## 1. Foreach Object in javascript
@@ -117,8 +118,22 @@ define([
         }
     });
 });
-
-
 ```
+
+## 3. Apply function knockoutJS after render
+### [Go Header](#javascript)
+**app/code/Netpower/OnePageCheckout/view/frontend/web/template/checkout/payments/list.html**
+```html
+css: {disabled: $parent.afterRenderApply()},
+```
+
+**app/code/Netpower/OnePageCheckout/view/frontend/web/js/view/checkout/payments/list.js**
+```javascript
+afterRenderApply : function() {
+           $("#payment-method-tab .payment-tab-title .title:first-child").removeClass('inactive');
+           $("#payment-method-tab .payment-tab-title .title:first-child").addClass('active');
+       },
+```
+**It will be applied when html render to data-bind css: {disabled: $parent.afterRenderApply()}. Function inside {} will run don't need call.**
 # Footer
 ### [Go Header](#javascript)
