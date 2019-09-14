@@ -219,6 +219,8 @@
 [**XX.Javascript**](https://github.com/letronghieu4897/magento/wiki/Javascript)
 - **[1. Foreach Object in Javascript](https://github.com/letronghieu4897/magento/wiki/Javascript#1-foreach-object-in-javascript)**
 - **[2.REST API on Javascript](https://github.com/letronghieu4897/magento/wiki/Javascript#2-rest-api-on-javascript)**
+- **[3.Apply function knockoutJS after render](https://github.com/letronghieu4897/magento/wiki/Javascript#3-apply-function-knockoutjs-after-render)**
+
 *****
 [**XXI.PHOTOSHOP**](https://github.com/letronghieu4897/magento/wiki/PHOTOSHOP)
 - **[1.Increase trial day for photoshop 2018](https://github.com/letronghieu4897/magento/wiki/PHOTOSHOP#1-increase-trial-day-for-photoshop-2018)**
