@@ -4,6 +4,7 @@
 ### **[1. Collection dump sql select](#1collection-dump-sql-select)**
 ### **[2. Collection filter value on column](#2collection-filter-value-on-column)**
 ### **[3. Add extension Netpower Base to show block/container on inspect](#3add-extension-netpower-base)**
+### **[4. getData from Repository class](#4getdata-from-repository-class)**
 ***
 
 ## **1**.Collection dump sql select
@@ -33,6 +34,14 @@ EXAMPLE : collectionFactory $collection;
 2. php bin/magento setup:upgrade
 ```
 
+## 4.getData from Repository class
+### [Go Header](#debug)
+```php
+$products = \Magento\Framework\App\ObjectManager::getInstance();
 
+$attribute = $products->get('\Magento\Catalog\Model\Product\Attribute\Repository')->get($attributeCodeItem)->getData();
+
+var_dump($attribute);
+```
 # Footer
 ### [Go Header](#debug)
