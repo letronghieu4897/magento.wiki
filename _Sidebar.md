@@ -224,3 +224,5 @@
 *****
 [**XXI.PHOTOSHOP**](https://github.com/letronghieu4897/magento/wiki/PHOTOSHOP)
 - **[1.Increase trial day for photoshop 2018](https://github.com/letronghieu4897/magento/wiki/PHOTOSHOP#1-increase-trial-day-for-photoshop-2018)**
+*****
+[**XXII.Third Party**](https://github.com/letronghieu4897/magento/wiki/Third-party)
