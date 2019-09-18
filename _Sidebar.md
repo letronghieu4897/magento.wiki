@@ -197,6 +197,7 @@
 - **[2. Collection filter value on column](https://github.com/letronghieu4897/magento/wiki/DEBUG#2collection-filter-value-on-column)**
 - **[3. Add Extension Netpower Base to show block/container on Inspect](https://github.com/letronghieu4897/magento/wiki/DEBUG#3add-extension-netpower-base)**
  **[4. getData from Repository class](https://github.com/letronghieu4897/magento/wiki/DEBUG#4getdata-from-repository-class)**
+**[5. Magento 2.3 Page 404 errors with FPC enabled](https://github.com/letronghieu4897/magento/wiki/DEBUG#5magento-23-page-404-errors-with-fpc-enabled)**
 ******
 [**XVI.ESTIMATE**](https://github.com/letronghieu4897/magento/wiki/ESTIMATE)
 ******
