@@ -4,6 +4,7 @@
 ### [Go Footer](#footer)
 - **[1.Change branch name](#1-change-branch-name)**
 - **[2.Config CLI color for git](#2-config-cli-color-for-git)**
+- **[3.Save username password into git](#3-save-username-password-into-git)**
 *****
 ## 1. Change branch name
 ### [Go Header](#git)
@@ -39,6 +40,9 @@ source ~/.bash-git-prompt/gitprompt.sh
 
 [[ -s ~/.bashrc ]] && source ~/.bashrc
 ```
-
+## 3. Save username password into git
+```php
+git config --global credential.helper store
+```
 # Footer
 ### [Go Header](#git)
