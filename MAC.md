@@ -5,6 +5,8 @@
 - **3**. MAMP
    - **3.1** Connect database of MAMP
    - **3.2** Change PHP version
+- **4**. Setup Server On Mac
+
 
 ***
 ## 1.XAMPP
@@ -58,6 +60,23 @@ mysql -u root -p root
  export PATH=/Applications/MAMP/bin/php/php<version chosen above>/bin:$PATH
 
 3. source ~/.bash_profile
+
+## 4. Setup Server On Mac
+**1. Install php 7.2**
+https://vyspiansky.github.io/2018/11/08/set-up-php-7.2-on-macos-mojave-with-homebrew/
+
+**NOTE**
+```
+/usr/local/etc/php/7.2/
+
+/usr/local/etc/nginx/
+
+/usr/local/var/log/nginx/
+
+brew services start php
+
+sudo -s nginx reload
+```
 
 
 ```
