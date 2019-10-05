@@ -134,6 +134,7 @@
 - **3. MAMP**
    - 3.1 Connect database of MAMP
    - 3.2 Change PHP version
+- **4. Setup Server On Mac**
 ******
 **VIII.TRAIN**
 - [**1. KnockoutJS**](https://github.com/letronghieu4897/magento/wiki/KnockoutJS)
