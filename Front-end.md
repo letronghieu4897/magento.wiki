@@ -35,6 +35,7 @@
 - **[32.Change Copyright year static to dynamic year](#32-change-copyright-year-static-to-dynamic-year)**
 - **[33.Change font for magento 2](#33-change-font-for-magento-2)**
 - **[34.Setup Grunt for magento 2](#34-setup-grunt-for-magento-2)**
+- **[35.Get image path of theme](#35-get-image-path-of-theme)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -2830,5 +2831,9 @@ pub/static/frontend/<Vendor>/<theme>/<locale>
 grunt watch: This command is used to start the grunt tool to track the changes done in the main files like .less and re-compiles into CSS files.
 
 ```
+
+## 35. Get image path of theme 
+**$block->getViewFileUrl('images/demo.jpg');**
+
 # Footer
 ### [Go Header](#front-end)
