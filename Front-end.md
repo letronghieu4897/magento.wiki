@@ -37,6 +37,7 @@
 - **[34.Setup Grunt for magento 2](#34-setup-grunt-for-magento-2)**
 - **[35.Get image path of theme](#35-get-image-path-of-theme)**
 - **[36.Translate generate for theme i18n](#36-translate-generate-for-theme-i18n)**
+- **[37.Add custom link into header link](#37-add-custom-link-into-header-link)**
 ***  
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -2840,6 +2841,20 @@ grunt watch: This command is used to start the grunt tool to track the changes d
 ## 36. Translate generate for theme i18n
 ```bash
  php bin/magento i18n:collect-phrases --output="app/design/frontend/<Vendor>/<Theme>/i18n/en_US.csv" app/design/frontend/<Vendor>/<Theme>
+```
+
+## 37. Add custom link into header link
+**app/design/frontend/<Vendor>/<Theme>/Magento_Theme/layout/default.xml**
+```xml
+<referenceBlock name="header.links">
+           <block class="Magento\Framework\View\Element\Html\Link" name="add-new-header-link" after="-">
+               <arguments>
+                   <argument name="label" xsi:type="string" translate="true">Contact Us</argument>
+                   <argument name="path" xsi:type="string" translate="true">contact-us</argument>
+               </arguments>
+           </block>
+        </referenceBlock>
+
 ```
 # Footer
 ### [Go Header](#front-end)
