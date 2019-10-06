@@ -89,6 +89,7 @@
 - **[32.Change copyright year static to dynamic year](https://github.com/letronghieu4897/magento/wiki/Front-end#32-change-copyright-year-static-to-dynamic-year)**
 - **[33.Change font for magento 2](https://github.com/letronghieu4897/magento/wiki/Front-end#33-change-font-for-magento-2)**
 - **[34.Setup Grunt for magento 2](https://github.com/letronghieu4897/magento/wiki/Front-end#34-setup-grunt-for-magento-2)**
+- **[35.Get image path of theme](https://github.com/letronghieu4897/magento/wiki/Front-end#35-get-image-path-of-theme)**
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
