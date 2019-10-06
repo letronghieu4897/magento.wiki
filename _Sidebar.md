@@ -88,6 +88,7 @@
 - **[31.Create widget to get best seller](https://github.com/letronghieu4897/magento/wiki/Front-end#31-create-widget-to-get-best-seller)**
 - **[32.Change copyright year static to dynamic year](https://github.com/letronghieu4897/magento/wiki/Front-end#32-change-copyright-year-static-to-dynamic-year)**
 - **[33.Change font for magento 2](https://github.com/letronghieu4897/magento/wiki/Front-end#33-change-font-for-magento-2)**
+- **[34.Setup Grunt for magento 2](https://github.com/letronghieu4897/magento/wiki/Front-end#34-setup-grunt-for-magento-2)**
 ******
 [**V.Back-end**](https://github.com/letronghieu4897/magento/wiki/Back-end) 
 - **[1. Install Database or Schema](https://github.com/letronghieu4897/magento/wiki/Back-end#1install-database-or-schema)**
