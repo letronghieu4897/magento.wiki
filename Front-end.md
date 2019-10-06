@@ -34,6 +34,7 @@
 - **[31.Create widget to get best seller](#31-create-widget-to-get-best-seller)**
 - **[32.Change Copyright year static to dynamic year](#32-change-copyright-year-static-to-dynamic-year)**
 - **[33.Change font for magento 2](#33-change-font-for-magento-2)**
+- **[34.Setup Grunt for magento 2](#34-setup-grunt-for-magento-2)**
 *** 
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -2757,6 +2758,77 @@ fix same font-family of google
 ```php
 php bin/magento setup:upgrade
 php bin/magento cache:clean
+```
+
+# 34. Setup Grunt for magento 2
+[https://aureatelabs.com/magento-2/how-to-use-grunt-in-magento-2/](https://aureatelabs.com/magento-2/how-to-use-grunt-in-magento-2/)
+
+**dev/tools/grunt/configs/local-themes.js**
+```javascrip
+
+
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+'use strict';
+
+/**
+ * Define Themes
+ *
+ * area: area, one of (frontend|adminhtml|doc),
+ * name: theme name in format Vendor/theme-name,
+ * locale: locale,
+ * files: [
+ * 'css/styles-m',
+ * 'css/styles-l'
+ * ],
+ * dsl: dynamic stylesheet language (less|sass)
+ *
+ */
+module.exports = {
+    grunt: {
+    area: 'frontend',
+        name: 'Hieu/Grunt',
+        locale: 'en_US',
+        files: [
+        'css/hieu'
+    ],
+        dsl: 'less'
+}
+};
+```
+
+**app/design/frontend/Hieu/Grunt/web/css/hieu.less**
+
+**app/design/frontend/Hieu/Grunt/Magento_Theme/layout/default.xml**
+```xml
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<page layout="3columns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <head>
+        <css src="css/hieu.css" />
+    </head>
+</page>
+```
+
+```php
+grunt clean: This command removes static files related to your theme in both pub/static and var directories.
+
+grunt exec: This one republishes source files symlinks to
+pub/static/frontend/<Vendor>/<theme>/<locale>
+
+grunt less: This command compiles all the css file using the symlinks in this location
+pub/static/frontend/<Vendor>/<theme>/<locale>
+
+grunt watch: This command is used to start the grunt tool to track the changes done in the main files like .less and re-compiles into CSS files.
+
 ```
 # Footer
 ### [Go Header](#front-end)
