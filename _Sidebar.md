@@ -178,6 +178,7 @@
 [**XI.GIT**](https://github.com/letronghieu4897/magento/wiki/GIT)
 - **[1.Change branch name](https://github.com/letronghieu4897/magento/wiki/GIT#1-change-branch-name)**
 - **[2.Config CLI color for GIT](https://github.com/letronghieu4897/magento/wiki/GIT#2-config-cli-color-for-git)**
+- **[3.Save username password into git](https://github.com/letronghieu4897/magento/wiki/GIT#3-save-username-password-into-git)**
 ******
 [**XII.Extension**](https://github.com/letronghieu4897/magento/wiki/Extension)
 - **[1.GHN](https://github.com/letronghieu4897/magento/wiki/Extension#1-ghn)**
