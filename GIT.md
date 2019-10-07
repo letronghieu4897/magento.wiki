@@ -5,6 +5,7 @@
 - **[1.Change branch name](#1-change-branch-name)**
 - **[2.Config CLI color for git](#2-config-cli-color-for-git)**
 - **[3.Save username password into git](#3-save-username-password-into-git)**
+- **[4.Change branch name](#4-change-branch-name)**
 *****
 ## 1. Change branch name
 ### [Go Header](#git)
@@ -43,6 +44,14 @@ source ~/.bash-git-prompt/gitprompt.sh
 ## 3. Save username password into git
 ```php
 git config --global credential.helper store
+```
+
+## 4. Change branch name 
+**[https://www.hostinger.com/tutorials/how-to-rename-a-git-branch/](https://www.hostinger.com/tutorials/how-to-rename-a-git-branch/)**
+```
+git branch -m new-name
+
+git push origin :old-name new-name
 ```
 # Footer
 ### [Go Header](#git)
