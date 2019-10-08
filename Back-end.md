@@ -33,6 +33,7 @@
 - **[26. get values of product attributes](#26get-values-of-product-attributes)**
 - **[27. Write javascript in phtml and using php variable](#27write-javascript-in-phtml-and-using-php-variable)**
 - **[28. Get data from table with multiple select on admin by ConfigProvider](#28get-data-from-table-with-multiple-select-on-admin-by-configprovider)**
+- **[29. Get value product attribute select box of current product](#29get-value-product-attribute-select-box-of-current-product)**
 ***
 ## 1.Install Database or Schema
 ### [Go Header](#back-end)
@@ -1622,6 +1623,21 @@ class OnepageConfigProvider implements ConfigProviderInterface
 ******
 ```php
 window.checkoutConfig : on console to test
+```
+
+## 29.Get value product attribute select box of current product
+```php
+<?php
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$product = $objectManager->get('Magento\Framework\Registry')->registry('current_product');
+$attributeCode = "delivery_time";
+$value = $product->getResource()->getAttribute($attributeCode)->getFrontend()->getValue($product);
+
+?>
+<div class="delivery-time-wrapper">
+<p class="delivery-time"><?= __($value); ?></p>
+</div>
+
 ```
 # Footer
 ### [Go Header](#back-end)
