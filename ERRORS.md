@@ -9,6 +9,7 @@
 ### **[5.Error packet bigger than](#5-error-packet-bigger-than)**
 ### **[6.Frontend is not load theme](#6-frontend-is-not-load-theme)**
 ### **[7.npm run gulp error](#7-npm-run-gulp-error)**
+### **[8.Error 403 Forbidden when setup magento 2](#8-error-403-forbidden-when-setup-magento-2)**
 
 *******
 
@@ -158,5 +159,18 @@ admin _______________________________________________________________________
     }
 }
 ```
+
+## 8. Error 403 Forbidden when setup magento 2
+### [Go Header](#errors)
+**nginx.conf**
+```php
+fastcgi_split_path_info ^(/update/index.php)(/.+)$;
+
+			Or
+
+fastcgi_split_path_info ^(.+?\.php)(/.*)$;
+
+```
+
 # Footer 
 ### [Go Header](#errors)
