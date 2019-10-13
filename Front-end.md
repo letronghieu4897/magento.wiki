@@ -2875,7 +2875,7 @@ grunt clean && grunt exec && grunt less && grunt watch
 </page>
 ```
 
-**5. Check result : magento.local:35729/
+**5. Check result : magento.local:35729/**
 ```php
 It'll show :
 
