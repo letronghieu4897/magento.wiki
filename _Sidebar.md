@@ -198,6 +198,7 @@
 - **[5. Error packet bigger than](https://github.com/letronghieu4897/magento/wiki/ERRORS#5-error-packet-bigger-than)**
 - **[6. Frontend is not load theme](https://github.com/letronghieu4897/magento/wiki/ERRORS#6-frontend-is-not-load-theme)**
 - **[7. nmp run gulp error](https://github.com/letronghieu4897/magento/wiki/ERRORS#7-npm-run-gulp-error)**
+- **[8. Error 403 Forbidden when setup magento 2](https://github.com/letronghieu4897/magento/wiki/ERRORS#8-error-403-forbidden-when-setup-magento-2)**
 ******
 [**XV.DEBUG**](https://github.com/letronghieu4897/magento/wiki/DEBUG)
 - **[1. Collection dump sql select](https://github.com/letronghieu4897/magento/wiki/DEBUG#1collection-dump-sql-select)**
