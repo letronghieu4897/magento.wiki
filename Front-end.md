@@ -2846,6 +2846,47 @@ grunt watch: This command is used to start the grunt tool to track the changes d
 grunt clean && grunt exec && grunt less && grunt watch
 ```
 
+### SET UP LIVERELOAD 
+**[LINK INSTRUCTION](https://magento.stackexchange.com/questions/219265/livereload-configuration-via-grunt)**
+
+**1. npm install -g livereload**
+
+**2. install LiveReload browser extension Chrome**
+
+**3. Create file livereload.js in pub/**
+
+**[LINK FILE](https://github.com/livereload/livereload-js/tree/master/dist)**
+
+**4. default.xml**
+```xml
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<page layout="3columns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <head>
+        <css src="css/hieu-one.css" />
+        <script src="http://magento.local:35729/livereload.js" src_type="url"></script>
+// url:port/livereload.js
+    </head>
+</page>
+```
+
+**5. Check result : magento.local:35729/
+```php
+It'll show :
+
+tinylr "Welcome"
+
+version "0.2.1"
+```
+
+**6. Grunt watch and change file to see result**
+***** 
+
 ## 35. Get image path of theme 
 **$block->getViewFileUrl('images/demo.jpg');**
 
