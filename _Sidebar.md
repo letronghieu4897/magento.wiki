@@ -237,3 +237,6 @@
 *****
 [**XXII.Third Party**](https://github.com/letronghieu4897/magento/wiki/Third-party)
 - **[1.Get template from Clerk](https://github.com/letronghieu4897/magento/wiki/Third-party#1-get-template-from-clerk)**
+*****
+[**XXIII.Tool Frontend**](https://github.com/letronghieu4897/magento/wiki/Tool-Frontend)
+
