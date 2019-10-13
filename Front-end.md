@@ -2764,8 +2764,19 @@ php bin/magento cache:clean
 ```
 
 # 34. Setup Grunt for magento 2
+
+**https://devdocs.magento.com/guides/v2.3/frontend-dev-guide/css-topics/css_debug.html**
+
 [https://aureatelabs.com/magento-2/how-to-use-grunt-in-magento-2/](https://aureatelabs.com/magento-2/how-to-use-grunt-in-magento-2/)
 
+```php
+cp package.json.sample package.json &&
+cp Gruntfile.js.sample Gruntfile.js &&
+cp grunt-config.json.sample grunt-config.json &&
+npm install &&
+npm update
+
+```
 **dev/tools/grunt/configs/local-themes.js**
 ```javascrip
 
@@ -2832,6 +2843,7 @@ pub/static/frontend/<Vendor>/<theme>/<locale>
 
 grunt watch: This command is used to start the grunt tool to track the changes done in the main files like .less and re-compiles into CSS files.
 
+grunt clean && grunt exec && grunt less && grunt watch
 ```
 
 ## 35. Get image path of theme 
