@@ -26,6 +26,7 @@
 - **[23.Set new webstore magento 1 multiple store url](#23-set-new-webstore-magento-1-multiple-store-url)**
 - **[24.Setup Magento 1 source project](#24-setup-magento-1-source-project)**
 - **[25.Set color for folder and file on command line](#25-set-color-for-folder-and-file-on-command-line)**
+- **[26.Setup SSL for Nginx](#26-setup-ssl-for-nginx)**
 ***
 
 ## **1**. Change user 
@@ -963,5 +964,32 @@ alias ls='ls $LS_OPTIONS'
 source ~/.bashrc
 
 ```
+
+## 26. Setup SSL for Nginx
+### [Go Header](#linux-server)
+```bash
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/certs/hieu.local.key -out /etc/ssl/certs/hieu.local.crt
+
+sudo vim /etc/nginx/conf.d/hieu.local.conf
+```
+```php
+server {
+          listen 80;
+     listen 443;
+     server_name www.elby.local elby.local;
+     set $MAGE_ROOT /usr/share/nginx/html/elby;
+     include /usr/share/nginx/html/elby/nginx.conf;
+
+        ssl on;
+        ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
+        ssl_ciphers         "HIGH:!aNULL:!MD5 or HIGH:!aNULL:!MD5:!3DES";
+        ssl_certificate     /etc/ssl/certs/hieu.local.crt;
+        ssl_certificate_key /etc/ssl/certs/hieu.local.key;
+
+}
+
+```
+
+
 # Footer
 ### [Go Header](#linux-server)
