@@ -7,6 +7,7 @@
 - **[3.Indexer](#3-indexer)**
 - **[4.Log](#4-log)**
 - **[5.Migrate M1 to M2](#5-migrate-m1-to-m2)** 
+- **[6.Quick deploy css on production](#6-quick-deploy-css-on-production)**
 ***
 
 ## 1. Set mode 
@@ -290,5 +291,10 @@ Ex:  php -dmemory_limit=6G bin/magento setup:di:compile
 
 ### DETAIL 
 
+## 6. Quick deploy css on production
+### [Go Header](#system)
+```php
+rm -rf pub/static/frontend/* && rm -rf var/view_preprocessed/pub/static/frontend/* && php bin/magento setup:static-content:deploy nb_NO -a frontend
+```
 # Footer
 ### [Go Header](#system)
