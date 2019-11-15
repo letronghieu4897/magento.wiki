@@ -1007,7 +1007,7 @@ server {
 - **Set Base URL and Base Secure URL**
 
 ```php
-3. Config nginx.conf 
+3. CONFIG nginx.conf 
 ```
 ```php
 # PHP entry point for main application
@@ -1033,7 +1033,7 @@ location ~ (index|get|static|report|404|503|health_check)\.php$ {
 ```
 
 ```php
-4. Config file .conf of site 
+4. CONFIG FILE .conf OF SITE
 ```
 ```php
 map $http_host $MAGE_RUN_CODE {
@@ -1051,7 +1051,9 @@ server {
     include /var/www/html/magento2/nginx.conf;
 }
 ```
-
+```php
+5. ADD HOSTS
+```
 
 # Footer
 ### [Go Header](#linux-server)
