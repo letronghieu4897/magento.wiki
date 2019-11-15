@@ -993,6 +993,64 @@ server {
 
 ## 27. Setup multiple store view with multiple domain
 ### [Go Header](#linux-server)
+```php
+1. CREATE STORE VIEW ON ADMIN
+```
+- **Stores > All Stores > Create new storeview**
+- **Set Code for storeview**
+
+```php
+2. CONFIG DOMAIN FOR STORE VIEW
+```
+- **Change storeview**
+- **Stores > Configuration > General > Web**
+- **Set Base URL and Base Secure URL**
+
+```php
+3. Config nginx.conf 
+```
+```php
+# PHP entry point for main application
+
+location ~ (index|get|static|report|404|503|health_check)\.php$ {
+    try_files $uri =404;
+    fastcgi_pass   fastcgi_backend;
+    fastcgi_buffers 1024 4k;
+
+    fastcgi_param  PHP_FLAG  "session.auto_start=off \n suhosin.session.cryptua=off";
+    fastcgi_param  PHP_VALUE "memory_limit=756M \n max_execution_time=18000";
+    fastcgi_read_timeout 600s;
+    fastcgi_connect_timeout 600s;
+
+    fastcgi_index  index.php;
+    fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
+    # START - Multisite customization
+    fastcgi_param MAGE_RUN_TYPE $MAGE_RUN_TYPE;
+    fastcgi_param MAGE_RUN_CODE $MAGE_RUN_CODE;
+    # END - Multisite customization
+    include        fastcgi_params;
+}
+```
+
+```php
+4. Config file .conf of site 
+```
+```php
+map $http_host $MAGE_RUN_CODE {
+    default '';
+    french.mysite.mg french; #french | german are storeview Code
+    german.mysite.mg german;
+}
+
+server {
+    listen 80;
+    server_name mysite.mg french.mysite.mg german.mysite.mg;
+    set $MAGE_ROOT /var/www/html/magento2;
+    set $MAGE_MODE developer;
+    set $MAGE_RUN_TYPE store; #or set $MAGE_RUN_TYPE store; 
+    include /var/www/html/magento2/nginx.conf;
+}
+```
 
 
 # Footer
