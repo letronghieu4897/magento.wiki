@@ -27,6 +27,7 @@
 - **[24.Setup Magento 1 source project](#24-setup-magento-1-source-project)**
 - **[25.Set color for folder and file on command line](#25-set-color-for-folder-and-file-on-command-line)**
 - **[26.Setup SSL for Nginx](#26-setup-ssl-for-nginx)**
+- **[27.Setup multiple store view with multiple domain](#27-setup-multiple-store-view-with-multiple-domain)**
 ***
 
 ## **1**. Change user 
@@ -989,6 +990,9 @@ server {
 }
 
 ```
+
+## 27. Setup multiple store view with multiple domain
+### [Go Header](#linux-server)
 
 
 # Footer
