@@ -26,6 +26,7 @@
 - **[24.Setup Magento 1 source project](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#24-setup-magento-1-source-project)**
 - **[25.Set color for folder and file on command line](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#25-set-color-for-folder-and-file-on-command-line)**
 - **[26.Setup SSL for Nginx](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#26-setup-ssl-for-nginx)**
+- **[27.Setup multiple store view with multiple domain](https://github.com/letronghieu4897/magento/wiki/Linux---CentOS#27-setup-multiple-store-view-with-multiple-domain)**
 ******
 [**II.System**](https://github.com/letronghieu4897/magento/wiki/System) 
 - **[1. Set mode](https://github.com/letronghieu4897/magento/wiki/System#1-set-mode)**
