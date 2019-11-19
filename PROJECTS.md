@@ -17,6 +17,10 @@
 - **[14.Oliviers & CO](#14-oliviers-co)**
 - **[15.Hustec](#15-hustec)**
 - **[16.Stavanger Installasjon](#16-stavanger-installasjon)**
+- **[17.Lenspower](#17-lenspower)**
+- **[18.Garnius](#18-garnius)**
+- **[19.Smartsupply](#19-smartsupply)**
+- **[20.Elby](#20-elby)**
 
 <img src="https://image.flaticon.com/icons/svg/179/179349.svg" width="20" height="20" alt="1">
 <img src="https://image.flaticon.com/icons/svg/179/179350.svg" width="20" height="20" alt="2">
