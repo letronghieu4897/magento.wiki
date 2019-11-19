@@ -1006,6 +1006,8 @@ server {
 - **Stores > Configuration > General > Web**
 - **Set Base URL and Base Secure URL**
 
+### NGINX
+
 ```php
 3. CONFIG nginx.conf 
 ```
@@ -1054,6 +1056,19 @@ server {
 ```php
 5. ADD HOSTS
 ```
+### APACHE
+```php
+.htaccess
+```
+```php
+SetEnvIf Host .*lenspower.dk\.* MAGE_RUN_CODE=danish
+SetEnvIf Host .*lenspower.dk\.* MAGE_RUN_TYPE=website
 
+SetEnvIf Host .*lenspower.se\.* MAGE_RUN_CODE=swedish
+SetEnvIf Host .*lenspower.se\.* MAGE_RUN_TYPE=website
+
+SetEnvIf Host .*lenspower.fi\.* MAGE_RUN_CODE=finnish
+SetEnvIf Host .*lenspower.fi\.* MAGE_RUN_TYPE=website
+```
 # Footer
 ### [Go Header](#linux-server)
