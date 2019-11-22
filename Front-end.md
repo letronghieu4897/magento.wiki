@@ -38,6 +38,7 @@
 - **[35.Get image path of theme](#35-get-image-path-of-theme)**
 - **[36.Translate generate for theme i18n](#36-translate-generate-for-theme-i18n)**
 - **[37.Add custom link into header link](#37-add-custom-link-into-header-link)**
+- **[38.LESS import media screen](#38-less-import-media-screen)**
 ***  
 ## 1.Override Order Confirmation Email
 ### [Go Header](#front-end)
@@ -2908,6 +2909,23 @@ version "0.2.1"
            </block>
         </referenceBlock>
 
+```
+
+## 38. LESS import media screen
+```less
+@desktop: 1200px;
+@tablet: 991px;
+@phone: 767px;
+@small-desktop-max: (@desktop - 1);
+@small-desktop-min: (@tablet + 1);
+@tablet-min: (@phone + 1);
+@screen-desktop: ~"only screen and (min-width: @{desktop})";
+@screen-small-desktop :  ~"only screen and (min-width: @{small-desktop-min}) and (max-width: @{small-desktop-max})";
+@screen-tablet: ~"only screen and (min-width: @{tablet-min}) and (max-width: @{tablet})";
+@screen-phone: ~"only screen and (max-width: @{phone})";
+
+
+@media @screen-desktop {width: 100%}
 ```
 # Footer
 ### [Go Header](#front-end)
